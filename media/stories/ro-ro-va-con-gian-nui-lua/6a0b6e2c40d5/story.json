@@ -1,0 +1,3579 @@
+{
+ "id": "ro-ro-va-con-gian-nui-lua",
+ "title": "Rô Rô và Cơn Giận Núi Lửa",
+ "subtitle": "Truyện đất nặn về cảm xúc, có giọng kể và nhạc",
+ "tagline": "Khi tháp đá đổ, bụng Rô Rô nóng như núi lửa. Chú khủng long nhỏ học cách thở cho cơn giận ngủ yên.",
+ "author": "Truyện gốc · Minh hoạ phong cách đất nặn",
+ "badge": "TRUYỆN ĐẤT NẶN",
+ "tags": [
+  "Cảm xúc",
+  "Khủng long",
+  "Truyện ru ngủ"
+ ],
+ "order": 3,
+ "tts": "local",
+ "trend_sources": [
+  "KDP niches 2026: Bedtime Stories About Big Feelings (3–6) là ngách mạnh nhất; Dinosaur Bedtime Stories",
+  "NXB Kim Đồng 2026: bộ Vun trồng cảm xúc (nhận diện và vượt qua cảm xúc) ra mắt dịp 1/6",
+  "Goodreads/HarperCollins 2025–26: Dax the Little Dino and His Big Feelings, Calm Your Roar Like a Dinosaur, Longest Night for a Little T-Rex",
+  "Đồ chơi VN 2026: khủng long luôn trong nhóm được yêu thích nhất (dochoibabyking, mykingdom)"
+ ],
+ "fg": null,
+ "cover": {
+  "image": "images/cover.webp",
+  "music": "music/m-cover.mp3"
+ },
+ "voices": {
+  "narrator": {
+   "name": "Người kể",
+   "voice_id": "Ngọc Linh"
+  },
+  "roro": {
+   "name": "Rô Rô",
+   "voice_id": "Quỳnh Anh"
+  },
+  "bong": {
+   "name": "Bông",
+   "voice_id": "Mỹ Duyên"
+  },
+  "oc": {
+   "name": "Ông Ốc",
+   "voice_id": "Thiền Tâm Đức"
+  },
+  "me": {
+   "name": "Mẹ",
+   "voice_id": "Ngọc Huyền"
+  }
+ },
+ "art": {
+  "style": "handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field)",
+  "reference": "characters",
+  "characters": {
+   "aspect_ratio": "16:9",
+   "prompt": "Character reference sheet, handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field). Main character: RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck), shown in three poses side by side: standing waving, stacking a stone, hugging himself with eyes closed. Next to him, smaller: BONG the tiny pink pterodactyl chick (wide soft felt wings, big friendly eyes, little yellow beak, NO bandana). Then GRANDPA SNAIL Ong Oc (slow old snail, brown spiral shell, kind sleepy eyes, small round glasses on his eye-stalks). Then MAMA DINO (tall gentle mint-green T-rex, cream belly, soft eyes, a pink lotus flower tucked behind her head). Four separate characters clearly visible, each with its own accessories, nothing swapped. Plain warm off-white felt background, no text, no labels."
+  },
+  "cover": {
+   "aspect_ratio": "3:4",
+   "prompt": "Storybook cover illustration, same handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field) and same characters as the reference. Golden afternoon in a cosy Vietnamese dinosaur valley: miniature terraced rice paddies, felt bamboo and banana leaves, and a small sleepy volcano shaped like a conical hat in the background. RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck) stands proudly on a tall wobbly tower of smooth round stones, arms up, laughing; BONG the tiny pink pterodactyl chick (wide soft felt wings, big friendly eyes, little yellow beak, NO bandana) flutters beside him carrying a tiny pebble. The little volcano in the background puffs one small soft pink cloud. Warm green, cream and sunset-orange palette, cheerful and cosy, child-friendly. Leave clean empty sky in the top third for a title. Absolutely no text, no letters, no signs, no numbers anywhere."
+  }
+ },
+ "pages": [
+  {
+   "id": "p1",
+   "chapter": "Chương 1",
+   "title": "Thung lũng thức dậy",
+   "image": "images/page1.webp",
+   "music": "music/m-ngay.mp3",
+   "mood": "day",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page illustration, same handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field) and same characters as the reference. Bright morning in a cosy Vietnamese dinosaur valley: miniature terraced rice paddies, felt bamboo and banana leaves, and a small sleepy volcano shaped like a conical hat in the background. RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck) pokes his head out of a round felt nest full of banana leaves, stretching and yawning happily; MAMA DINO (tall gentle mint-green T-rex, cream belly, soft eyes, a pink lotus flower tucked behind her head) leans down smiling beside him. Dew drops on the leaves, soft sunrise light, pastel green and peach palette, cosy and gentle, child-friendly. Absolutely no text, no letters, no signs, no numbers anywhere.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Ở một thung lũng xanh mướt, có một ngọn núi lửa nhỏ xíu, suốt ngày ngủ gật như một chiếc nón lá. Dưới chân núi là nhà của khủng long con Rô Rô. Sáng nay, Rô Rô vươn vai thật dài, vì hôm nay là ngày xếp tháp đá.",
+     "start": 0.35,
+     "end": 12.51
+    },
+    {
+     "v": "me",
+     "t": "Rô Rô ơi, hôm nay con định xếp tháp cao đến đâu nào?",
+     "start": 12.96,
+     "end": 16.16
+    },
+    {
+     "v": "roro",
+     "t": "Con sẽ xếp cao đến tận ông mặt trời luôn, mẹ ạ!",
+     "start": 16.61,
+     "end": 19.65
+    },
+    {
+     "v": "narrator",
+     "t": "Mẹ cười, cài lại chiếc khăn đỏ cho cậu, rồi dặn nhỏ: tháp lung lay thì nhớ thở thật sâu nhé.",
+     "start": 20.1,
+     "end": 25.14
+    }
+   ],
+   "audio": "audio/p1.mp3",
+   "duration": 25.74,
+   "words": [
+    {
+     "w": "Ở",
+     "s": 0.47,
+     "e": 0.55,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 0.55,
+     "e": 0.63,
+     "g": 0
+    },
+    {
+     "w": "thung",
+     "s": 0.63,
+     "e": 0.85,
+     "g": 0
+    },
+    {
+     "w": "lũng",
+     "s": 0.85,
+     "e": 1.07,
+     "g": 0
+    },
+    {
+     "w": "xanh",
+     "s": 1.07,
+     "e": 1.33,
+     "g": 0
+    },
+    {
+     "w": "mướt,",
+     "s": 1.33,
+     "e": 1.61,
+     "g": 0
+    },
+    {
+     "w": "có",
+     "s": 1.91,
+     "e": 2.01,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 2.01,
+     "e": 2.19,
+     "g": 0
+    },
+    {
+     "w": "ngọn",
+     "s": 2.19,
+     "e": 2.39,
+     "g": 0
+    },
+    {
+     "w": "núi",
+     "s": 2.39,
+     "e": 2.69,
+     "g": 0
+    },
+    {
+     "w": "lửa",
+     "s": 2.69,
+     "e": 2.85,
+     "g": 0
+    },
+    {
+     "w": "nhỏ",
+     "s": 2.85,
+     "e": 3.03,
+     "g": 0
+    },
+    {
+     "w": "xíu,",
+     "s": 3.03,
+     "e": 3.45,
+     "g": 0
+    },
+    {
+     "w": "suốt",
+     "s": 3.71,
+     "e": 3.83,
+     "g": 0
+    },
+    {
+     "w": "ngày",
+     "s": 3.83,
+     "e": 3.99,
+     "g": 0
+    },
+    {
+     "w": "ngủ",
+     "s": 3.99,
+     "e": 4.23,
+     "g": 0
+    },
+    {
+     "w": "gật",
+     "s": 4.23,
+     "e": 4.39,
+     "g": 0
+    },
+    {
+     "w": "như",
+     "s": 4.39,
+     "e": 4.57,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 4.57,
+     "e": 4.69,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 4.69,
+     "e": 4.95,
+     "g": 0
+    },
+    {
+     "w": "nón",
+     "s": 4.95,
+     "e": 5.11,
+     "g": 0
+    },
+    {
+     "w": "lá.",
+     "s": 5.11,
+     "e": 5.51,
+     "g": 0
+    },
+    {
+     "w": "Dưới",
+     "s": 5.79,
+     "e": 5.93,
+     "g": 0
+    },
+    {
+     "w": "chân",
+     "s": 5.93,
+     "e": 6.07,
+     "g": 0
+    },
+    {
+     "w": "núi",
+     "s": 6.07,
+     "e": 6.35,
+     "g": 0
+    },
+    {
+     "w": "là",
+     "s": 6.35,
+     "e": 6.51,
+     "g": 0
+    },
+    {
+     "w": "nhà",
+     "s": 6.51,
+     "e": 6.73,
+     "g": 0
+    },
+    {
+     "w": "của",
+     "s": 6.73,
+     "e": 6.91,
+     "g": 0
+    },
+    {
+     "w": "khủng",
+     "s": 6.91,
+     "e": 7.19,
+     "g": 0
+    },
+    {
+     "w": "long",
+     "s": 7.19,
+     "e": 7.29,
+     "g": 0
+    },
+    {
+     "w": "con",
+     "s": 7.29,
+     "e": 7.51,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 7.51,
+     "e": 7.79,
+     "g": 0
+    },
+    {
+     "w": "Rô.",
+     "s": 7.79,
+     "e": 8.07,
+     "g": 0
+    },
+    {
+     "w": "Sáng",
+     "s": 8.49,
+     "e": 8.61,
+     "g": 0
+    },
+    {
+     "w": "nay,",
+     "s": 8.61,
+     "e": 9.01,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 9.33,
+     "e": 9.43,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 9.43,
+     "e": 9.65,
+     "g": 0
+    },
+    {
+     "w": "vươn",
+     "s": 9.65,
+     "e": 9.87,
+     "g": 0
+    },
+    {
+     "w": "vai",
+     "s": 9.87,
+     "e": 9.99,
+     "g": 0
+    },
+    {
+     "w": "thật",
+     "s": 9.99,
+     "e": 10.19,
+     "g": 0
+    },
+    {
+     "w": "dài,",
+     "s": 10.19,
+     "e": 10.65,
+     "g": 0
+    },
+    {
+     "w": "vì",
+     "s": 10.83,
+     "e": 10.91,
+     "g": 0
+    },
+    {
+     "w": "hôm",
+     "s": 10.91,
+     "e": 11.13,
+     "g": 0
+    },
+    {
+     "w": "nay",
+     "s": 11.13,
+     "e": 11.29,
+     "g": 0
+    },
+    {
+     "w": "là",
+     "s": 11.29,
+     "e": 11.45,
+     "g": 0
+    },
+    {
+     "w": "ngày",
+     "s": 11.45,
+     "e": 11.59,
+     "g": 0
+    },
+    {
+     "w": "xếp",
+     "s": 11.59,
+     "e": 11.89,
+     "g": 0
+    },
+    {
+     "w": "tháp",
+     "s": 11.91,
+     "e": 12.07,
+     "g": 0
+    },
+    {
+     "w": "đá.",
+     "s": 12.07,
+     "e": 12.39,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 13.1,
+     "e": 13.22,
+     "g": 1
+    },
+    {
+     "w": "Rô",
+     "s": 13.22,
+     "e": 13.38,
+     "g": 1
+    },
+    {
+     "w": "ơi,",
+     "s": 13.38,
+     "e": 13.64,
+     "g": 1
+    },
+    {
+     "w": "hôm",
+     "s": 13.98,
+     "e": 14.1,
+     "g": 1
+    },
+    {
+     "w": "nay",
+     "s": 14.1,
+     "e": 14.22,
+     "g": 1
+    },
+    {
+     "w": "con",
+     "s": 14.22,
+     "e": 14.38,
+     "g": 1
+    },
+    {
+     "w": "định",
+     "s": 14.38,
+     "e": 14.62,
+     "g": 1
+    },
+    {
+     "w": "xếp",
+     "s": 14.62,
+     "e": 14.86,
+     "g": 1
+    },
+    {
+     "w": "tháp",
+     "s": 14.9,
+     "e": 15.04,
+     "g": 1
+    },
+    {
+     "w": "cao",
+     "s": 15.04,
+     "e": 15.28,
+     "g": 1
+    },
+    {
+     "w": "đến",
+     "s": 15.28,
+     "e": 15.38,
+     "g": 1
+    },
+    {
+     "w": "đâu",
+     "s": 15.38,
+     "e": 15.56,
+     "g": 1
+    },
+    {
+     "w": "nào?",
+     "s": 15.56,
+     "e": 15.9,
+     "g": 1
+    },
+    {
+     "w": "Con",
+     "s": 16.85,
+     "e": 16.87,
+     "g": 2
+    },
+    {
+     "w": "sẽ",
+     "s": 16.87,
+     "e": 17.09,
+     "g": 2
+    },
+    {
+     "w": "xếp",
+     "s": 17.09,
+     "e": 17.39,
+     "g": 2
+    },
+    {
+     "w": "cao",
+     "s": 17.41,
+     "e": 17.61,
+     "g": 2
+    },
+    {
+     "w": "đến",
+     "s": 17.61,
+     "e": 17.75,
+     "g": 2
+    },
+    {
+     "w": "tận",
+     "s": 17.75,
+     "e": 18.01,
+     "g": 2
+    },
+    {
+     "w": "ông",
+     "s": 18.05,
+     "e": 18.15,
+     "g": 2
+    },
+    {
+     "w": "mặt",
+     "s": 18.15,
+     "e": 18.41,
+     "g": 2
+    },
+    {
+     "w": "trời",
+     "s": 18.43,
+     "e": 18.65,
+     "g": 2
+    },
+    {
+     "w": "luôn,",
+     "s": 18.65,
+     "e": 19.17,
+     "g": 2
+    },
+    {
+     "w": "mẹ",
+     "s": 19.21,
+     "e": 19.37,
+     "g": 2
+    },
+    {
+     "w": "ạ!",
+     "s": 19.37,
+     "e": 19.53,
+     "g": 2
+    },
+    {
+     "w": "Mẹ",
+     "s": 20.18,
+     "e": 20.32,
+     "g": 3
+    },
+    {
+     "w": "cười,",
+     "s": 20.32,
+     "e": 20.42,
+     "g": 3
+    },
+    {
+     "w": "cài",
+     "s": 20.74,
+     "e": 20.84,
+     "g": 3
+    },
+    {
+     "w": "lại",
+     "s": 20.84,
+     "e": 20.96,
+     "g": 3
+    },
+    {
+     "w": "chiếc",
+     "s": 21.1,
+     "e": 21.2,
+     "g": 3
+    },
+    {
+     "w": "khăn",
+     "s": 21.2,
+     "e": 21.38,
+     "g": 3
+    },
+    {
+     "w": "đỏ",
+     "s": 21.38,
+     "e": 21.54,
+     "g": 3
+    },
+    {
+     "w": "cho",
+     "s": 21.54,
+     "e": 21.7,
+     "g": 3
+    },
+    {
+     "w": "cậu,",
+     "s": 21.7,
+     "e": 22.02,
+     "g": 3
+    },
+    {
+     "w": "rồi",
+     "s": 22.32,
+     "e": 22.42,
+     "g": 3
+    },
+    {
+     "w": "dặn",
+     "s": 22.42,
+     "e": 22.74,
+     "g": 3
+    },
+    {
+     "w": "nhỏ:",
+     "s": 22.74,
+     "e": 23.02,
+     "g": 3
+    },
+    {
+     "w": "tháp",
+     "s": 23.1,
+     "e": 23.22,
+     "g": 3
+    },
+    {
+     "w": "lung",
+     "s": 23.22,
+     "e": 23.38,
+     "g": 3
+    },
+    {
+     "w": "lay",
+     "s": 23.38,
+     "e": 23.6,
+     "g": 3
+    },
+    {
+     "w": "thì",
+     "s": 23.6,
+     "e": 23.88,
+     "g": 3
+    },
+    {
+     "w": "nhớ",
+     "s": 23.88,
+     "e": 24.12,
+     "g": 3
+    },
+    {
+     "w": "thở",
+     "s": 24.12,
+     "e": 24.34,
+     "g": 3
+    },
+    {
+     "w": "thật",
+     "s": 24.34,
+     "e": 24.56,
+     "g": 3
+    },
+    {
+     "w": "sâu",
+     "s": 24.62,
+     "e": 24.78,
+     "g": 3
+    },
+    {
+     "w": "nhé.",
+     "s": 24.78,
+     "e": 25.02,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "chapter": "Chương 2",
+   "title": "Tháp đá của hai bạn",
+   "image": "images/page2.webp",
+   "music": "music/m-ngay.mp3",
+   "mood": "day",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page illustration, same handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field) and same characters as the reference. Sunny midday on a smooth riverbank in a cosy Vietnamese dinosaur valley: miniature terraced rice paddies, felt bamboo and banana leaves, and a small sleepy volcano shaped like a conical hat in the background. RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck) carefully places a round stone on a growing tower of stacked pebbles, tongue out in concentration; BONG the tiny pink pterodactyl chick (wide soft felt wings, big friendly eyes, little yellow beak, NO bandana) flies in from the right holding a small pebble in her beak. Scattered stones, tiny felt flowers, sparkling stream. Bright warm palette, playful and focused, child-friendly. Absolutely no text, no letters, no signs, no numbers anywhere.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Bên bờ suối, Rô Rô nhặt từng viên đá tròn tròn, đặt lên nhau thật khéo. Một viên, hai viên, ba viên. Bạn Bông, chú thằn lằn bay bé tí, chao qua chao lại tha đá về giúp.",
+     "start": 0.35,
+     "end": 10.27
+    },
+    {
+     "v": "bong",
+     "t": "Rô Rô ơi, viên này tròn nhất suối đấy, để lên ngọn nhé!",
+     "start": 10.72,
+     "end": 14.8
+    },
+    {
+     "v": "roro",
+     "t": "Tuyệt quá! Tháp của mình sắp cao hơn cả bụi chuối rồi!",
+     "start": 15.25,
+     "end": 18.69
+    },
+    {
+     "v": "narrator",
+     "t": "Hai bạn vừa xếp vừa hát. Tháp đá mỗi lúc một cao, cao hơn ngọn cỏ, cao hơn bụi chuối, cao ngang cả cánh Bông đang bay.",
+     "start": 19.14,
+     "end": 25.62
+    }
+   ],
+   "audio": "audio/p2.mp3",
+   "duration": 26.22,
+   "words": [
+    {
+     "w": "Bên",
+     "s": 0.51,
+     "e": 0.59,
+     "g": 0
+    },
+    {
+     "w": "bờ",
+     "s": 0.59,
+     "e": 0.81,
+     "g": 0
+    },
+    {
+     "w": "suối,",
+     "s": 0.81,
+     "e": 1.21,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 1.33,
+     "e": 1.49,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 1.49,
+     "e": 1.63,
+     "g": 0
+    },
+    {
+     "w": "nhặt",
+     "s": 1.63,
+     "e": 1.81,
+     "g": 0
+    },
+    {
+     "w": "từng",
+     "s": 1.81,
+     "e": 2.03,
+     "g": 0
+    },
+    {
+     "w": "viên",
+     "s": 2.03,
+     "e": 2.19,
+     "g": 0
+    },
+    {
+     "w": "đá",
+     "s": 2.19,
+     "e": 2.33,
+     "g": 0
+    },
+    {
+     "w": "tròn",
+     "s": 2.33,
+     "e": 2.55,
+     "g": 0
+    },
+    {
+     "w": "tròn,",
+     "s": 2.55,
+     "e": 2.95,
+     "g": 0
+    },
+    {
+     "w": "đặt",
+     "s": 3.19,
+     "e": 3.31,
+     "g": 0
+    },
+    {
+     "w": "lên",
+     "s": 3.31,
+     "e": 3.45,
+     "g": 0
+    },
+    {
+     "w": "nhau",
+     "s": 3.45,
+     "e": 3.65,
+     "g": 0
+    },
+    {
+     "w": "thật",
+     "s": 3.65,
+     "e": 3.81,
+     "g": 0
+    },
+    {
+     "w": "khéo.",
+     "s": 3.81,
+     "e": 4.21,
+     "g": 0
+    },
+    {
+     "w": "Một",
+     "s": 4.63,
+     "e": 4.73,
+     "g": 0
+    },
+    {
+     "w": "viên,",
+     "s": 4.73,
+     "e": 5.05,
+     "g": 0
+    },
+    {
+     "w": "hai",
+     "s": 5.29,
+     "e": 5.37,
+     "g": 0
+    },
+    {
+     "w": "viên,",
+     "s": 5.37,
+     "e": 5.81,
+     "g": 0
+    },
+    {
+     "w": "ba",
+     "s": 5.83,
+     "e": 5.93,
+     "g": 0
+    },
+    {
+     "w": "viên.",
+     "s": 5.93,
+     "e": 6.29,
+     "g": 0
+    },
+    {
+     "w": "Bạn",
+     "s": 6.59,
+     "e": 6.71,
+     "g": 0
+    },
+    {
+     "w": "Bông,",
+     "s": 6.71,
+     "e": 7.07,
+     "g": 0
+    },
+    {
+     "w": "chú",
+     "s": 7.13,
+     "e": 7.23,
+     "g": 0
+    },
+    {
+     "w": "thằn",
+     "s": 7.23,
+     "e": 7.45,
+     "g": 0
+    },
+    {
+     "w": "lằn",
+     "s": 7.45,
+     "e": 7.67,
+     "g": 0
+    },
+    {
+     "w": "bay",
+     "s": 7.67,
+     "e": 7.77,
+     "g": 0
+    },
+    {
+     "w": "bé",
+     "s": 7.77,
+     "e": 7.93,
+     "g": 0
+    },
+    {
+     "w": "tí,",
+     "s": 7.93,
+     "e": 8.37,
+     "g": 0
+    },
+    {
+     "w": "chao",
+     "s": 8.61,
+     "e": 8.79,
+     "g": 0
+    },
+    {
+     "w": "qua",
+     "s": 8.79,
+     "e": 8.87,
+     "g": 0
+    },
+    {
+     "w": "chao",
+     "s": 8.87,
+     "e": 9.13,
+     "g": 0
+    },
+    {
+     "w": "lại",
+     "s": 9.13,
+     "e": 9.23,
+     "g": 0
+    },
+    {
+     "w": "tha",
+     "s": 9.23,
+     "e": 9.45,
+     "g": 0
+    },
+    {
+     "w": "đá",
+     "s": 9.45,
+     "e": 9.71,
+     "g": 0
+    },
+    {
+     "w": "về",
+     "s": 9.71,
+     "e": 9.87,
+     "g": 0
+    },
+    {
+     "w": "giúp.",
+     "s": 9.87,
+     "e": 10.15,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 10.96,
+     "e": 11.06,
+     "g": 1
+    },
+    {
+     "w": "Rô",
+     "s": 11.06,
+     "e": 11.26,
+     "g": 1
+    },
+    {
+     "w": "ơi,",
+     "s": 11.26,
+     "e": 11.58,
+     "g": 1
+    },
+    {
+     "w": "viên",
+     "s": 11.84,
+     "e": 12.04,
+     "g": 1
+    },
+    {
+     "w": "này",
+     "s": 12.04,
+     "e": 12.22,
+     "g": 1
+    },
+    {
+     "w": "tròn",
+     "s": 12.22,
+     "e": 12.6,
+     "g": 1
+    },
+    {
+     "w": "nhất",
+     "s": 12.6,
+     "e": 12.72,
+     "g": 1
+    },
+    {
+     "w": "suối",
+     "s": 12.72,
+     "e": 13.08,
+     "g": 1
+    },
+    {
+     "w": "đấy,",
+     "s": 13.08,
+     "e": 13.42,
+     "g": 1
+    },
+    {
+     "w": "để",
+     "s": 13.74,
+     "e": 13.86,
+     "g": 1
+    },
+    {
+     "w": "lên",
+     "s": 13.86,
+     "e": 14.08,
+     "g": 1
+    },
+    {
+     "w": "ngọn",
+     "s": 14.08,
+     "e": 14.38,
+     "g": 1
+    },
+    {
+     "w": "nhé!",
+     "s": 14.38,
+     "e": 14.68,
+     "g": 1
+    },
+    {
+     "w": "Tuyệt",
+     "s": 15.41,
+     "e": 15.53,
+     "g": 2
+    },
+    {
+     "w": "quá!",
+     "s": 15.53,
+     "e": 15.93,
+     "g": 2
+    },
+    {
+     "w": "Tháp",
+     "s": 16.23,
+     "e": 16.47,
+     "g": 2
+    },
+    {
+     "w": "của",
+     "s": 16.49,
+     "e": 16.59,
+     "g": 2
+    },
+    {
+     "w": "mình",
+     "s": 16.59,
+     "e": 16.77,
+     "g": 2
+    },
+    {
+     "w": "sắp",
+     "s": 16.77,
+     "e": 17.11,
+     "g": 2
+    },
+    {
+     "w": "cao",
+     "s": 17.13,
+     "e": 17.33,
+     "g": 2
+    },
+    {
+     "w": "hơn",
+     "s": 17.33,
+     "e": 17.51,
+     "g": 2
+    },
+    {
+     "w": "cả",
+     "s": 17.51,
+     "e": 17.69,
+     "g": 2
+    },
+    {
+     "w": "bụi",
+     "s": 17.69,
+     "e": 17.97,
+     "g": 2
+    },
+    {
+     "w": "chuối",
+     "s": 17.99,
+     "e": 18.17,
+     "g": 2
+    },
+    {
+     "w": "rồi!",
+     "s": 18.17,
+     "e": 18.53,
+     "g": 2
+    },
+    {
+     "w": "Hai",
+     "s": 19.22,
+     "e": 19.22,
+     "g": 3
+    },
+    {
+     "w": "bạn",
+     "s": 19.22,
+     "e": 19.38,
+     "g": 3
+    },
+    {
+     "w": "vừa",
+     "s": 19.38,
+     "e": 19.62,
+     "g": 3
+    },
+    {
+     "w": "xếp",
+     "s": 19.62,
+     "e": 19.86,
+     "g": 3
+    },
+    {
+     "w": "vừa",
+     "s": 19.86,
+     "e": 20.04,
+     "g": 3
+    },
+    {
+     "w": "hát.",
+     "s": 20.04,
+     "e": 20.24,
+     "g": 3
+    },
+    {
+     "w": "Tháp",
+     "s": 20.7,
+     "e": 20.8,
+     "g": 3
+    },
+    {
+     "w": "đá",
+     "s": 20.8,
+     "e": 21.0,
+     "g": 3
+    },
+    {
+     "w": "mỗi",
+     "s": 21.0,
+     "e": 21.18,
+     "g": 3
+    },
+    {
+     "w": "lúc",
+     "s": 21.18,
+     "e": 21.36,
+     "g": 3
+    },
+    {
+     "w": "một",
+     "s": 21.36,
+     "e": 21.48,
+     "g": 3
+    },
+    {
+     "w": "cao,",
+     "s": 21.48,
+     "e": 21.88,
+     "g": 3
+    },
+    {
+     "w": "cao",
+     "s": 22.08,
+     "e": 22.26,
+     "g": 3
+    },
+    {
+     "w": "hơn",
+     "s": 22.26,
+     "e": 22.36,
+     "g": 3
+    },
+    {
+     "w": "ngọn",
+     "s": 22.36,
+     "e": 22.54,
+     "g": 3
+    },
+    {
+     "w": "cỏ,",
+     "s": 22.54,
+     "e": 22.84,
+     "g": 3
+    },
+    {
+     "w": "cao",
+     "s": 23.16,
+     "e": 23.3,
+     "g": 3
+    },
+    {
+     "w": "hơn",
+     "s": 23.3,
+     "e": 23.42,
+     "g": 3
+    },
+    {
+     "w": "bụi",
+     "s": 23.42,
+     "e": 23.62,
+     "g": 3
+    },
+    {
+     "w": "chuối,",
+     "s": 23.62,
+     "e": 24.0,
+     "g": 3
+    },
+    {
+     "w": "cao",
+     "s": 24.18,
+     "e": 24.3,
+     "g": 3
+    },
+    {
+     "w": "ngang",
+     "s": 24.3,
+     "e": 24.52,
+     "g": 3
+    },
+    {
+     "w": "cả",
+     "s": 24.52,
+     "e": 24.68,
+     "g": 3
+    },
+    {
+     "w": "cánh",
+     "s": 24.76,
+     "e": 24.86,
+     "g": 3
+    },
+    {
+     "w": "Bông",
+     "s": 24.86,
+     "e": 25.08,
+     "g": 3
+    },
+    {
+     "w": "đang",
+     "s": 25.08,
+     "e": 25.2,
+     "g": 3
+    },
+    {
+     "w": "bay.",
+     "s": 25.2,
+     "e": 25.52,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "chapter": "Chương 3",
+   "title": "Bụng nóng như bếp lửa",
+   "image": "images/page3.webp",
+   "music": "music/m-ngay.mp3",
+   "mood": "day",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page illustration, same handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field) and same characters as the reference. Hot late afternoon in a cosy Vietnamese dinosaur valley: miniature terraced rice paddies, felt bamboo and banana leaves, and a small sleepy volcano shaped like a conical hat in the background, a gust of wind bending the bamboo. RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck) stands on tiptoe pressing both tiny arms against a tall tower of stones that leans and wobbles, his cheeks flushed pink and eyebrows worried; BONG the tiny pink pterodactyl chick (wide soft felt wings, big friendly eyes, little yellow beak, NO bandana) hovers above the tower, wings spread wide, trying to steady the top stone. Orange sun, dramatic but gentle, child-friendly. Absolutely no text, no letters, no signs, no numbers anywhere.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Rồi gió thổi tới. Tháp đá nghiêng sang trái, rồi nghiêng sang phải. Rô Rô giữ chặt lấy tháp. Mặt cậu đỏ dần, bụng cậu nóng ran như có cái bếp lửa bên trong.",
+     "start": 0.35,
+     "end": 9.39
+    },
+    {
+     "v": "roro",
+     "t": "Đứng yên nào! Tháp của tớ không được đổ đâu nhé!",
+     "start": 9.84,
+     "end": 12.8
+    },
+    {
+     "v": "bong",
+     "t": "Cẩn thận Rô Rô ơi, gió to lắm, để tớ giữ phía trên cho!",
+     "start": 13.25,
+     "end": 18.13
+    },
+    {
+     "v": "narrator",
+     "t": "Bông vỗ cánh thật mạnh để đỡ viên đá trên ngọn. Nhưng cánh của Bông quá nhỏ, còn gió thì quá to.",
+     "start": 18.58,
+     "end": 23.7
+    }
+   ],
+   "audio": "audio/p3.mp3",
+   "duration": 24.3,
+   "words": [
+    {
+     "w": "Rồi",
+     "s": 0.53,
+     "e": 0.67,
+     "g": 0
+    },
+    {
+     "w": "gió",
+     "s": 0.67,
+     "e": 0.89,
+     "g": 0
+    },
+    {
+     "w": "thổi",
+     "s": 0.89,
+     "e": 1.09,
+     "g": 0
+    },
+    {
+     "w": "tới.",
+     "s": 1.09,
+     "e": 1.51,
+     "g": 0
+    },
+    {
+     "w": "Tháp",
+     "s": 1.83,
+     "e": 1.97,
+     "g": 0
+    },
+    {
+     "w": "đá",
+     "s": 1.99,
+     "e": 2.21,
+     "g": 0
+    },
+    {
+     "w": "nghiêng",
+     "s": 2.21,
+     "e": 2.47,
+     "g": 0
+    },
+    {
+     "w": "sang",
+     "s": 2.47,
+     "e": 2.57,
+     "g": 0
+    },
+    {
+     "w": "trái,",
+     "s": 2.57,
+     "e": 3.01,
+     "g": 0
+    },
+    {
+     "w": "rồi",
+     "s": 3.19,
+     "e": 3.27,
+     "g": 0
+    },
+    {
+     "w": "nghiêng",
+     "s": 3.27,
+     "e": 3.57,
+     "g": 0
+    },
+    {
+     "w": "sang",
+     "s": 3.57,
+     "e": 3.71,
+     "g": 0
+    },
+    {
+     "w": "phải.",
+     "s": 3.71,
+     "e": 4.07,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 4.43,
+     "e": 4.59,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 4.59,
+     "e": 4.85,
+     "g": 0
+    },
+    {
+     "w": "giữ",
+     "s": 4.85,
+     "e": 5.01,
+     "g": 0
+    },
+    {
+     "w": "chặt",
+     "s": 5.01,
+     "e": 5.21,
+     "g": 0
+    },
+    {
+     "w": "lấy",
+     "s": 5.21,
+     "e": 5.43,
+     "g": 0
+    },
+    {
+     "w": "tháp.",
+     "s": 5.43,
+     "e": 5.98,
+     "g": 0
+    },
+    {
+     "w": "Mặt",
+     "s": 6.01,
+     "e": 6.13,
+     "g": 0
+    },
+    {
+     "w": "cậu",
+     "s": 6.13,
+     "e": 6.35,
+     "g": 0
+    },
+    {
+     "w": "đỏ",
+     "s": 6.35,
+     "e": 6.49,
+     "g": 0
+    },
+    {
+     "w": "dần,",
+     "s": 6.49,
+     "e": 6.85,
+     "g": 0
+    },
+    {
+     "w": "bụng",
+     "s": 7.07,
+     "e": 7.25,
+     "g": 0
+    },
+    {
+     "w": "cậu",
+     "s": 7.27,
+     "e": 7.43,
+     "g": 0
+    },
+    {
+     "w": "nóng",
+     "s": 7.43,
+     "e": 7.67,
+     "g": 0
+    },
+    {
+     "w": "ran",
+     "s": 7.67,
+     "e": 7.85,
+     "g": 0
+    },
+    {
+     "w": "như",
+     "s": 7.85,
+     "e": 7.99,
+     "g": 0
+    },
+    {
+     "w": "có",
+     "s": 7.99,
+     "e": 8.15,
+     "g": 0
+    },
+    {
+     "w": "cái",
+     "s": 8.15,
+     "e": 8.31,
+     "g": 0
+    },
+    {
+     "w": "bếp",
+     "s": 8.31,
+     "e": 8.53,
+     "g": 0
+    },
+    {
+     "w": "lửa",
+     "s": 8.55,
+     "e": 8.73,
+     "g": 0
+    },
+    {
+     "w": "bên",
+     "s": 8.73,
+     "e": 8.85,
+     "g": 0
+    },
+    {
+     "w": "trong.",
+     "s": 8.85,
+     "e": 9.29,
+     "g": 0
+    },
+    {
+     "w": "Đứng",
+     "s": 9.96,
+     "e": 10.06,
+     "g": 1
+    },
+    {
+     "w": "yên",
+     "s": 10.06,
+     "e": 10.3,
+     "g": 1
+    },
+    {
+     "w": "nào!",
+     "s": 10.3,
+     "e": 10.68,
+     "g": 1
+    },
+    {
+     "w": "Tháp",
+     "s": 11.06,
+     "e": 11.22,
+     "g": 1
+    },
+    {
+     "w": "của",
+     "s": 11.22,
+     "e": 11.32,
+     "g": 1
+    },
+    {
+     "w": "tớ",
+     "s": 11.32,
+     "e": 11.56,
+     "g": 1
+    },
+    {
+     "w": "không",
+     "s": 11.56,
+     "e": 11.74,
+     "g": 1
+    },
+    {
+     "w": "được",
+     "s": 11.74,
+     "e": 11.92,
+     "g": 1
+    },
+    {
+     "w": "đổ",
+     "s": 11.92,
+     "e": 12.12,
+     "g": 1
+    },
+    {
+     "w": "đâu",
+     "s": 12.12,
+     "e": 12.24,
+     "g": 1
+    },
+    {
+     "w": "nhé!",
+     "s": 12.24,
+     "e": 12.6,
+     "g": 1
+    },
+    {
+     "w": "Cẩn",
+     "s": 13.73,
+     "e": 13.91,
+     "g": 2
+    },
+    {
+     "w": "thận",
+     "s": 13.91,
+     "e": 14.13,
+     "g": 2
+    },
+    {
+     "w": "Rô",
+     "s": 14.13,
+     "e": 14.43,
+     "g": 2
+    },
+    {
+     "w": "Rô",
+     "s": 14.43,
+     "e": 14.65,
+     "g": 2
+    },
+    {
+     "w": "ơi,",
+     "s": 14.65,
+     "e": 15.2,
+     "g": 2
+    },
+    {
+     "w": "gió",
+     "s": 15.33,
+     "e": 15.49,
+     "g": 2
+    },
+    {
+     "w": "to",
+     "s": 15.49,
+     "e": 15.69,
+     "g": 2
+    },
+    {
+     "w": "lắm,",
+     "s": 15.69,
+     "e": 16.19,
+     "g": 2
+    },
+    {
+     "w": "để",
+     "s": 16.51,
+     "e": 16.63,
+     "g": 2
+    },
+    {
+     "w": "tớ",
+     "s": 16.63,
+     "e": 16.85,
+     "g": 2
+    },
+    {
+     "w": "giữ",
+     "s": 16.85,
+     "e": 17.07,
+     "g": 2
+    },
+    {
+     "w": "phía",
+     "s": 17.17,
+     "e": 17.29,
+     "g": 2
+    },
+    {
+     "w": "trên",
+     "s": 17.29,
+     "e": 17.55,
+     "g": 2
+    },
+    {
+     "w": "cho!",
+     "s": 17.55,
+     "e": 17.97,
+     "g": 2
+    },
+    {
+     "w": "Bông",
+     "s": 18.68,
+     "e": 18.78,
+     "g": 3
+    },
+    {
+     "w": "vỗ",
+     "s": 18.78,
+     "e": 18.96,
+     "g": 3
+    },
+    {
+     "w": "cánh",
+     "s": 18.96,
+     "e": 19.24,
+     "g": 3
+    },
+    {
+     "w": "thật",
+     "s": 19.24,
+     "e": 19.42,
+     "g": 3
+    },
+    {
+     "w": "mạnh",
+     "s": 19.42,
+     "e": 19.64,
+     "g": 3
+    },
+    {
+     "w": "để",
+     "s": 19.66,
+     "e": 19.78,
+     "g": 3
+    },
+    {
+     "w": "đỡ",
+     "s": 19.78,
+     "e": 20.02,
+     "g": 3
+    },
+    {
+     "w": "viên",
+     "s": 20.02,
+     "e": 20.2,
+     "g": 3
+    },
+    {
+     "w": "đá",
+     "s": 20.2,
+     "e": 20.44,
+     "g": 3
+    },
+    {
+     "w": "trên",
+     "s": 20.44,
+     "e": 20.62,
+     "g": 3
+    },
+    {
+     "w": "ngọn.",
+     "s": 20.62,
+     "e": 20.9,
+     "g": 3
+    },
+    {
+     "w": "Nhưng",
+     "s": 21.24,
+     "e": 21.4,
+     "g": 3
+    },
+    {
+     "w": "cánh",
+     "s": 21.4,
+     "e": 21.66,
+     "g": 3
+    },
+    {
+     "w": "của",
+     "s": 21.66,
+     "e": 21.76,
+     "g": 3
+    },
+    {
+     "w": "Bông",
+     "s": 21.76,
+     "e": 21.96,
+     "g": 3
+    },
+    {
+     "w": "quá",
+     "s": 21.96,
+     "e": 22.1,
+     "g": 3
+    },
+    {
+     "w": "nhỏ,",
+     "s": 22.1,
+     "e": 22.52,
+     "g": 3
+    },
+    {
+     "w": "còn",
+     "s": 22.56,
+     "e": 22.64,
+     "g": 3
+    },
+    {
+     "w": "gió",
+     "s": 22.64,
+     "e": 22.92,
+     "g": 3
+    },
+    {
+     "w": "thì",
+     "s": 22.92,
+     "e": 23.04,
+     "g": 3
+    },
+    {
+     "w": "quá",
+     "s": 23.04,
+     "e": 23.26,
+     "g": 3
+    },
+    {
+     "w": "to.",
+     "s": 23.26,
+     "e": 23.66,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "chapter": "Chương 4",
+   "title": "Tiếng gầm làm rung núi",
+   "image": "images/page4.webp",
+   "music": "music/m-gian.mp3",
+   "mood": "dusk",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page illustration, same handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field) and same characters as the reference. Dusk in a cosy Vietnamese dinosaur valley: miniature terraced rice paddies, felt bamboo and banana leaves, and a small sleepy volcano shaped like a conical hat in the background, sky in orange and purple. The stone tower has just collapsed into a pile of pebbles. RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck) stands in the middle with his mouth wide open in a huge roar, eyes squeezed shut, face bright red, little puffs of steam from his nostrils; the small volcano behind him puffs a big grey cloud in sympathy. BONG the tiny pink pterodactyl chick (wide soft felt wings, big friendly eyes, little yellow beak, NO bandana) hides behind a banana leaf at the edge, peeking out with a sad, scared face. Two separate characters clearly visible. Expressive but not scary, child-friendly. Absolutely no text, no letters, no signs, no numbers anywhere.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Ào một cái, cánh Bông chạm vào viên đá trên ngọn. Cả tháp đổ rào rào xuống đất. Bếp lửa trong bụng Rô Rô bùng lên. Cậu há to miệng và gầm một tiếng thật lớn.",
+     "start": 0.35,
+     "end": 9.23
+    },
+    {
+     "v": "roro",
+     "t": "Gầm! Tại cậu hết! Tháp của tớ hỏng hết rồi!",
+     "start": 9.68,
+     "end": 12.72
+    },
+    {
+     "v": "narrator",
+     "t": "Tiếng gầm to đến nỗi ngọn núi lửa nhỏ giật mình phun ra một đám khói xám. Chim bay tán loạn. Còn Bông thì nép sau tàu lá chuối, mắt rưng rưng.",
+     "start": 13.17,
+     "end": 21.09
+    },
+    {
+     "v": "bong",
+     "t": "Tớ không cố ý mà. Tớ xin lỗi.",
+     "start": 21.54,
+     "end": 24.5
+    }
+   ],
+   "audio": "audio/p4.mp3",
+   "duration": 25.1,
+   "words": [
+    {
+     "w": "Ào",
+     "s": 0.49,
+     "e": 0.59,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 0.59,
+     "e": 0.73,
+     "g": 0
+    },
+    {
+     "w": "cái,",
+     "s": 0.73,
+     "e": 1.08,
+     "g": 0
+    },
+    {
+     "w": "cánh",
+     "s": 1.39,
+     "e": 1.53,
+     "g": 0
+    },
+    {
+     "w": "Bông",
+     "s": 1.53,
+     "e": 1.73,
+     "g": 0
+    },
+    {
+     "w": "chạm",
+     "s": 1.73,
+     "e": 2.03,
+     "g": 0
+    },
+    {
+     "w": "vào",
+     "s": 2.03,
+     "e": 2.13,
+     "g": 0
+    },
+    {
+     "w": "viên",
+     "s": 2.13,
+     "e": 2.35,
+     "g": 0
+    },
+    {
+     "w": "đá",
+     "s": 2.35,
+     "e": 2.55,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 2.55,
+     "e": 2.71,
+     "g": 0
+    },
+    {
+     "w": "ngọn.",
+     "s": 2.71,
+     "e": 2.99,
+     "g": 0
+    },
+    {
+     "w": "Cả",
+     "s": 3.37,
+     "e": 3.49,
+     "g": 0
+    },
+    {
+     "w": "tháp",
+     "s": 3.49,
+     "e": 3.67,
+     "g": 0
+    },
+    {
+     "w": "đổ",
+     "s": 3.67,
+     "e": 3.83,
+     "g": 0
+    },
+    {
+     "w": "rào",
+     "s": 3.83,
+     "e": 4.07,
+     "g": 0
+    },
+    {
+     "w": "rào",
+     "s": 4.07,
+     "e": 4.25,
+     "g": 0
+    },
+    {
+     "w": "xuống",
+     "s": 4.25,
+     "e": 4.47,
+     "g": 0
+    },
+    {
+     "w": "đất.",
+     "s": 4.47,
+     "e": 4.65,
+     "g": 0
+    },
+    {
+     "w": "Bếp",
+     "s": 5.05,
+     "e": 5.19,
+     "g": 0
+    },
+    {
+     "w": "lửa",
+     "s": 5.19,
+     "e": 5.43,
+     "g": 0
+    },
+    {
+     "w": "trong",
+     "s": 5.45,
+     "e": 5.55,
+     "g": 0
+    },
+    {
+     "w": "bụng",
+     "s": 5.55,
+     "e": 5.85,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 5.85,
+     "e": 6.05,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 6.05,
+     "e": 6.17,
+     "g": 0
+    },
+    {
+     "w": "bùng",
+     "s": 6.17,
+     "e": 6.33,
+     "g": 0
+    },
+    {
+     "w": "lên.",
+     "s": 6.33,
+     "e": 6.69,
+     "g": 0
+    },
+    {
+     "w": "Cậu",
+     "s": 7.01,
+     "e": 7.15,
+     "g": 0
+    },
+    {
+     "w": "há",
+     "s": 7.15,
+     "e": 7.27,
+     "g": 0
+    },
+    {
+     "w": "to",
+     "s": 7.27,
+     "e": 7.49,
+     "g": 0
+    },
+    {
+     "w": "miệng",
+     "s": 7.49,
+     "e": 7.87,
+     "g": 0
+    },
+    {
+     "w": "và",
+     "s": 7.87,
+     "e": 7.99,
+     "g": 0
+    },
+    {
+     "w": "gầm",
+     "s": 7.99,
+     "e": 8.19,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 8.19,
+     "e": 8.29,
+     "g": 0
+    },
+    {
+     "w": "tiếng",
+     "s": 8.29,
+     "e": 8.55,
+     "g": 0
+    },
+    {
+     "w": "thật",
+     "s": 8.65,
+     "e": 8.75,
+     "g": 0
+    },
+    {
+     "w": "lớn.",
+     "s": 8.75,
+     "e": 9.11,
+     "g": 0
+    },
+    {
+     "w": "Gầm!",
+     "s": 9.86,
+     "e": 10.04,
+     "g": 1
+    },
+    {
+     "w": "Tại",
+     "s": 10.28,
+     "e": 10.44,
+     "g": 1
+    },
+    {
+     "w": "cậu",
+     "s": 10.44,
+     "e": 10.66,
+     "g": 1
+    },
+    {
+     "w": "hết!",
+     "s": 10.66,
+     "e": 10.84,
+     "g": 1
+    },
+    {
+     "w": "Tháp",
+     "s": 11.16,
+     "e": 11.36,
+     "g": 1
+    },
+    {
+     "w": "của",
+     "s": 11.38,
+     "e": 11.48,
+     "g": 1
+    },
+    {
+     "w": "tớ",
+     "s": 11.48,
+     "e": 11.68,
+     "g": 1
+    },
+    {
+     "w": "hỏng",
+     "s": 11.68,
+     "e": 12.0,
+     "g": 1
+    },
+    {
+     "w": "hết",
+     "s": 12.04,
+     "e": 12.14,
+     "g": 1
+    },
+    {
+     "w": "rồi!",
+     "s": 12.14,
+     "e": 12.52,
+     "g": 1
+    },
+    {
+     "w": "Tiếng",
+     "s": 13.21,
+     "e": 13.35,
+     "g": 2
+    },
+    {
+     "w": "gầm",
+     "s": 13.35,
+     "e": 13.53,
+     "g": 2
+    },
+    {
+     "w": "to",
+     "s": 13.53,
+     "e": 13.75,
+     "g": 2
+    },
+    {
+     "w": "đến",
+     "s": 13.75,
+     "e": 13.97,
+     "g": 2
+    },
+    {
+     "w": "nỗi",
+     "s": 13.97,
+     "e": 14.15,
+     "g": 2
+    },
+    {
+     "w": "ngọn",
+     "s": 14.15,
+     "e": 14.31,
+     "g": 2
+    },
+    {
+     "w": "núi",
+     "s": 14.31,
+     "e": 14.57,
+     "g": 2
+    },
+    {
+     "w": "lửa",
+     "s": 14.57,
+     "e": 14.75,
+     "g": 2
+    },
+    {
+     "w": "nhỏ",
+     "s": 14.75,
+     "e": 14.95,
+     "g": 2
+    },
+    {
+     "w": "giật",
+     "s": 14.95,
+     "e": 15.15,
+     "g": 2
+    },
+    {
+     "w": "mình",
+     "s": 15.15,
+     "e": 15.31,
+     "g": 2
+    },
+    {
+     "w": "phun",
+     "s": 15.31,
+     "e": 15.59,
+     "g": 2
+    },
+    {
+     "w": "ra",
+     "s": 15.59,
+     "e": 15.71,
+     "g": 2
+    },
+    {
+     "w": "một",
+     "s": 15.71,
+     "e": 15.83,
+     "g": 2
+    },
+    {
+     "w": "đám",
+     "s": 15.83,
+     "e": 16.09,
+     "g": 2
+    },
+    {
+     "w": "khói",
+     "s": 16.09,
+     "e": 16.33,
+     "g": 2
+    },
+    {
+     "w": "xám.",
+     "s": 16.33,
+     "e": 16.71,
+     "g": 2
+    },
+    {
+     "w": "Chim",
+     "s": 17.19,
+     "e": 17.31,
+     "g": 2
+    },
+    {
+     "w": "bay",
+     "s": 17.31,
+     "e": 17.47,
+     "g": 2
+    },
+    {
+     "w": "tán",
+     "s": 17.47,
+     "e": 17.75,
+     "g": 2
+    },
+    {
+     "w": "loạn.",
+     "s": 17.75,
+     "e": 17.99,
+     "g": 2
+    },
+    {
+     "w": "Còn",
+     "s": 18.41,
+     "e": 18.53,
+     "g": 2
+    },
+    {
+     "w": "Bông",
+     "s": 18.53,
+     "e": 18.75,
+     "g": 2
+    },
+    {
+     "w": "thì",
+     "s": 18.75,
+     "e": 18.93,
+     "g": 2
+    },
+    {
+     "w": "nép",
+     "s": 18.93,
+     "e": 19.17,
+     "g": 2
+    },
+    {
+     "w": "sau",
+     "s": 19.19,
+     "e": 19.29,
+     "g": 2
+    },
+    {
+     "w": "tàu",
+     "s": 19.29,
+     "e": 19.55,
+     "g": 2
+    },
+    {
+     "w": "lá",
+     "s": 19.55,
+     "e": 19.61,
+     "g": 2
+    },
+    {
+     "w": "chuối,",
+     "s": 19.61,
+     "e": 20.11,
+     "g": 2
+    },
+    {
+     "w": "mắt",
+     "s": 20.23,
+     "e": 20.41,
+     "g": 2
+    },
+    {
+     "w": "rưng",
+     "s": 20.41,
+     "e": 20.65,
+     "g": 2
+    },
+    {
+     "w": "rưng.",
+     "s": 20.65,
+     "e": 20.97,
+     "g": 2
+    },
+    {
+     "w": "Tớ",
+     "s": 21.64,
+     "e": 21.78,
+     "g": 3
+    },
+    {
+     "w": "không",
+     "s": 21.78,
+     "e": 21.98,
+     "g": 3
+    },
+    {
+     "w": "cố",
+     "s": 21.98,
+     "e": 22.28,
+     "g": 3
+    },
+    {
+     "w": "ý",
+     "s": 22.28,
+     "e": 22.46,
+     "g": 3
+    },
+    {
+     "w": "mà.",
+     "s": 22.46,
+     "e": 22.88,
+     "g": 3
+    },
+    {
+     "w": "Tớ",
+     "s": 23.52,
+     "e": 23.68,
+     "g": 3
+    },
+    {
+     "w": "xin",
+     "s": 23.68,
+     "e": 23.94,
+     "g": 3
+    },
+    {
+     "w": "lỗi.",
+     "s": 23.94,
+     "e": 24.36,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "chapter": "Chương 5",
+   "title": "Ông Ốc dạy thở",
+   "image": "images/page5.webp",
+   "music": "music/m-tho.mp3",
+   "mood": "dusk",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page illustration, same handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field) and same characters as the reference. Soft blue-violet dusk in a cosy Vietnamese dinosaur valley: miniature terraced rice paddies, felt bamboo and banana leaves, and a small sleepy volcano shaped like a conical hat in the background. GRANDPA SNAIL Ong Oc (slow old snail, brown spiral shell, kind sleepy eyes, small round glasses on his eye-stalks) sits calmly on a mossy rock holding up one small pink felt flower toward RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck), who sits on the ground with eyes closed, cheeks puffed, gently blowing air like blowing out a candle, one tiny arm hugging his own belly; the grey cloud over the little volcano is turning into a soft pink wisp. BONG the tiny pink pterodactyl chick (wide soft felt wings, big friendly eyes, little yellow beak, NO bandana) is landing beside Rô Rô, smiling shyly. Three separate characters clearly visible. Calm, warm, gentle, child-friendly. Absolutely no text, no letters, no signs, no numbers anywhere.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Trên tảng đá rêu, ông Ốc chậm rãi bò ra. Ông đã sống ở thung lũng này lâu lắm, và ông biết cách ru núi lửa ngủ.",
+     "start": 0.35,
+     "end": 7.07
+    },
+    {
+     "v": "oc",
+     "t": "Cháu ơi, hít vào như ngửi một bông hoa. Rồi thổi ra thật chậm, như thổi tắt một ngọn nến.",
+     "start": 7.52,
+     "end": 14.32
+    },
+    {
+     "v": "narrator",
+     "t": "Rô Rô nhắm mắt. Ngửi hoa. Thổi nến. Một, hai, ba. Bếp lửa trong bụng nhỏ dần, rồi chỉ còn ấm ấm như nắng chiều.",
+     "start": 14.77,
+     "end": 21.57
+    },
+    {
+     "v": "roro",
+     "t": "Bông ơi, tớ xin lỗi vì đã gầm to. Mình xếp lại cùng nhau nhé?",
+     "start": 22.02,
+     "end": 26.1
+    },
+    {
+     "v": "narrator",
+     "t": "Tháp mới không cao bằng tháp cũ, nhưng là tháp đẹp nhất thung lũng, vì có hai bạn cùng xếp.",
+     "start": 26.55,
+     "end": 31.59
+    }
+   ],
+   "audio": "audio/p5.mp3",
+   "duration": 32.19,
+   "words": [
+    {
+     "w": "Trên",
+     "s": 0.49,
+     "e": 0.63,
+     "g": 0
+    },
+    {
+     "w": "tảng",
+     "s": 0.63,
+     "e": 0.81,
+     "g": 0
+    },
+    {
+     "w": "đá",
+     "s": 0.81,
+     "e": 1.03,
+     "g": 0
+    },
+    {
+     "w": "rêu,",
+     "s": 1.03,
+     "e": 1.39,
+     "g": 0
+    },
+    {
+     "w": "ông",
+     "s": 1.69,
+     "e": 1.83,
+     "g": 0
+    },
+    {
+     "w": "Ốc",
+     "s": 1.83,
+     "e": 2.11,
+     "g": 0
+    },
+    {
+     "w": "chậm",
+     "s": 2.11,
+     "e": 2.33,
+     "g": 0
+    },
+    {
+     "w": "rãi",
+     "s": 2.33,
+     "e": 2.53,
+     "g": 0
+    },
+    {
+     "w": "bò",
+     "s": 2.53,
+     "e": 2.73,
+     "g": 0
+    },
+    {
+     "w": "ra.",
+     "s": 2.73,
+     "e": 3.07,
+     "g": 0
+    },
+    {
+     "w": "Ông",
+     "s": 3.39,
+     "e": 3.55,
+     "g": 0
+    },
+    {
+     "w": "đã",
+     "s": 3.55,
+     "e": 3.67,
+     "g": 0
+    },
+    {
+     "w": "sống",
+     "s": 3.67,
+     "e": 3.91,
+     "g": 0
+    },
+    {
+     "w": "ở",
+     "s": 3.91,
+     "e": 4.05,
+     "g": 0
+    },
+    {
+     "w": "thung",
+     "s": 4.05,
+     "e": 4.23,
+     "g": 0
+    },
+    {
+     "w": "lũng",
+     "s": 4.23,
+     "e": 4.43,
+     "g": 0
+    },
+    {
+     "w": "này",
+     "s": 4.43,
+     "e": 4.63,
+     "g": 0
+    },
+    {
+     "w": "lâu",
+     "s": 4.63,
+     "e": 4.91,
+     "g": 0
+    },
+    {
+     "w": "lắm,",
+     "s": 4.91,
+     "e": 5.21,
+     "g": 0
+    },
+    {
+     "w": "và",
+     "s": 5.47,
+     "e": 5.59,
+     "g": 0
+    },
+    {
+     "w": "ông",
+     "s": 5.59,
+     "e": 5.75,
+     "g": 0
+    },
+    {
+     "w": "biết",
+     "s": 5.75,
+     "e": 5.87,
+     "g": 0
+    },
+    {
+     "w": "cách",
+     "s": 5.87,
+     "e": 6.01,
+     "g": 0
+    },
+    {
+     "w": "ru",
+     "s": 6.01,
+     "e": 6.25,
+     "g": 0
+    },
+    {
+     "w": "núi",
+     "s": 6.25,
+     "e": 6.55,
+     "g": 0
+    },
+    {
+     "w": "lửa",
+     "s": 6.55,
+     "e": 6.69,
+     "g": 0
+    },
+    {
+     "w": "ngủ.",
+     "s": 6.69,
+     "e": 6.97,
+     "g": 0
+    },
+    {
+     "w": "Cháu",
+     "s": 7.6,
+     "e": 7.8,
+     "g": 1
+    },
+    {
+     "w": "ơi,",
+     "s": 7.8,
+     "e": 8.1,
+     "g": 1
+    },
+    {
+     "w": "hít",
+     "s": 8.48,
+     "e": 8.66,
+     "g": 1
+    },
+    {
+     "w": "vào",
+     "s": 8.72,
+     "e": 8.86,
+     "g": 1
+    },
+    {
+     "w": "như",
+     "s": 8.86,
+     "e": 9.08,
+     "g": 1
+    },
+    {
+     "w": "ngửi",
+     "s": 9.08,
+     "e": 9.42,
+     "g": 1
+    },
+    {
+     "w": "một",
+     "s": 9.42,
+     "e": 9.58,
+     "g": 1
+    },
+    {
+     "w": "bông",
+     "s": 9.58,
+     "e": 9.88,
+     "g": 1
+    },
+    {
+     "w": "hoa.",
+     "s": 9.88,
+     "e": 10.22,
+     "g": 1
+    },
+    {
+     "w": "Rồi",
+     "s": 10.82,
+     "e": 10.98,
+     "g": 1
+    },
+    {
+     "w": "thổi",
+     "s": 10.98,
+     "e": 11.22,
+     "g": 1
+    },
+    {
+     "w": "ra",
+     "s": 11.22,
+     "e": 11.42,
+     "g": 1
+    },
+    {
+     "w": "thật",
+     "s": 11.42,
+     "e": 11.68,
+     "g": 1
+    },
+    {
+     "w": "chậm,",
+     "s": 11.68,
+     "e": 11.78,
+     "g": 1
+    },
+    {
+     "w": "như",
+     "s": 12.4,
+     "e": 12.52,
+     "g": 1
+    },
+    {
+     "w": "thổi",
+     "s": 12.52,
+     "e": 12.8,
+     "g": 1
+    },
+    {
+     "w": "tắt",
+     "s": 12.8,
+     "e": 13.04,
+     "g": 1
+    },
+    {
+     "w": "một",
+     "s": 13.08,
+     "e": 13.24,
+     "g": 1
+    },
+    {
+     "w": "ngọn",
+     "s": 13.24,
+     "e": 13.6,
+     "g": 1
+    },
+    {
+     "w": "nến.",
+     "s": 13.6,
+     "e": 14.0,
+     "g": 1
+    },
+    {
+     "w": "Rô",
+     "s": 14.85,
+     "e": 14.85,
+     "g": 2
+    },
+    {
+     "w": "Rô",
+     "s": 14.85,
+     "e": 15.09,
+     "g": 2
+    },
+    {
+     "w": "nhắm",
+     "s": 15.09,
+     "e": 15.31,
+     "g": 2
+    },
+    {
+     "w": "mắt.",
+     "s": 15.31,
+     "e": 15.47,
+     "g": 2
+    },
+    {
+     "w": "Ngửi",
+     "s": 15.99,
+     "e": 16.19,
+     "g": 2
+    },
+    {
+     "w": "hoa.",
+     "s": 16.19,
+     "e": 16.29,
+     "g": 2
+    },
+    {
+     "w": "Thổi",
+     "s": 16.57,
+     "e": 16.67,
+     "g": 2
+    },
+    {
+     "w": "nến.",
+     "s": 16.67,
+     "e": 17.15,
+     "g": 2
+    },
+    {
+     "w": "Một,",
+     "s": 17.17,
+     "e": 17.33,
+     "g": 2
+    },
+    {
+     "w": "hai,",
+     "s": 17.61,
+     "e": 17.75,
+     "g": 2
+    },
+    {
+     "w": "ba.",
+     "s": 17.81,
+     "e": 18.03,
+     "g": 2
+    },
+    {
+     "w": "Bếp",
+     "s": 18.31,
+     "e": 18.47,
+     "g": 2
+    },
+    {
+     "w": "lửa",
+     "s": 18.47,
+     "e": 18.67,
+     "g": 2
+    },
+    {
+     "w": "trong",
+     "s": 18.67,
+     "e": 18.77,
+     "g": 2
+    },
+    {
+     "w": "bụng",
+     "s": 18.77,
+     "e": 19.01,
+     "g": 2
+    },
+    {
+     "w": "nhỏ",
+     "s": 19.01,
+     "e": 19.17,
+     "g": 2
+    },
+    {
+     "w": "dần,",
+     "s": 19.17,
+     "e": 19.51,
+     "g": 2
+    },
+    {
+     "w": "rồi",
+     "s": 19.77,
+     "e": 19.87,
+     "g": 2
+    },
+    {
+     "w": "chỉ",
+     "s": 19.87,
+     "e": 20.05,
+     "g": 2
+    },
+    {
+     "w": "còn",
+     "s": 20.05,
+     "e": 20.17,
+     "g": 2
+    },
+    {
+     "w": "ấm",
+     "s": 20.17,
+     "e": 20.45,
+     "g": 2
+    },
+    {
+     "w": "ấm",
+     "s": 20.45,
+     "e": 20.69,
+     "g": 2
+    },
+    {
+     "w": "như",
+     "s": 20.69,
+     "e": 20.81,
+     "g": 2
+    },
+    {
+     "w": "nắng",
+     "s": 20.81,
+     "e": 21.03,
+     "g": 2
+    },
+    {
+     "w": "chiều.",
+     "s": 21.03,
+     "e": 21.45,
+     "g": 2
+    },
+    {
+     "w": "Bông",
+     "s": 22.14,
+     "e": 22.26,
+     "g": 3
+    },
+    {
+     "w": "ơi,",
+     "s": 22.26,
+     "e": 22.58,
+     "g": 3
+    },
+    {
+     "w": "tớ",
+     "s": 22.82,
+     "e": 22.94,
+     "g": 3
+    },
+    {
+     "w": "xin",
+     "s": 22.94,
+     "e": 23.14,
+     "g": 3
+    },
+    {
+     "w": "lỗi",
+     "s": 23.14,
+     "e": 23.34,
+     "g": 3
+    },
+    {
+     "w": "vì",
+     "s": 23.34,
+     "e": 23.48,
+     "g": 3
+    },
+    {
+     "w": "đã",
+     "s": 23.48,
+     "e": 23.68,
+     "g": 3
+    },
+    {
+     "w": "gầm",
+     "s": 23.68,
+     "e": 23.92,
+     "g": 3
+    },
+    {
+     "w": "to.",
+     "s": 23.92,
+     "e": 24.28,
+     "g": 3
+    },
+    {
+     "w": "Mình",
+     "s": 24.54,
+     "e": 24.7,
+     "g": 3
+    },
+    {
+     "w": "xếp",
+     "s": 24.7,
+     "e": 24.94,
+     "g": 3
+    },
+    {
+     "w": "lại",
+     "s": 24.94,
+     "e": 25.08,
+     "g": 3
+    },
+    {
+     "w": "cùng",
+     "s": 25.08,
+     "e": 25.26,
+     "g": 3
+    },
+    {
+     "w": "nhau",
+     "s": 25.26,
+     "e": 25.52,
+     "g": 3
+    },
+    {
+     "w": "nhé?",
+     "s": 25.52,
+     "e": 25.76,
+     "g": 3
+    },
+    {
+     "w": "Tháp",
+     "s": 26.67,
+     "e": 26.83,
+     "g": 4
+    },
+    {
+     "w": "mới",
+     "s": 26.85,
+     "e": 27.03,
+     "g": 4
+    },
+    {
+     "w": "không",
+     "s": 27.03,
+     "e": 27.27,
+     "g": 4
+    },
+    {
+     "w": "cao",
+     "s": 27.27,
+     "e": 27.57,
+     "g": 4
+    },
+    {
+     "w": "bằng",
+     "s": 27.57,
+     "e": 27.69,
+     "g": 4
+    },
+    {
+     "w": "tháp",
+     "s": 27.69,
+     "e": 27.95,
+     "g": 4
+    },
+    {
+     "w": "cũ,",
+     "s": 27.95,
+     "e": 28.27,
+     "g": 4
+    },
+    {
+     "w": "nhưng",
+     "s": 28.63,
+     "e": 28.69,
+     "g": 4
+    },
+    {
+     "w": "là",
+     "s": 28.69,
+     "e": 28.85,
+     "g": 4
+    },
+    {
+     "w": "tháp",
+     "s": 28.85,
+     "e": 29.07,
+     "g": 4
+    },
+    {
+     "w": "đẹp",
+     "s": 29.07,
+     "e": 29.31,
+     "g": 4
+    },
+    {
+     "w": "nhất",
+     "s": 29.31,
+     "e": 29.43,
+     "g": 4
+    },
+    {
+     "w": "thung",
+     "s": 29.43,
+     "e": 29.69,
+     "g": 4
+    },
+    {
+     "w": "lũng,",
+     "s": 29.69,
+     "e": 30.03,
+     "g": 4
+    },
+    {
+     "w": "vì",
+     "s": 30.29,
+     "e": 30.39,
+     "g": 4
+    },
+    {
+     "w": "có",
+     "s": 30.39,
+     "e": 30.59,
+     "g": 4
+    },
+    {
+     "w": "hai",
+     "s": 30.59,
+     "e": 30.77,
+     "g": 4
+    },
+    {
+     "w": "bạn",
+     "s": 30.77,
+     "e": 30.95,
+     "g": 4
+    },
+    {
+     "w": "cùng",
+     "s": 30.95,
+     "e": 31.15,
+     "g": 4
+    },
+    {
+     "w": "xếp.",
+     "s": 31.15,
+     "e": 31.53,
+     "g": 4
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "chapter": "Chương 6",
+   "title": "Núi lửa ngủ rồi",
+   "image": "images/page6.webp",
+   "music": "music/m-ru.mp3",
+   "mood": "night",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page illustration, same handmade clay stop-motion diorama style (soft hand-sculpted plasticine characters with gentle fingerprint texture, felt and fabric props, miniature paper plants, warm soft studio lighting, shallow depth of field) and same characters as the reference. Peaceful starry night in a cosy Vietnamese dinosaur valley: miniature terraced rice paddies, felt bamboo and banana leaves, and a small sleepy volcano shaped like a conical hat in the background, the little volcano now dark and quiet with one tiny warm glow at its top like a night light. RO RO the baby T-rex (small round mint-green clay body, cream belly, tiny arms, big round amber eyes, three little orange spikes along his back, red bandana knotted at the neck) curls up asleep in his round felt nest of banana leaves, red bandana still on, a tiny smile, belly rising; MAMA DINO (tall gentle mint-green T-rex, cream belly, soft eyes, a pink lotus flower tucked behind her head) gently tucks a leaf blanket over him; BONG the tiny pink pterodactyl chick (wide soft felt wings, big friendly eyes, little yellow beak, NO bandana) sleeps on a nearby lotus leaf; GRANDPA SNAIL Ong Oc (slow old snail, brown spiral shell, kind sleepy eyes, small round glasses on his eye-stalks) dozes on his rock. A small finished stone tower stands by the nest. Deep indigo and soft gold palette, very calm, sleepy, child-friendly. Absolutely no text, no letters, no signs, no numbers anywhere.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Đêm xuống. Ngọn núi lửa nhỏ đã ngủ say, chỉ còn một đốm sáng ấm trên đỉnh như chiếc đèn ngủ. Mẹ đắp cho Rô Rô tấm chăn lá chuối thật êm.",
+     "start": 0.35,
+     "end": 8.51
+    },
+    {
+     "v": "me",
+     "t": "Hôm nay con đã làm gì khi bụng nóng lên nào?",
+     "start": 8.96,
+     "end": 11.36
+    },
+    {
+     "v": "roro",
+     "t": "Con ngửi hoa, thổi nến, rồi nói xin lỗi Bông ạ.",
+     "start": 11.81,
+     "end": 14.69
+    },
+    {
+     "v": "narrator",
+     "t": "Mẹ hôn lên trán cậu. Rô Rô hít vào thật sâu, thở ra thật chậm. Bụng cậu lên xuống nhẹ như sóng suối. Và cả thung lũng cùng ngủ ngon.",
+     "start": 15.14,
+     "end": 23.22
+    }
+   ],
+   "audio": "audio/p6.mp3",
+   "duration": 23.82,
+   "words": [
+    {
+     "w": "Đêm",
+     "s": 0.43,
+     "e": 0.57,
+     "g": 0
+    },
+    {
+     "w": "xuống.",
+     "s": 0.57,
+     "e": 0.99,
+     "g": 0
+    },
+    {
+     "w": "Ngọn",
+     "s": 1.35,
+     "e": 1.47,
+     "g": 0
+    },
+    {
+     "w": "núi",
+     "s": 1.47,
+     "e": 1.71,
+     "g": 0
+    },
+    {
+     "w": "lửa",
+     "s": 1.71,
+     "e": 1.91,
+     "g": 0
+    },
+    {
+     "w": "nhỏ",
+     "s": 1.91,
+     "e": 2.09,
+     "g": 0
+    },
+    {
+     "w": "đã",
+     "s": 2.09,
+     "e": 2.21,
+     "g": 0
+    },
+    {
+     "w": "ngủ",
+     "s": 2.21,
+     "e": 2.45,
+     "g": 0
+    },
+    {
+     "w": "say,",
+     "s": 2.45,
+     "e": 2.83,
+     "g": 0
+    },
+    {
+     "w": "chỉ",
+     "s": 3.07,
+     "e": 3.13,
+     "g": 0
+    },
+    {
+     "w": "còn",
+     "s": 3.13,
+     "e": 3.33,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 3.33,
+     "e": 3.49,
+     "g": 0
+    },
+    {
+     "w": "đốm",
+     "s": 3.49,
+     "e": 3.75,
+     "g": 0
+    },
+    {
+     "w": "sáng",
+     "s": 3.75,
+     "e": 3.99,
+     "g": 0
+    },
+    {
+     "w": "ấm",
+     "s": 3.99,
+     "e": 4.21,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 4.21,
+     "e": 4.41,
+     "g": 0
+    },
+    {
+     "w": "đỉnh",
+     "s": 4.41,
+     "e": 4.75,
+     "g": 0
+    },
+    {
+     "w": "như",
+     "s": 4.75,
+     "e": 5.01,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 5.13,
+     "e": 5.23,
+     "g": 0
+    },
+    {
+     "w": "đèn",
+     "s": 5.23,
+     "e": 5.35,
+     "g": 0
+    },
+    {
+     "w": "ngủ.",
+     "s": 5.35,
+     "e": 5.69,
+     "g": 0
+    },
+    {
+     "w": "Mẹ",
+     "s": 6.13,
+     "e": 6.25,
+     "g": 0
+    },
+    {
+     "w": "đắp",
+     "s": 6.25,
+     "e": 6.47,
+     "g": 0
+    },
+    {
+     "w": "cho",
+     "s": 6.51,
+     "e": 6.61,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 6.61,
+     "e": 6.93,
+     "g": 0
+    },
+    {
+     "w": "Rô",
+     "s": 6.93,
+     "e": 7.01,
+     "g": 0
+    },
+    {
+     "w": "tấm",
+     "s": 7.01,
+     "e": 7.17,
+     "g": 0
+    },
+    {
+     "w": "chăn",
+     "s": 7.17,
+     "e": 7.37,
+     "g": 0
+    },
+    {
+     "w": "lá",
+     "s": 7.37,
+     "e": 7.55,
+     "g": 0
+    },
+    {
+     "w": "chuối",
+     "s": 7.55,
+     "e": 7.85,
+     "g": 0
+    },
+    {
+     "w": "thật",
+     "s": 7.85,
+     "e": 8.03,
+     "g": 0
+    },
+    {
+     "w": "êm.",
+     "s": 8.03,
+     "e": 8.13,
+     "g": 0
+    },
+    {
+     "w": "Hôm",
+     "s": 9.04,
+     "e": 9.18,
+     "g": 1
+    },
+    {
+     "w": "nay",
+     "s": 9.18,
+     "e": 9.32,
+     "g": 1
+    },
+    {
+     "w": "con",
+     "s": 9.32,
+     "e": 9.48,
+     "g": 1
+    },
+    {
+     "w": "đã",
+     "s": 9.48,
+     "e": 9.66,
+     "g": 1
+    },
+    {
+     "w": "làm",
+     "s": 9.66,
+     "e": 9.86,
+     "g": 1
+    },
+    {
+     "w": "gì",
+     "s": 9.86,
+     "e": 10.04,
+     "g": 1
+    },
+    {
+     "w": "khi",
+     "s": 10.04,
+     "e": 10.2,
+     "g": 1
+    },
+    {
+     "w": "bụng",
+     "s": 10.2,
+     "e": 10.46,
+     "g": 1
+    },
+    {
+     "w": "nóng",
+     "s": 10.46,
+     "e": 10.64,
+     "g": 1
+    },
+    {
+     "w": "lên",
+     "s": 10.64,
+     "e": 10.76,
+     "g": 1
+    },
+    {
+     "w": "nào?",
+     "s": 10.76,
+     "e": 11.04,
+     "g": 1
+    },
+    {
+     "w": "Con",
+     "s": 12.01,
+     "e": 12.01,
+     "g": 2
+    },
+    {
+     "w": "ngửi",
+     "s": 12.01,
+     "e": 12.27,
+     "g": 2
+    },
+    {
+     "w": "hoa,",
+     "s": 12.27,
+     "e": 12.57,
+     "g": 2
+    },
+    {
+     "w": "thổi",
+     "s": 12.63,
+     "e": 12.75,
+     "g": 2
+    },
+    {
+     "w": "nến,",
+     "s": 12.75,
+     "e": 13.15,
+     "g": 2
+    },
+    {
+     "w": "rồi",
+     "s": 13.33,
+     "e": 13.43,
+     "g": 2
+    },
+    {
+     "w": "nói",
+     "s": 13.43,
+     "e": 13.65,
+     "g": 2
+    },
+    {
+     "w": "xin",
+     "s": 13.65,
+     "e": 13.93,
+     "g": 2
+    },
+    {
+     "w": "lỗi",
+     "s": 13.93,
+     "e": 14.09,
+     "g": 2
+    },
+    {
+     "w": "Bông",
+     "s": 14.09,
+     "e": 14.31,
+     "g": 2
+    },
+    {
+     "w": "ạ.",
+     "s": 14.31,
+     "e": 14.55,
+     "g": 2
+    },
+    {
+     "w": "Mẹ",
+     "s": 15.24,
+     "e": 15.36,
+     "g": 3
+    },
+    {
+     "w": "hôn",
+     "s": 15.36,
+     "e": 15.56,
+     "g": 3
+    },
+    {
+     "w": "lên",
+     "s": 15.56,
+     "e": 15.72,
+     "g": 3
+    },
+    {
+     "w": "trán",
+     "s": 15.72,
+     "e": 15.96,
+     "g": 3
+    },
+    {
+     "w": "cậu.",
+     "s": 15.96,
+     "e": 16.22,
+     "g": 3
+    },
+    {
+     "w": "Rô",
+     "s": 16.62,
+     "e": 16.76,
+     "g": 3
+    },
+    {
+     "w": "Rô",
+     "s": 16.76,
+     "e": 16.9,
+     "g": 3
+    },
+    {
+     "w": "hít",
+     "s": 16.9,
+     "e": 17.1,
+     "g": 3
+    },
+    {
+     "w": "vào",
+     "s": 17.16,
+     "e": 17.26,
+     "g": 3
+    },
+    {
+     "w": "thật",
+     "s": 17.26,
+     "e": 17.5,
+     "g": 3
+    },
+    {
+     "w": "sâu,",
+     "s": 17.5,
+     "e": 17.6,
+     "g": 3
+    },
+    {
+     "w": "thở",
+     "s": 18.12,
+     "e": 18.26,
+     "g": 3
+    },
+    {
+     "w": "ra",
+     "s": 18.26,
+     "e": 18.42,
+     "g": 3
+    },
+    {
+     "w": "thật",
+     "s": 18.42,
+     "e": 18.6,
+     "g": 3
+    },
+    {
+     "w": "chậm.",
+     "s": 18.6,
+     "e": 19.05,
+     "g": 3
+    },
+    {
+     "w": "Bụng",
+     "s": 19.32,
+     "e": 19.48,
+     "g": 3
+    },
+    {
+     "w": "cậu",
+     "s": 19.54,
+     "e": 19.7,
+     "g": 3
+    },
+    {
+     "w": "lên",
+     "s": 19.7,
+     "e": 19.82,
+     "g": 3
+    },
+    {
+     "w": "xuống",
+     "s": 19.82,
+     "e": 20.08,
+     "g": 3
+    },
+    {
+     "w": "nhẹ",
+     "s": 20.08,
+     "e": 20.3,
+     "g": 3
+    },
+    {
+     "w": "như",
+     "s": 20.3,
+     "e": 20.5,
+     "g": 3
+    },
+    {
+     "w": "sóng",
+     "s": 20.5,
+     "e": 20.76,
+     "g": 3
+    },
+    {
+     "w": "suối.",
+     "s": 20.76,
+     "e": 21.18,
+     "g": 3
+    },
+    {
+     "w": "Và",
+     "s": 21.56,
+     "e": 21.56,
+     "g": 3
+    },
+    {
+     "w": "cả",
+     "s": 21.56,
+     "e": 21.78,
+     "g": 3
+    },
+    {
+     "w": "thung",
+     "s": 21.78,
+     "e": 22.02,
+     "g": 3
+    },
+    {
+     "w": "lũng",
+     "s": 22.02,
+     "e": 22.26,
+     "g": 3
+    },
+    {
+     "w": "cùng",
+     "s": 22.26,
+     "e": 22.46,
+     "g": 3
+    },
+    {
+     "w": "ngủ",
+     "s": 22.46,
+     "e": 22.66,
+     "g": 3
+    },
+    {
+     "w": "ngon.",
+     "s": 22.66,
+     "e": 23.1,
+     "g": 3
+    }
+   ]
+  }
+ ],
+ "ending": {
+  "title": "Hết",
+  "message": "Ai cũng có lúc giận, giận là chuyện bình thường. Khi bụng nóng lên, bé hãy ngửi hoa, thổi nến, đếm một hai ba rồi nói ra bằng lời nhé. Hôm nay bé có lúc nào giận không? Bé đã làm gì cho hết giận?",
+  "image": "images/page6.webp",
+  "music": "music/m-ru.mp3"
+ },
+ "music_prompts": {
+  "m-cover": "Playful warm instrumental children's storybook theme, ukulele, marimba, glockenspiel, soft hand claps, light Vietnamese dan tranh zither accents, 92 BPM, C major, bouncy and cosy like a stop-motion cartoon, seamless loopable, no vocals",
+  "m-ngay": "Sunny cheerful children's underscore, pizzicato strings, marimba, toy piano, bamboo flute, gentle shaker, 100 BPM, G major, curious and busy, like building and playing outdoors, seamless loopable, no vocals",
+  "m-gian": "Tense but child-friendly cartoon underscore, low cello pulses, timpani rolls, rising woodwinds, a few mischievous xylophone hits, 84 BPM, D minor, dramatic yet gentle, resolves softly at the end, seamless loopable, no vocals",
+  "m-tho": "Calm breathing meditation underscore for children, slow felt piano, warm pad, soft harp arpeggios, Vietnamese dan bau tones, 60 BPM, F major, in-and-out breathing rhythm, soothing and kind, seamless loopable, no vocals, no percussion",
+  "m-ru": "Gentle lullaby, music box, soft celesta, warm nylon guitar, quiet strings pad, distant crickets feeling, 58 BPM, D major, very calm bedtime, seamless loopable, no vocals, no drums"
+ }
+}

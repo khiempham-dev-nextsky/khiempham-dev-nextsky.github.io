@@ -1,0 +1,3377 @@
+{
+ "id": "muop-va-chuyen-tau-may",
+ "title": "Mướp và Chuyến Tàu Mây",
+ "subtitle": "Truyện tranh màu nước có giọng kể và nhạc",
+ "tagline": "Một tấm vé màu cam rơi xuống mái nhà, và chú mèo con Mướp được mời làm soát vé cho chuyến tàu chạy trên mây.",
+ "author": "Truyện gốc · Minh hoạ phong cách màu nước",
+ "tags": [
+  "Mèo con",
+  "Phiêu lưu kỳ ảo",
+  "Tình bạn"
+ ],
+ "trend_sources": [
+  "https://www.mediametrie.fr/en/audiences-and-results/tv-video-worldwide/kids-tv-report-animation-trends",
+  "https://kidscreen.com/2026/11/17/ksa-2027-offbeat-storytelling-shines-in-the-shortlist-for-best-new-kids-series/"
+ ],
+ "fg": null,
+ "cover": {
+  "image": "images/cover.webp",
+  "music": "music/m-cover.mp3"
+ },
+ "voices": {
+  "narrator": {
+   "name": "Người kể",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2"
+  },
+  "muop": {
+   "name": "Mướp",
+   "voice_id": "cgSgspJ2msm6clMCkdW9"
+  },
+  "cu": {
+   "name": "Bác Cú",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb"
+  },
+  "ti": {
+   "name": "Bé Tí",
+   "voice_id": "jBpfuIE2acCO8z3wKNLl"
+  },
+  "mayxam": {
+   "name": "Mây Xám",
+   "voice_id": "pqHfZKP75CvOlQylNhV4"
+  }
+ },
+ "art": {
+  "style": "soft anime-inspired watercolor and gouache picture-book style (gentle hand-painted textures, warm pastel palette, clean soft linework)",
+  "reference": "characters",
+  "characters": {
+   "aspect_ratio": "16:9",
+   "prompt": "Character reference sheet in a soft anime-inspired watercolor and gouache picture-book style (gentle hand-painted textures, warm pastel palette, clean soft linework). Main character: MUOP, a small chubby orange-and-cream tabby kitten with big round amber eyes, a white chest patch and white sock paws, wearing a tiny navy-blue train conductor cap with a gold star badge and a small brass ticket punch on a strap. Shown in three poses side by side: standing proudly saluting, leaning out of a window pointing, curled up asleep. Next to him: BAC CU, a kind round barn owl tram driver with a cream face, soft brown feathers, little round spectacles and a long red-and-white striped scarf. Plain warm off-white paper background, no text, no labels."
+  },
+  "cover": {
+   "aspect_ratio": "3:4",
+   "prompt": "Storybook cover, same soft anime-inspired watercolor and gouache style and same characters as the reference. A small cream-and-sky-blue vintage tram with glowing round windows rides along a rail made of fluffy clouds across a deep blue starry night sky, above sleepy Vietnamese old-town rooftops with yellow walls, red tiled roofs and paper lanterns. In the front window: MUOP the orange tabby kitten (navy conductor cap with gold star, NO glasses, NO scarf) waving happily; beside him in the driver seat BAC CU the barn owl wearing round spectacles and a red-white striped scarf. Two separate characters clearly visible. Leave clean empty sky in the top third for a title. Absolutely no text, letters, signs or numbers anywhere."
+  },
+  "fg": {
+   "aspect_ratio": "16:9",
+   "no_reference": true,
+   "prompt": "Foreground decorative layer for a watercolor picture book pop-up: a single horizontal border strip of soft fluffy cream-white and pale lavender watercolor clouds with gentle blue shadows, a few tiny gold paper stars, along the BOTTOM edge only, varying heights like rolling cloud hills, soft anime-inspired watercolor and gouache texture, cut-paper edge outline. The entire area above the clouds is pure flat solid bright green (#00FF00) with nothing in it. No characters, no text."
+  }
+ },
+ "pages": [
+  {
+   "id": "p1",
+   "chapter": "Chương 1",
+   "title": "Tấm vé màu cam",
+   "image": "images/page1.webp",
+   "music": "music/m-dem.mp3",
+   "mood": "night",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page, same soft anime-inspired watercolor and gouache style and same characters as the reference. Night on a red-tiled rooftop of an old Vietnamese town house, paper lanterns below, big moon. MUOP the orange tabby kitten (navy conductor cap with gold star) stands on tiptoe catching a glowing orange paper ticket fluttering in the wind, while a small cream-and-sky-blue cloud tram with warm glowing windows glides down out of the clouds toward the roof. Magical, curious mood, deep blue and warm orange palette. No text.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Đêm rằm, phố cổ ngủ say dưới những chiếc đèn lồng. Chỉ có mèo con Mướp vẫn ngồi trên mái ngói, ngắm trăng tròn như chiếc bánh. Bỗng một tấm vé màu cam lấp lánh bay vèo qua. Mướp nhón chân chộp lấy. Ngay lúc ấy, một chiếc tàu điện nhỏ chạy trên mây từ từ hạ xuống, và một bác cú mèo đeo kính đáp nhẹ lên mái nhà.",
+     "start": 0.35,
+     "end": 19.79
+    },
+    {
+     "v": "cu",
+     "t": "Chào cháu! Ai bắt được tấm vé ấy, người đó sẽ làm soát vé tối nay đấy.",
+     "start": 20.24,
+     "end": 25.04
+    },
+    {
+     "v": "muop",
+     "t": "Thật ạ? Cháu đi được không ạ?",
+     "start": 25.49,
+     "end": 27.09
+    }
+   ],
+   "audio": "audio/p1.mp3",
+   "duration": 27.74,
+   "words": [
+    {
+     "w": "Đêm",
+     "s": 0.35,
+     "e": 0.59,
+     "g": 0
+    },
+    {
+     "w": "rằm,",
+     "s": 0.67,
+     "e": 1.07,
+     "g": 0
+    },
+    {
+     "w": "phố",
+     "s": 1.13,
+     "e": 1.31,
+     "g": 0
+    },
+    {
+     "w": "cổ",
+     "s": 1.39,
+     "e": 1.55,
+     "g": 0
+    },
+    {
+     "w": "ngủ",
+     "s": 1.61,
+     "e": 1.79,
+     "g": 0
+    },
+    {
+     "w": "say",
+     "s": 1.87,
+     "e": 2.11,
+     "g": 0
+    },
+    {
+     "w": "dưới",
+     "s": 2.174,
+     "e": 2.43,
+     "g": 0
+    },
+    {
+     "w": "những",
+     "s": 2.457,
+     "e": 2.59,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 2.643,
+     "e": 2.91,
+     "g": 0
+    },
+    {
+     "w": "đèn",
+     "s": 2.95,
+     "e": 3.07,
+     "g": 0
+    },
+    {
+     "w": "lồng.",
+     "s": 3.11,
+     "e": 3.39,
+     "g": 0
+    },
+    {
+     "w": "Chỉ",
+     "s": 3.49,
+     "e": 3.79,
+     "g": 0
+    },
+    {
+     "w": "có",
+     "s": 3.817,
+     "e": 3.87,
+     "g": 0
+    },
+    {
+     "w": "mèo",
+     "s": 3.95,
+     "e": 4.11,
+     "g": 0
+    },
+    {
+     "w": "con",
+     "s": 4.17,
+     "e": 4.35,
+     "g": 0
+    },
+    {
+     "w": "Mướp",
+     "s": 4.39,
+     "e": 4.59,
+     "g": 0
+    },
+    {
+     "w": "vẫn",
+     "s": 4.65,
+     "e": 4.83,
+     "g": 0
+    },
+    {
+     "w": "ngồi",
+     "s": 4.878,
+     "e": 5.07,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 5.102,
+     "e": 5.23,
+     "g": 0
+    },
+    {
+     "w": "mái",
+     "s": 5.27,
+     "e": 5.39,
+     "g": 0
+    },
+    {
+     "w": "ngói,",
+     "s": 5.443,
+     "e": 5.95,
+     "g": 0
+    },
+    {
+     "w": "ngắm",
+     "s": 5.977,
+     "e": 6.19,
+     "g": 0
+    },
+    {
+     "w": "trăng",
+     "s": 6.243,
+     "e": 6.43,
+     "g": 0
+    },
+    {
+     "w": "tròn",
+     "s": 6.494,
+     "e": 6.75,
+     "g": 0
+    },
+    {
+     "w": "như",
+     "s": 6.83,
+     "e": 7.07,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 7.123,
+     "e": 7.39,
+     "g": 0
+    },
+    {
+     "w": "bánh.",
+     "s": 7.438,
+     "e": 7.71,
+     "g": 0
+    },
+    {
+     "w": "Bỗng",
+     "s": 7.95,
+     "e": 8.27,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 8.31,
+     "e": 8.43,
+     "g": 0
+    },
+    {
+     "w": "tấm",
+     "s": 8.49,
+     "e": 8.67,
+     "g": 0
+    },
+    {
+     "w": "vé",
+     "s": 8.75,
+     "e": 8.91,
+     "g": 0
+    },
+    {
+     "w": "màu",
+     "s": 8.95,
+     "e": 9.07,
+     "g": 0
+    },
+    {
+     "w": "cam",
+     "s": 9.15,
+     "e": 9.39,
+     "g": 0
+    },
+    {
+     "w": "lấp",
+     "s": 9.43,
+     "e": 9.63,
+     "g": 0
+    },
+    {
+     "w": "lánh",
+     "s": 9.67,
+     "e": 9.87,
+     "g": 0
+    },
+    {
+     "w": "bay",
+     "s": 9.95,
+     "e": 10.19,
+     "g": 0
+    },
+    {
+     "w": "vèo",
+     "s": 10.27,
+     "e": 10.51,
+     "g": 0
+    },
+    {
+     "w": "qua.",
+     "s": 10.57,
+     "e": 10.83,
+     "g": 0
+    },
+    {
+     "w": "Mướp",
+     "s": 10.99,
+     "e": 11.31,
+     "g": 0
+    },
+    {
+     "w": "nhón",
+     "s": 11.363,
+     "e": 11.55,
+     "g": 0
+    },
+    {
+     "w": "chân",
+     "s": 11.614,
+     "e": 11.87,
+     "g": 0
+    },
+    {
+     "w": "chộp",
+     "s": 11.923,
+     "e": 12.19,
+     "g": 0
+    },
+    {
+     "w": "lấy.",
+     "s": 12.25,
+     "e": 12.59,
+     "g": 0
+    },
+    {
+     "w": "Ngay",
+     "s": 12.697,
+     "e": 12.99,
+     "g": 0
+    },
+    {
+     "w": "lúc",
+     "s": 13.03,
+     "e": 13.15,
+     "g": 0
+    },
+    {
+     "w": "ấy,",
+     "s": 13.23,
+     "e": 13.55,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 13.59,
+     "e": 13.71,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 13.75,
+     "e": 13.95,
+     "g": 0
+    },
+    {
+     "w": "tàu",
+     "s": 13.99,
+     "e": 14.11,
+     "g": 0
+    },
+    {
+     "w": "điện",
+     "s": 14.142,
+     "e": 14.27,
+     "g": 0
+    },
+    {
+     "w": "nhỏ",
+     "s": 14.35,
+     "e": 14.59,
+     "g": 0
+    },
+    {
+     "w": "chạy",
+     "s": 14.638,
+     "e": 14.83,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 14.878,
+     "e": 15.07,
+     "g": 0
+    },
+    {
+     "w": "mây",
+     "s": 15.11,
+     "e": 15.31,
+     "g": 0
+    },
+    {
+     "w": "từ",
+     "s": 15.39,
+     "e": 15.55,
+     "g": 0
+    },
+    {
+     "w": "từ",
+     "s": 15.63,
+     "e": 15.79,
+     "g": 0
+    },
+    {
+     "w": "hạ",
+     "s": 15.87,
+     "e": 16.03,
+     "g": 0
+    },
+    {
+     "w": "xuống,",
+     "s": 16.083,
+     "e": 16.67,
+     "g": 0
+    },
+    {
+     "w": "và",
+     "s": 16.75,
+     "e": 16.91,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 16.95,
+     "e": 17.07,
+     "g": 0
+    },
+    {
+     "w": "bác",
+     "s": 17.13,
+     "e": 17.31,
+     "g": 0
+    },
+    {
+     "w": "cú",
+     "s": 17.35,
+     "e": 17.47,
+     "g": 0
+    },
+    {
+     "w": "mèo",
+     "s": 17.55,
+     "e": 17.79,
+     "g": 0
+    },
+    {
+     "w": "đeo",
+     "s": 17.83,
+     "e": 17.95,
+     "g": 0
+    },
+    {
+     "w": "kính",
+     "s": 18.014,
+     "e": 18.27,
+     "g": 0
+    },
+    {
+     "w": "đáp",
+     "s": 18.37,
+     "e": 18.67,
+     "g": 0
+    },
+    {
+     "w": "nhẹ",
+     "s": 18.75,
+     "e": 18.99,
+     "g": 0
+    },
+    {
+     "w": "lên",
+     "s": 19.05,
+     "e": 19.23,
+     "g": 0
+    },
+    {
+     "w": "mái",
+     "s": 19.27,
+     "e": 19.39,
+     "g": 0
+    },
+    {
+     "w": "nhà.",
+     "s": 19.47,
+     "e": 19.79,
+     "g": 0
+    },
+    {
+     "w": "Chào",
+     "s": 20.24,
+     "e": 20.4,
+     "g": 1
+    },
+    {
+     "w": "cháu!",
+     "s": 20.453,
+     "e": 20.88,
+     "g": 1
+    },
+    {
+     "w": "Ai",
+     "s": 21.147,
+     "e": 21.68,
+     "g": 1
+    },
+    {
+     "w": "bắt",
+     "s": 21.72,
+     "e": 21.84,
+     "g": 1
+    },
+    {
+     "w": "được",
+     "s": 21.888,
+     "e": 22.08,
+     "g": 1
+    },
+    {
+     "w": "tấm",
+     "s": 22.12,
+     "e": 22.24,
+     "g": 1
+    },
+    {
+     "w": "vé",
+     "s": 22.293,
+     "e": 22.4,
+     "g": 1
+    },
+    {
+     "w": "ấy,",
+     "s": 22.48,
+     "e": 22.96,
+     "g": 1
+    },
+    {
+     "w": "người",
+     "s": 23.0,
+     "e": 23.2,
+     "g": 1
+    },
+    {
+     "w": "đó",
+     "s": 23.28,
+     "e": 23.44,
+     "g": 1
+    },
+    {
+     "w": "sẽ",
+     "s": 23.52,
+     "e": 23.68,
+     "g": 1
+    },
+    {
+     "w": "làm",
+     "s": 23.72,
+     "e": 23.84,
+     "g": 1
+    },
+    {
+     "w": "soát",
+     "s": 23.888,
+     "e": 24.08,
+     "g": 1
+    },
+    {
+     "w": "vé",
+     "s": 24.133,
+     "e": 24.24,
+     "g": 1
+    },
+    {
+     "w": "tối",
+     "s": 24.32,
+     "e": 24.56,
+     "g": 1
+    },
+    {
+     "w": "nay",
+     "s": 24.6,
+     "e": 24.72,
+     "g": 1
+    },
+    {
+     "w": "đấy.",
+     "s": 24.76,
+     "e": 25.04,
+     "g": 1
+    },
+    {
+     "w": "Thật",
+     "s": 25.49,
+     "e": 25.61,
+     "g": 2
+    },
+    {
+     "w": "ạ?",
+     "s": 25.65,
+     "e": 25.89,
+     "g": 2
+    },
+    {
+     "w": "Cháu",
+     "s": 25.997,
+     "e": 26.29,
+     "g": 2
+    },
+    {
+     "w": "đi",
+     "s": 26.343,
+     "e": 26.45,
+     "g": 2
+    },
+    {
+     "w": "được",
+     "s": 26.466,
+     "e": 26.53,
+     "g": 2
+    },
+    {
+     "w": "không",
+     "s": 26.557,
+     "e": 26.69,
+     "g": 2
+    },
+    {
+     "w": "ạ?",
+     "s": 26.77,
+     "e": 27.09,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "chapter": "Chương 2",
+   "title": "Toa tàu của đồ thất lạc",
+   "image": "images/page2.webp",
+   "music": "music/m-dem.mp3",
+   "mood": "dusk",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page, same soft anime-inspired watercolor and gouache style and same characters as the reference. Cozy interior of the cloud tram at night: wooden benches, brass handrails, round windows showing stars. Lost things float gently in the cabin: a red balloon, a single sandal, a teddy bear, a paper boat. BAC CU the barn owl driver with spectacles and red-white striped scarf turns around from the steering wheel smiling, MUOP the orange tabby kitten in his navy conductor cap looks around amazed holding his round brass ticket punch. Warm lamp light, teal and amber palette. Absolutely no text, no signs, no labels, no numbers, no writing anywhere.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Bên trong toa tàu ấm áp như một căn bếp nhỏ. Lơ lửng khắp nơi là quả bóng bay đỏ, chú gấu bông, chiếc thuyền giấy và cả một đôi dép tuột quai. Mướp tròn mắt nhìn quanh.",
+     "start": 0.35,
+     "end": 10.27
+    },
+    {
+     "v": "cu",
+     "t": "Đây là chuyến tàu của đồ thất lạc. Mỗi đêm, bác nhặt những thứ các bạn nhỏ đánh rơi, rồi trả về tận nhà trước khi trời sáng.",
+     "start": 10.72,
+     "end": 18.96
+    },
+    {
+     "v": "narrator",
+     "t": "Mướp đội mũ ngay ngắn, đeo chiếc máy bấm vé bằng đồng. Cậu thấy mình thật quan trọng.",
+     "start": 19.41,
+     "end": 23.89
+    }
+   ],
+   "audio": "audio/p2.mp3",
+   "duration": 24.53,
+   "words": [
+    {
+     "w": "Bên",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "trong",
+     "s": 0.55,
+     "e": 0.75,
+     "g": 0
+    },
+    {
+     "w": "toa",
+     "s": 0.803,
+     "e": 1.03,
+     "g": 0
+    },
+    {
+     "w": "tàu",
+     "s": 1.06,
+     "e": 1.15,
+     "g": 0
+    },
+    {
+     "w": "ấm",
+     "s": 1.23,
+     "e": 1.39,
+     "g": 0
+    },
+    {
+     "w": "áp",
+     "s": 1.47,
+     "e": 1.63,
+     "g": 0
+    },
+    {
+     "w": "như",
+     "s": 1.67,
+     "e": 1.79,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 1.83,
+     "e": 1.95,
+     "g": 0
+    },
+    {
+     "w": "căn",
+     "s": 1.99,
+     "e": 2.11,
+     "g": 0
+    },
+    {
+     "w": "bếp",
+     "s": 2.17,
+     "e": 2.35,
+     "g": 0
+    },
+    {
+     "w": "nhỏ.",
+     "s": 2.43,
+     "e": 2.91,
+     "g": 0
+    },
+    {
+     "w": "Lơ",
+     "s": 3.03,
+     "e": 3.23,
+     "g": 0
+    },
+    {
+     "w": "lửng",
+     "s": 3.27,
+     "e": 3.39,
+     "g": 0
+    },
+    {
+     "w": "khắp",
+     "s": 3.417,
+     "e": 3.63,
+     "g": 0
+    },
+    {
+     "w": "nơi",
+     "s": 3.71,
+     "e": 3.95,
+     "g": 0
+    },
+    {
+     "w": "là",
+     "s": 4.03,
+     "e": 4.19,
+     "g": 0
+    },
+    {
+     "w": "quả",
+     "s": 4.23,
+     "e": 4.35,
+     "g": 0
+    },
+    {
+     "w": "bóng",
+     "s": 4.382,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "bay",
+     "s": 4.57,
+     "e": 4.75,
+     "g": 0
+    },
+    {
+     "w": "đỏ,",
+     "s": 4.857,
+     "e": 5.31,
+     "g": 0
+    },
+    {
+     "w": "chú",
+     "s": 5.35,
+     "e": 5.47,
+     "g": 0
+    },
+    {
+     "w": "gấu",
+     "s": 5.51,
+     "e": 5.63,
+     "g": 0
+    },
+    {
+     "w": "bông,",
+     "s": 5.71,
+     "e": 6.11,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 6.137,
+     "e": 6.27,
+     "g": 0
+    },
+    {
+     "w": "thuyền",
+     "s": 6.297,
+     "e": 6.51,
+     "g": 0
+    },
+    {
+     "w": "giấy",
+     "s": 6.574,
+     "e": 6.83,
+     "g": 0
+    },
+    {
+     "w": "và",
+     "s": 6.937,
+     "e": 7.15,
+     "g": 0
+    },
+    {
+     "w": "cả",
+     "s": 7.23,
+     "e": 7.39,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 7.43,
+     "e": 7.55,
+     "g": 0
+    },
+    {
+     "w": "đôi",
+     "s": 7.59,
+     "e": 7.71,
+     "g": 0
+    },
+    {
+     "w": "dép",
+     "s": 7.79,
+     "e": 8.03,
+     "g": 0
+    },
+    {
+     "w": "tuột",
+     "s": 8.057,
+     "e": 8.19,
+     "g": 0
+    },
+    {
+     "w": "quai.",
+     "s": 8.243,
+     "e": 8.71,
+     "g": 0
+    },
+    {
+     "w": "Mướp",
+     "s": 8.81,
+     "e": 9.11,
+     "g": 0
+    },
+    {
+     "w": "tròn",
+     "s": 9.134,
+     "e": 9.23,
+     "g": 0
+    },
+    {
+     "w": "mắt",
+     "s": 9.29,
+     "e": 9.47,
+     "g": 0
+    },
+    {
+     "w": "nhìn",
+     "s": 9.502,
+     "e": 9.63,
+     "g": 0
+    },
+    {
+     "w": "quanh.",
+     "s": 9.683,
+     "e": 10.27,
+     "g": 0
+    },
+    {
+     "w": "Đây",
+     "s": 10.72,
+     "e": 10.8,
+     "g": 1
+    },
+    {
+     "w": "là",
+     "s": 10.853,
+     "e": 10.96,
+     "g": 1
+    },
+    {
+     "w": "chuyến",
+     "s": 10.994,
+     "e": 11.2,
+     "g": 1
+    },
+    {
+     "w": "tàu",
+     "s": 11.26,
+     "e": 11.44,
+     "g": 1
+    },
+    {
+     "w": "của",
+     "s": 11.5,
+     "e": 11.68,
+     "g": 1
+    },
+    {
+     "w": "đồ",
+     "s": 11.733,
+     "e": 11.84,
+     "g": 1
+    },
+    {
+     "w": "thất",
+     "s": 11.904,
+     "e": 12.16,
+     "g": 1
+    },
+    {
+     "w": "lạc.",
+     "s": 12.22,
+     "e": 12.48,
+     "g": 1
+    },
+    {
+     "w": "Mỗi",
+     "s": 12.96,
+     "e": 13.6,
+     "g": 1
+    },
+    {
+     "w": "đêm,",
+     "s": 13.66,
+     "e": 14.24,
+     "g": 1
+    },
+    {
+     "w": "bác",
+     "s": 14.3,
+     "e": 14.48,
+     "g": 1
+    },
+    {
+     "w": "nhặt",
+     "s": 14.507,
+     "e": 14.72,
+     "g": 1
+    },
+    {
+     "w": "những",
+     "s": 14.747,
+     "e": 14.88,
+     "g": 1
+    },
+    {
+     "w": "thứ",
+     "s": 14.92,
+     "e": 15.04,
+     "g": 1
+    },
+    {
+     "w": "các",
+     "s": 15.08,
+     "e": 15.2,
+     "g": 1
+    },
+    {
+     "w": "bạn",
+     "s": 15.26,
+     "e": 15.44,
+     "g": 1
+    },
+    {
+     "w": "nhỏ",
+     "s": 15.5,
+     "e": 15.68,
+     "g": 1
+    },
+    {
+     "w": "đánh",
+     "s": 15.712,
+     "e": 15.84,
+     "g": 1
+    },
+    {
+     "w": "rơi,",
+     "s": 15.96,
+     "e": 16.64,
+     "g": 1
+    },
+    {
+     "w": "rồi",
+     "s": 16.7,
+     "e": 16.88,
+     "g": 1
+    },
+    {
+     "w": "trả",
+     "s": 16.92,
+     "e": 17.04,
+     "g": 1
+    },
+    {
+     "w": "về",
+     "s": 17.12,
+     "e": 17.28,
+     "g": 1
+    },
+    {
+     "w": "tận",
+     "s": 17.32,
+     "e": 17.44,
+     "g": 1
+    },
+    {
+     "w": "nhà",
+     "s": 17.52,
+     "e": 17.76,
+     "g": 1
+    },
+    {
+     "w": "trước",
+     "s": 17.813,
+     "e": 18.08,
+     "g": 1
+    },
+    {
+     "w": "khi",
+     "s": 18.12,
+     "e": 18.24,
+     "g": 1
+    },
+    {
+     "w": "trời",
+     "s": 18.288,
+     "e": 18.48,
+     "g": 1
+    },
+    {
+     "w": "sáng.",
+     "s": 18.544,
+     "e": 18.96,
+     "g": 1
+    },
+    {
+     "w": "Mướp",
+     "s": 19.41,
+     "e": 19.65,
+     "g": 2
+    },
+    {
+     "w": "đội",
+     "s": 19.69,
+     "e": 19.81,
+     "g": 2
+    },
+    {
+     "w": "mũ",
+     "s": 19.85,
+     "e": 19.97,
+     "g": 2
+    },
+    {
+     "w": "ngay",
+     "s": 20.018,
+     "e": 20.21,
+     "g": 2
+    },
+    {
+     "w": "ngắn,",
+     "s": 20.258,
+     "e": 20.61,
+     "g": 2
+    },
+    {
+     "w": "đeo",
+     "s": 20.65,
+     "e": 20.77,
+     "g": 2
+    },
+    {
+     "w": "chiếc",
+     "s": 20.81,
+     "e": 21.01,
+     "g": 2
+    },
+    {
+     "w": "máy",
+     "s": 21.05,
+     "e": 21.17,
+     "g": 2
+    },
+    {
+     "w": "bấm",
+     "s": 21.21,
+     "e": 21.41,
+     "g": 2
+    },
+    {
+     "w": "vé",
+     "s": 21.49,
+     "e": 21.65,
+     "g": 2
+    },
+    {
+     "w": "bằng",
+     "s": 21.698,
+     "e": 21.89,
+     "g": 2
+    },
+    {
+     "w": "đồng.",
+     "s": 21.938,
+     "e": 22.21,
+     "g": 2
+    },
+    {
+     "w": "Cậu",
+     "s": 22.33,
+     "e": 22.53,
+     "g": 2
+    },
+    {
+     "w": "thấy",
+     "s": 22.562,
+     "e": 22.69,
+     "g": 2
+    },
+    {
+     "w": "mình",
+     "s": 22.738,
+     "e": 22.93,
+     "g": 2
+    },
+    {
+     "w": "thật",
+     "s": 22.978,
+     "e": 23.17,
+     "g": 2
+    },
+    {
+     "w": "quan",
+     "s": 23.202,
+     "e": 23.33,
+     "g": 2
+    },
+    {
+     "w": "trọng.",
+     "s": 23.397,
+     "e": 23.89,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "chapter": "Chương 3",
+   "title": "Con diều đứt dây",
+   "image": "images/page3.webp",
+   "music": "music/m-phieu-luu.mp3",
+   "mood": "night",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page, same soft anime-inspired watercolor and gouache style and same characters as the reference. High in the night sky beside the cloud tram, MUOP the orange tabby kitten (navy conductor cap) leans far out of the tram door, one paw holding the brass handrail, and grabs the string of a runaway yellow-and-red Vietnamese diamond kite with a long ribbon tail. Far below, a tiny lit window of a village house where a little boy looks up. BAC CU the owl watches from the driver window. Exciting but gentle, starry blue palette with a bright yellow kite. No text.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Tàu vừa vượt qua đám mây thứ ba thì một con diều vàng đỏ chao đảo bay ngang cửa sổ, sợi dây đứt lủng lẳng. Dưới xa, trong ô cửa sáng đèn, một cậu bé đang ngước nhìn, mắt đỏ hoe.",
+     "start": 0.35,
+     "end": 11.71
+    },
+    {
+     "v": "ti",
+     "t": "Diều của tớ ơi, đừng bay mất!",
+     "start": 12.16,
+     "end": 13.76
+    },
+    {
+     "v": "narrator",
+     "t": "Mướp bám chặt tay vịn, nhoài người ra ngoài cửa tàu, và chộp được sợi dây đúng lúc gió thổi mạnh.",
+     "start": 14.21,
+     "end": 19.81
+    },
+    {
+     "v": "muop",
+     "t": "Bắt được rồi! Bác Cú ơi, mình ghi tên bạn ấy vào sổ nhé!",
+     "start": 20.26,
+     "end": 23.7
+    }
+   ],
+   "audio": "audio/p3.mp3",
+   "duration": 24.35,
+   "words": [
+    {
+     "w": "Tàu",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "vừa",
+     "s": 0.57,
+     "e": 0.75,
+     "g": 0
+    },
+    {
+     "w": "vượt",
+     "s": 0.798,
+     "e": 0.99,
+     "g": 0
+    },
+    {
+     "w": "qua",
+     "s": 1.03,
+     "e": 1.15,
+     "g": 0
+    },
+    {
+     "w": "đám",
+     "s": 1.23,
+     "e": 1.47,
+     "g": 0
+    },
+    {
+     "w": "mây",
+     "s": 1.51,
+     "e": 1.63,
+     "g": 0
+    },
+    {
+     "w": "thứ",
+     "s": 1.67,
+     "e": 1.79,
+     "g": 0
+    },
+    {
+     "w": "ba",
+     "s": 1.87,
+     "e": 2.03,
+     "g": 0
+    },
+    {
+     "w": "thì",
+     "s": 2.11,
+     "e": 2.35,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 2.41,
+     "e": 2.59,
+     "g": 0
+    },
+    {
+     "w": "con",
+     "s": 2.63,
+     "e": 2.75,
+     "g": 0
+    },
+    {
+     "w": "diều",
+     "s": 2.803,
+     "e": 3.15,
+     "g": 0
+    },
+    {
+     "w": "vàng",
+     "s": 3.182,
+     "e": 3.31,
+     "g": 0
+    },
+    {
+     "w": "đỏ",
+     "s": 3.39,
+     "e": 3.55,
+     "g": 0
+    },
+    {
+     "w": "chao",
+     "s": 3.603,
+     "e": 3.79,
+     "g": 0
+    },
+    {
+     "w": "đảo",
+     "s": 3.85,
+     "e": 4.03,
+     "g": 0
+    },
+    {
+     "w": "bay",
+     "s": 4.09,
+     "e": 4.27,
+     "g": 0
+    },
+    {
+     "w": "ngang",
+     "s": 4.31,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "cửa",
+     "s": 4.55,
+     "e": 4.67,
+     "g": 0
+    },
+    {
+     "w": "sổ,",
+     "s": 4.777,
+     "e": 5.31,
+     "g": 0
+    },
+    {
+     "w": "sợi",
+     "s": 5.39,
+     "e": 5.55,
+     "g": 0
+    },
+    {
+     "w": "dây",
+     "s": 5.61,
+     "e": 5.79,
+     "g": 0
+    },
+    {
+     "w": "đứt",
+     "s": 5.843,
+     "e": 6.03,
+     "g": 0
+    },
+    {
+     "w": "lủng",
+     "s": 6.11,
+     "e": 6.27,
+     "g": 0
+    },
+    {
+     "w": "lẳng.",
+     "s": 6.35,
+     "e": 6.59,
+     "g": 0
+    },
+    {
+     "w": "Dưới",
+     "s": 6.79,
+     "e": 7.07,
+     "g": 0
+    },
+    {
+     "w": "xa,",
+     "s": 7.203,
+     "e": 7.55,
+     "g": 0
+    },
+    {
+     "w": "trong",
+     "s": 7.59,
+     "e": 7.79,
+     "g": 0
+    },
+    {
+     "w": "ô",
+     "s": 7.83,
+     "e": 7.87,
+     "g": 0
+    },
+    {
+     "w": "cửa",
+     "s": 7.95,
+     "e": 8.19,
+     "g": 0
+    },
+    {
+     "w": "sáng",
+     "s": 8.238,
+     "e": 8.43,
+     "g": 0
+    },
+    {
+     "w": "đèn,",
+     "s": 8.51,
+     "e": 8.91,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 8.95,
+     "e": 9.07,
+     "g": 0
+    },
+    {
+     "w": "cậu",
+     "s": 9.11,
+     "e": 9.23,
+     "g": 0
+    },
+    {
+     "w": "bé",
+     "s": 9.337,
+     "e": 9.55,
+     "g": 0
+    },
+    {
+     "w": "đang",
+     "s": 9.614,
+     "e": 9.87,
+     "g": 0
+    },
+    {
+     "w": "ngước",
+     "s": 9.897,
+     "e": 10.11,
+     "g": 0
+    },
+    {
+     "w": "nhìn,",
+     "s": 10.174,
+     "e": 10.59,
+     "g": 0
+    },
+    {
+     "w": "mắt",
+     "s": 10.65,
+     "e": 10.83,
+     "g": 0
+    },
+    {
+     "w": "đỏ",
+     "s": 10.91,
+     "e": 11.07,
+     "g": 0
+    },
+    {
+     "w": "hoe.",
+     "s": 11.15,
+     "e": 11.71,
+     "g": 0
+    },
+    {
+     "w": "Diều",
+     "s": 12.16,
+     "e": 12.4,
+     "g": 1
+    },
+    {
+     "w": "của",
+     "s": 12.42,
+     "e": 12.48,
+     "g": 1
+    },
+    {
+     "w": "tớ",
+     "s": 12.52,
+     "e": 12.64,
+     "g": 1
+    },
+    {
+     "w": "ơi,",
+     "s": 12.72,
+     "e": 13.04,
+     "g": 1
+    },
+    {
+     "w": "đừng",
+     "s": 13.08,
+     "e": 13.2,
+     "g": 1
+    },
+    {
+     "w": "bay",
+     "s": 13.24,
+     "e": 13.36,
+     "g": 1
+    },
+    {
+     "w": "mất!",
+     "s": 13.42,
+     "e": 13.76,
+     "g": 1
+    },
+    {
+     "w": "Mướp",
+     "s": 14.21,
+     "e": 14.45,
+     "g": 2
+    },
+    {
+     "w": "bám",
+     "s": 14.49,
+     "e": 14.61,
+     "g": 2
+    },
+    {
+     "w": "chặt",
+     "s": 14.674,
+     "e": 14.93,
+     "g": 2
+    },
+    {
+     "w": "tay",
+     "s": 14.97,
+     "e": 15.09,
+     "g": 2
+    },
+    {
+     "w": "vịn,",
+     "s": 15.143,
+     "e": 15.49,
+     "g": 2
+    },
+    {
+     "w": "nhoài",
+     "s": 15.53,
+     "e": 15.73,
+     "g": 2
+    },
+    {
+     "w": "người",
+     "s": 15.77,
+     "e": 15.97,
+     "g": 2
+    },
+    {
+     "w": "ra",
+     "s": 16.023,
+     "e": 16.13,
+     "g": 2
+    },
+    {
+     "w": "ngoài",
+     "s": 16.17,
+     "e": 16.37,
+     "g": 2
+    },
+    {
+     "w": "cửa",
+     "s": 16.41,
+     "e": 16.53,
+     "g": 2
+    },
+    {
+     "w": "tàu,",
+     "s": 16.61,
+     "e": 17.05,
+     "g": 2
+    },
+    {
+     "w": "và",
+     "s": 17.117,
+     "e": 17.25,
+     "g": 2
+    },
+    {
+     "w": "chộp",
+     "s": 17.33,
+     "e": 17.57,
+     "g": 2
+    },
+    {
+     "w": "được",
+     "s": 17.602,
+     "e": 17.73,
+     "g": 2
+    },
+    {
+     "w": "sợi",
+     "s": 17.81,
+     "e": 17.97,
+     "g": 2
+    },
+    {
+     "w": "dây",
+     "s": 18.03,
+     "e": 18.21,
+     "g": 2
+    },
+    {
+     "w": "đúng",
+     "s": 18.274,
+     "e": 18.53,
+     "g": 2
+    },
+    {
+     "w": "lúc",
+     "s": 18.59,
+     "e": 18.77,
+     "g": 2
+    },
+    {
+     "w": "gió",
+     "s": 18.83,
+     "e": 19.01,
+     "g": 2
+    },
+    {
+     "w": "thổi",
+     "s": 19.063,
+     "e": 19.25,
+     "g": 2
+    },
+    {
+     "w": "mạnh.",
+     "s": 19.298,
+     "e": 19.81,
+     "g": 2
+    },
+    {
+     "w": "Bắt",
+     "s": 20.26,
+     "e": 20.42,
+     "g": 3
+    },
+    {
+     "w": "được",
+     "s": 20.452,
+     "e": 20.58,
+     "g": 3
+    },
+    {
+     "w": "rồi!",
+     "s": 20.68,
+     "e": 21.06,
+     "g": 3
+    },
+    {
+     "w": "Bác",
+     "s": 21.18,
+     "e": 21.38,
+     "g": 3
+    },
+    {
+     "w": "Cú",
+     "s": 21.46,
+     "e": 21.62,
+     "g": 3
+    },
+    {
+     "w": "ơi,",
+     "s": 21.7,
+     "e": 22.18,
+     "g": 3
+    },
+    {
+     "w": "mình",
+     "s": 22.212,
+     "e": 22.34,
+     "g": 3
+    },
+    {
+     "w": "ghi",
+     "s": 22.38,
+     "e": 22.5,
+     "g": 3
+    },
+    {
+     "w": "tên",
+     "s": 22.56,
+     "e": 22.74,
+     "g": 3
+    },
+    {
+     "w": "bạn",
+     "s": 22.78,
+     "e": 22.9,
+     "g": 3
+    },
+    {
+     "w": "ấy",
+     "s": 22.927,
+     "e": 22.98,
+     "g": 3
+    },
+    {
+     "w": "vào",
+     "s": 23.02,
+     "e": 23.14,
+     "g": 3
+    },
+    {
+     "w": "sổ",
+     "s": 23.22,
+     "e": 23.38,
+     "g": 3
+    },
+    {
+     "w": "nhé!",
+     "s": 23.44,
+     "e": 23.7,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "chapter": "Chương 4",
+   "title": "Đám mây cáu kỉnh",
+   "image": "images/page4.webp",
+   "music": "music/m-phieu-luu.mp3",
+   "mood": "dusk",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page, same soft anime-inspired watercolor and gouache style and same characters as the reference. In the night sky a big grumpy dark-grey storm cloud with a pouting face and small crackling sparks blocks the cloud rail ahead of the cream-and-sky-blue tram. MUOP the orange tabby kitten (navy conductor cap) stands bravely on the front step of the tram, paws open, speaking kindly to the cloud; BAC CU the barn owl with spectacles and striped scarf peeks nervously from the driver window. Dramatic purple-grey sky with a few stars, still child-friendly and not scary. No text, no letters.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Đột nhiên tàu khựng lại. Một đám mây xám to tướng chắn ngang đường ray, mặt cau có, lách tách tia chớp nhỏ.",
+     "start": 0.35,
+     "end": 6.59
+    },
+    {
+     "v": "mayxam",
+     "t": "Không cho đi! Đêm nào các người cũng vui vẻ chạy qua, chẳng ai thèm chơi với ta.",
+     "start": 7.04,
+     "end": 13.12
+    },
+    {
+     "v": "narrator",
+     "t": "Bác Cú rụt cổ vào khăn. Nhưng Mướp bước ra bậc tàu, giọng nhỏ nhẹ:",
+     "start": 13.57,
+     "end": 17.73
+    },
+    {
+     "v": "muop",
+     "t": "Bác Mây ơi, bác buồn vì cô đơn phải không? Hay bác lên tàu đi cùng chúng cháu nhé?",
+     "start": 18.18,
+     "end": 23.54
+    }
+   ],
+   "audio": "audio/p4.mp3",
+   "duration": 24.19,
+   "words": [
+    {
+     "w": "Đột",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "nhiên",
+     "s": 0.55,
+     "e": 0.75,
+     "g": 0
+    },
+    {
+     "w": "tàu",
+     "s": 0.81,
+     "e": 0.99,
+     "g": 0
+    },
+    {
+     "w": "khựng",
+     "s": 1.043,
+     "e": 1.23,
+     "g": 0
+    },
+    {
+     "w": "lại.",
+     "s": 1.31,
+     "e": 1.71,
+     "g": 0
+    },
+    {
+     "w": "Một",
+     "s": 1.75,
+     "e": 1.87,
+     "g": 0
+    },
+    {
+     "w": "đám",
+     "s": 1.95,
+     "e": 2.19,
+     "g": 0
+    },
+    {
+     "w": "mây",
+     "s": 2.23,
+     "e": 2.35,
+     "g": 0
+    },
+    {
+     "w": "xám",
+     "s": 2.43,
+     "e": 2.67,
+     "g": 0
+    },
+    {
+     "w": "to",
+     "s": 2.723,
+     "e": 2.83,
+     "g": 0
+    },
+    {
+     "w": "tướng",
+     "s": 2.87,
+     "e": 3.07,
+     "g": 0
+    },
+    {
+     "w": "chắn",
+     "s": 3.134,
+     "e": 3.39,
+     "g": 0
+    },
+    {
+     "w": "ngang",
+     "s": 3.43,
+     "e": 3.63,
+     "g": 0
+    },
+    {
+     "w": "đường",
+     "s": 3.67,
+     "e": 3.87,
+     "g": 0
+    },
+    {
+     "w": "ray,",
+     "s": 3.93,
+     "e": 4.27,
+     "g": 0
+    },
+    {
+     "w": "mặt",
+     "s": 4.33,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "cau",
+     "s": 4.537,
+     "e": 4.67,
+     "g": 0
+    },
+    {
+     "w": "có,",
+     "s": 4.777,
+     "e": 5.23,
+     "g": 0
+    },
+    {
+     "w": "lách",
+     "s": 5.27,
+     "e": 5.47,
+     "g": 0
+    },
+    {
+     "w": "tách",
+     "s": 5.502,
+     "e": 5.63,
+     "g": 0
+    },
+    {
+     "w": "tia",
+     "s": 5.67,
+     "e": 5.87,
+     "g": 0
+    },
+    {
+     "w": "chớp",
+     "s": 5.897,
+     "e": 6.11,
+     "g": 0
+    },
+    {
+     "w": "nhỏ.",
+     "s": 6.19,
+     "e": 6.59,
+     "g": 0
+    },
+    {
+     "w": "Không",
+     "s": 7.04,
+     "e": 7.2,
+     "g": 1
+    },
+    {
+     "w": "cho",
+     "s": 7.26,
+     "e": 7.44,
+     "g": 1
+    },
+    {
+     "w": "đi!",
+     "s": 7.547,
+     "e": 7.84,
+     "g": 1
+    },
+    {
+     "w": "Đêm",
+     "s": 8.16,
+     "e": 8.56,
+     "g": 1
+    },
+    {
+     "w": "nào",
+     "s": 8.66,
+     "e": 8.96,
+     "g": 1
+    },
+    {
+     "w": "các",
+     "s": 9.0,
+     "e": 9.12,
+     "g": 1
+    },
+    {
+     "w": "người",
+     "s": 9.16,
+     "e": 9.36,
+     "g": 1
+    },
+    {
+     "w": "cũng",
+     "s": 9.408,
+     "e": 9.6,
+     "g": 1
+    },
+    {
+     "w": "vui",
+     "s": 9.68,
+     "e": 9.92,
+     "g": 1
+    },
+    {
+     "w": "vẻ",
+     "s": 10.027,
+     "e": 10.24,
+     "g": 1
+    },
+    {
+     "w": "chạy",
+     "s": 10.288,
+     "e": 10.48,
+     "g": 1
+    },
+    {
+     "w": "qua,",
+     "s": 10.58,
+     "e": 11.36,
+     "g": 1
+    },
+    {
+     "w": "chẳng",
+     "s": 11.4,
+     "e": 11.6,
+     "g": 1
+    },
+    {
+     "w": "ai",
+     "s": 11.653,
+     "e": 11.76,
+     "g": 1
+    },
+    {
+     "w": "thèm",
+     "s": 11.787,
+     "e": 12.0,
+     "g": 1
+    },
+    {
+     "w": "chơi",
+     "s": 12.048,
+     "e": 12.24,
+     "g": 1
+    },
+    {
+     "w": "với",
+     "s": 12.3,
+     "e": 12.48,
+     "g": 1
+    },
+    {
+     "w": "ta.",
+     "s": 12.587,
+     "e": 13.12,
+     "g": 1
+    },
+    {
+     "w": "Bác",
+     "s": 13.57,
+     "e": 13.73,
+     "g": 2
+    },
+    {
+     "w": "Cú",
+     "s": 13.77,
+     "e": 13.89,
+     "g": 2
+    },
+    {
+     "w": "rụt",
+     "s": 13.97,
+     "e": 14.21,
+     "g": 2
+    },
+    {
+     "w": "cổ",
+     "s": 14.29,
+     "e": 14.45,
+     "g": 2
+    },
+    {
+     "w": "vào",
+     "s": 14.49,
+     "e": 14.61,
+     "g": 2
+    },
+    {
+     "w": "khăn.",
+     "s": 14.674,
+     "e": 15.01,
+     "g": 2
+    },
+    {
+     "w": "Nhưng",
+     "s": 15.09,
+     "e": 15.49,
+     "g": 2
+    },
+    {
+     "w": "Mướp",
+     "s": 15.53,
+     "e": 15.73,
+     "g": 2
+    },
+    {
+     "w": "bước",
+     "s": 15.762,
+     "e": 15.89,
+     "g": 2
+    },
+    {
+     "w": "ra",
+     "s": 15.97,
+     "e": 16.13,
+     "g": 2
+    },
+    {
+     "w": "bậc",
+     "s": 16.17,
+     "e": 16.29,
+     "g": 2
+    },
+    {
+     "w": "tàu,",
+     "s": 16.37,
+     "e": 16.77,
+     "g": 2
+    },
+    {
+     "w": "giọng",
+     "s": 16.823,
+     "e": 17.01,
+     "g": 2
+    },
+    {
+     "w": "nhỏ",
+     "s": 17.07,
+     "e": 17.25,
+     "g": 2
+    },
+    {
+     "w": "nhẹ:",
+     "s": 17.33,
+     "e": 17.73,
+     "g": 2
+    },
+    {
+     "w": "Bác",
+     "s": 18.18,
+     "e": 18.34,
+     "g": 3
+    },
+    {
+     "w": "Mây",
+     "s": 18.38,
+     "e": 18.58,
+     "g": 3
+    },
+    {
+     "w": "ơi,",
+     "s": 18.66,
+     "e": 19.3,
+     "g": 3
+    },
+    {
+     "w": "bác",
+     "s": 19.36,
+     "e": 19.54,
+     "g": 3
+    },
+    {
+     "w": "buồn",
+     "s": 19.593,
+     "e": 19.78,
+     "g": 3
+    },
+    {
+     "w": "vì",
+     "s": 19.833,
+     "e": 19.94,
+     "g": 3
+    },
+    {
+     "w": "cô",
+     "s": 19.993,
+     "e": 20.1,
+     "g": 3
+    },
+    {
+     "w": "đơn",
+     "s": 20.18,
+     "e": 20.42,
+     "g": 3
+    },
+    {
+     "w": "phải",
+     "s": 20.452,
+     "e": 20.58,
+     "g": 3
+    },
+    {
+     "w": "không?",
+     "s": 20.62,
+     "e": 21.46,
+     "g": 3
+    },
+    {
+     "w": "Hay",
+     "s": 21.54,
+     "e": 21.78,
+     "g": 3
+    },
+    {
+     "w": "bác",
+     "s": 21.84,
+     "e": 22.02,
+     "g": 3
+    },
+    {
+     "w": "lên",
+     "s": 22.06,
+     "e": 22.18,
+     "g": 3
+    },
+    {
+     "w": "tàu",
+     "s": 22.24,
+     "e": 22.42,
+     "g": 3
+    },
+    {
+     "w": "đi",
+     "s": 22.473,
+     "e": 22.58,
+     "g": 3
+    },
+    {
+     "w": "cùng",
+     "s": 22.612,
+     "e": 22.74,
+     "g": 3
+    },
+    {
+     "w": "chúng",
+     "s": 22.767,
+     "e": 22.9,
+     "g": 3
+    },
+    {
+     "w": "cháu",
+     "s": 22.953,
+     "e": 23.14,
+     "g": 3
+    },
+    {
+     "w": "nhé?",
+     "s": 23.2,
+     "e": 23.54,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "chapter": "Chương 5",
+   "title": "Cầu vồng làm bạn",
+   "image": "images/page5.webp",
+   "music": "music/m-cung-nhau.mp3",
+   "mood": "day",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page, same soft anime-inspired watercolor and gouache style and same characters as the reference. Just before dawn, the formerly grumpy grey cloud is now a soft smiling lavender cloud riding happily behind the cream-and-sky-blue tram like a new friend, sprinkling a gentle drizzle that makes a beautiful rainbow arc across the pink-and-peach morning sky. MUOP the orange tabby kitten (navy conductor cap) waves from the window, BAC CU the barn owl with spectacles and striped scarf laughs at the wheel. Joyful, warm pastel palette. No text.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Đám mây xám ngẩn người. Chưa ai từng mời nó đi chơi cả. Nó tan dần những tia chớp, rồi nhẹ nhàng bay theo sau đoàn tàu. Mỗi lần nó cười khúc khích, một làn mưa bụi rắc xuống, và trời hửng lên một chiếc cầu vồng thật dài.",
+     "start": 0.35,
+     "end": 13.47
+    },
+    {
+     "v": "mayxam",
+     "t": "Hoá ra có bạn đi cùng lại vui đến thế!",
+     "start": 13.92,
+     "end": 16.72
+    },
+    {
+     "v": "cu",
+     "t": "Một lời mời tử tế đôi khi mạnh hơn cả cơn giông, cháu ạ.",
+     "start": 17.17,
+     "end": 21.01
+    }
+   ],
+   "audio": "audio/p5.mp3",
+   "duration": 21.66,
+   "words": [
+    {
+     "w": "Đám",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "mây",
+     "s": 0.55,
+     "e": 0.67,
+     "g": 0
+    },
+    {
+     "w": "xám",
+     "s": 0.75,
+     "e": 0.99,
+     "g": 0
+    },
+    {
+     "w": "ngẩn",
+     "s": 1.043,
+     "e": 1.23,
+     "g": 0
+    },
+    {
+     "w": "người.",
+     "s": 1.297,
+     "e": 1.79,
+     "g": 0
+    },
+    {
+     "w": "Chưa",
+     "s": 1.843,
+     "e": 2.03,
+     "g": 0
+    },
+    {
+     "w": "ai",
+     "s": 2.11,
+     "e": 2.27,
+     "g": 0
+    },
+    {
+     "w": "từng",
+     "s": 2.318,
+     "e": 2.51,
+     "g": 0
+    },
+    {
+     "w": "mời",
+     "s": 2.55,
+     "e": 2.67,
+     "g": 0
+    },
+    {
+     "w": "nó",
+     "s": 2.697,
+     "e": 2.75,
+     "g": 0
+    },
+    {
+     "w": "đi",
+     "s": 2.83,
+     "e": 2.99,
+     "g": 0
+    },
+    {
+     "w": "chơi",
+     "s": 3.038,
+     "e": 3.23,
+     "g": 0
+    },
+    {
+     "w": "cả.",
+     "s": 3.363,
+     "e": 3.79,
+     "g": 0
+    },
+    {
+     "w": "Nó",
+     "s": 3.843,
+     "e": 3.95,
+     "g": 0
+    },
+    {
+     "w": "tan",
+     "s": 4.01,
+     "e": 4.19,
+     "g": 0
+    },
+    {
+     "w": "dần",
+     "s": 4.27,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "những",
+     "s": 4.537,
+     "e": 4.67,
+     "g": 0
+    },
+    {
+     "w": "tia",
+     "s": 4.75,
+     "e": 4.91,
+     "g": 0
+    },
+    {
+     "w": "chớp,",
+     "s": 4.99,
+     "e": 5.47,
+     "g": 0
+    },
+    {
+     "w": "rồi",
+     "s": 5.53,
+     "e": 5.71,
+     "g": 0
+    },
+    {
+     "w": "nhẹ",
+     "s": 5.75,
+     "e": 5.87,
+     "g": 0
+    },
+    {
+     "w": "nhàng",
+     "s": 5.923,
+     "e": 6.19,
+     "g": 0
+    },
+    {
+     "w": "bay",
+     "s": 6.23,
+     "e": 6.35,
+     "g": 0
+    },
+    {
+     "w": "theo",
+     "s": 6.414,
+     "e": 6.67,
+     "g": 0
+    },
+    {
+     "w": "sau",
+     "s": 6.71,
+     "e": 6.83,
+     "g": 0
+    },
+    {
+     "w": "đoàn",
+     "s": 6.878,
+     "e": 7.07,
+     "g": 0
+    },
+    {
+     "w": "tàu.",
+     "s": 7.15,
+     "e": 7.39,
+     "g": 0
+    },
+    {
+     "w": "Mỗi",
+     "s": 7.59,
+     "e": 7.87,
+     "g": 0
+    },
+    {
+     "w": "lần",
+     "s": 7.93,
+     "e": 8.11,
+     "g": 0
+    },
+    {
+     "w": "nó",
+     "s": 8.137,
+     "e": 8.19,
+     "g": 0
+    },
+    {
+     "w": "cười",
+     "s": 8.238,
+     "e": 8.43,
+     "g": 0
+    },
+    {
+     "w": "khúc",
+     "s": 8.494,
+     "e": 8.75,
+     "g": 0
+    },
+    {
+     "w": "khích,",
+     "s": 8.777,
+     "e": 9.15,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 9.19,
+     "e": 9.31,
+     "g": 0
+    },
+    {
+     "w": "làn",
+     "s": 9.35,
+     "e": 9.47,
+     "g": 0
+    },
+    {
+     "w": "mưa",
+     "s": 9.55,
+     "e": 9.71,
+     "g": 0
+    },
+    {
+     "w": "bụi",
+     "s": 9.77,
+     "e": 9.95,
+     "g": 0
+    },
+    {
+     "w": "rắc",
+     "s": 9.99,
+     "e": 10.19,
+     "g": 0
+    },
+    {
+     "w": "xuống,",
+     "s": 10.243,
+     "e": 10.59,
+     "g": 0
+    },
+    {
+     "w": "và",
+     "s": 10.697,
+     "e": 10.91,
+     "g": 0
+    },
+    {
+     "w": "trời",
+     "s": 10.974,
+     "e": 11.23,
+     "g": 0
+    },
+    {
+     "w": "hửng",
+     "s": 11.27,
+     "e": 11.47,
+     "g": 0
+    },
+    {
+     "w": "lên",
+     "s": 11.53,
+     "e": 11.71,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 11.75,
+     "e": 11.87,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 11.91,
+     "e": 12.11,
+     "g": 0
+    },
+    {
+     "w": "cầu",
+     "s": 12.15,
+     "e": 12.27,
+     "g": 0
+    },
+    {
+     "w": "vồng",
+     "s": 12.35,
+     "e": 12.51,
+     "g": 0
+    },
+    {
+     "w": "thật",
+     "s": 12.574,
+     "e": 12.83,
+     "g": 0
+    },
+    {
+     "w": "dài.",
+     "s": 12.91,
+     "e": 13.47,
+     "g": 0
+    },
+    {
+     "w": "Hoá",
+     "s": 13.92,
+     "e": 14.08,
+     "g": 1
+    },
+    {
+     "w": "ra",
+     "s": 14.213,
+     "e": 14.48,
+     "g": 1
+    },
+    {
+     "w": "có",
+     "s": 14.587,
+     "e": 14.8,
+     "g": 1
+    },
+    {
+     "w": "bạn",
+     "s": 14.86,
+     "e": 15.04,
+     "g": 1
+    },
+    {
+     "w": "đi",
+     "s": 15.093,
+     "e": 15.2,
+     "g": 1
+    },
+    {
+     "w": "cùng",
+     "s": 15.248,
+     "e": 15.44,
+     "g": 1
+    },
+    {
+     "w": "lại",
+     "s": 15.5,
+     "e": 15.68,
+     "g": 1
+    },
+    {
+     "w": "vui",
+     "s": 15.76,
+     "e": 16.0,
+     "g": 1
+    },
+    {
+     "w": "đến",
+     "s": 16.06,
+     "e": 16.24,
+     "g": 1
+    },
+    {
+     "w": "thế!",
+     "s": 16.32,
+     "e": 16.72,
+     "g": 1
+    },
+    {
+     "w": "Một",
+     "s": 17.17,
+     "e": 17.25,
+     "g": 2
+    },
+    {
+     "w": "lời",
+     "s": 17.31,
+     "e": 17.49,
+     "g": 2
+    },
+    {
+     "w": "mời",
+     "s": 17.53,
+     "e": 17.65,
+     "g": 2
+    },
+    {
+     "w": "tử",
+     "s": 17.757,
+     "e": 17.97,
+     "g": 2
+    },
+    {
+     "w": "tế",
+     "s": 18.05,
+     "e": 18.21,
+     "g": 2
+    },
+    {
+     "w": "đôi",
+     "s": 18.35,
+     "e": 18.77,
+     "g": 2
+    },
+    {
+     "w": "khi",
+     "s": 18.85,
+     "e": 19.09,
+     "g": 2
+    },
+    {
+     "w": "mạnh",
+     "s": 19.138,
+     "e": 19.33,
+     "g": 2
+    },
+    {
+     "w": "hơn",
+     "s": 19.37,
+     "e": 19.49,
+     "g": 2
+    },
+    {
+     "w": "cả",
+     "s": 19.57,
+     "e": 19.73,
+     "g": 2
+    },
+    {
+     "w": "cơn",
+     "s": 19.77,
+     "e": 19.89,
+     "g": 2
+    },
+    {
+     "w": "giông,",
+     "s": 19.943,
+     "e": 20.45,
+     "g": 2
+    },
+    {
+     "w": "cháu",
+     "s": 20.477,
+     "e": 20.69,
+     "g": 2
+    },
+    {
+     "w": "ạ.",
+     "s": 20.77,
+     "e": 21.01,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "chapter": "Chương 6",
+   "title": "Về nhà trước bình minh",
+   "image": "images/page6.webp",
+   "music": "music/m-ru.mp3",
+   "mood": "day",
+   "aspect_ratio": "4:3",
+   "prompt": "Storybook page, same soft anime-inspired watercolor and gouache style and same characters as the reference. Early sunrise in a Vietnamese village: a little boy about 6 years old with short black hair in pajamas holds his yellow-and-red diamond kite on a doorstep, delighted. On the windowsill above, MUOP the orange tabby kitten curls up asleep on a cushion with his navy conductor cap tilted over one eye, the glowing orange ticket beside him. In the soft golden sky the small cloud tram with BAC CU the owl waving drifts away into the clouds. Warm golden, peaceful, cozy ending mood. No text.",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Khi gà gáy tiếng đầu tiên, mọi món đồ đã về đúng chủ. Sáng ra, bé Tí mở cửa và reo lên khi thấy con diều nằm ngay bậc thềm.",
+     "start": 0.35,
+     "end": 8.19
+    },
+    {
+     "v": "ti",
+     "t": "Diều của tớ về rồi! Ai mang về thế nhỉ?",
+     "start": 8.64,
+     "end": 11.12
+    },
+    {
+     "v": "narrator",
+     "t": "Trên chiếc gối gần đó, Mướp cuộn tròn ngủ say, chiếc mũ soát vé lệch qua một bên mắt. Còn trên trời, đoàn tàu mây khẽ rung chuông chào tạm biệt, hẹn gặp lại vào đêm trăng sau.",
+     "start": 11.57,
+     "end": 21.57
+    }
+   ],
+   "audio": "audio/p6.mp3",
+   "duration": 22.2,
+   "words": [
+    {
+     "w": "Khi",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "gà",
+     "s": 0.563,
+     "e": 0.67,
+     "g": 0
+    },
+    {
+     "w": "gáy",
+     "s": 0.75,
+     "e": 0.91,
+     "g": 0
+    },
+    {
+     "w": "tiếng",
+     "s": 0.95,
+     "e": 1.15,
+     "g": 0
+    },
+    {
+     "w": "đầu",
+     "s": 1.19,
+     "e": 1.31,
+     "g": 0
+    },
+    {
+     "w": "tiên,",
+     "s": 1.374,
+     "e": 1.79,
+     "g": 0
+    },
+    {
+     "w": "mọi",
+     "s": 1.83,
+     "e": 1.95,
+     "g": 0
+    },
+    {
+     "w": "món",
+     "s": 2.01,
+     "e": 2.19,
+     "g": 0
+    },
+    {
+     "w": "đồ",
+     "s": 2.27,
+     "e": 2.43,
+     "g": 0
+    },
+    {
+     "w": "đã",
+     "s": 2.483,
+     "e": 2.59,
+     "g": 0
+    },
+    {
+     "w": "về",
+     "s": 2.67,
+     "e": 2.83,
+     "g": 0
+    },
+    {
+     "w": "đúng",
+     "s": 2.862,
+     "e": 2.99,
+     "g": 0
+    },
+    {
+     "w": "chủ.",
+     "s": 3.07,
+     "e": 3.47,
+     "g": 0
+    },
+    {
+     "w": "Sáng",
+     "s": 3.75,
+     "e": 4.19,
+     "g": 0
+    },
+    {
+     "w": "ra,",
+     "s": 4.27,
+     "e": 4.59,
+     "g": 0
+    },
+    {
+     "w": "bé",
+     "s": 4.643,
+     "e": 4.75,
+     "g": 0
+    },
+    {
+     "w": "Tí",
+     "s": 4.83,
+     "e": 4.99,
+     "g": 0
+    },
+    {
+     "w": "mở",
+     "s": 5.043,
+     "e": 5.15,
+     "g": 0
+    },
+    {
+     "w": "cửa",
+     "s": 5.23,
+     "e": 5.47,
+     "g": 0
+    },
+    {
+     "w": "và",
+     "s": 5.55,
+     "e": 5.71,
+     "g": 0
+    },
+    {
+     "w": "reo",
+     "s": 5.763,
+     "e": 5.95,
+     "g": 0
+    },
+    {
+     "w": "lên",
+     "s": 6.01,
+     "e": 6.19,
+     "g": 0
+    },
+    {
+     "w": "khi",
+     "s": 6.25,
+     "e": 6.43,
+     "g": 0
+    },
+    {
+     "w": "thấy",
+     "s": 6.462,
+     "e": 6.59,
+     "g": 0
+    },
+    {
+     "w": "con",
+     "s": 6.65,
+     "e": 6.83,
+     "g": 0
+    },
+    {
+     "w": "diều",
+     "s": 6.883,
+     "e": 7.19,
+     "g": 0
+    },
+    {
+     "w": "nằm",
+     "s": 7.22,
+     "e": 7.31,
+     "g": 0
+    },
+    {
+     "w": "ngay",
+     "s": 7.358,
+     "e": 7.55,
+     "g": 0
+    },
+    {
+     "w": "bậc",
+     "s": 7.59,
+     "e": 7.71,
+     "g": 0
+    },
+    {
+     "w": "thềm.",
+     "s": 7.763,
+     "e": 8.19,
+     "g": 0
+    },
+    {
+     "w": "Diều",
+     "s": 8.64,
+     "e": 8.84,
+     "g": 1
+    },
+    {
+     "w": "của",
+     "s": 8.85,
+     "e": 8.88,
+     "g": 1
+    },
+    {
+     "w": "tớ",
+     "s": 8.92,
+     "e": 9.04,
+     "g": 1
+    },
+    {
+     "w": "về",
+     "s": 9.12,
+     "e": 9.28,
+     "g": 1
+    },
+    {
+     "w": "rồi!",
+     "s": 9.36,
+     "e": 9.68,
+     "g": 1
+    },
+    {
+     "w": "Ai",
+     "s": 9.92,
+     "e": 10.4,
+     "g": 1
+    },
+    {
+     "w": "mang",
+     "s": 10.432,
+     "e": 10.56,
+     "g": 1
+    },
+    {
+     "w": "về",
+     "s": 10.613,
+     "e": 10.72,
+     "g": 1
+    },
+    {
+     "w": "thế",
+     "s": 10.76,
+     "e": 10.88,
+     "g": 1
+    },
+    {
+     "w": "nhỉ?",
+     "s": 10.907,
+     "e": 11.12,
+     "g": 1
+    },
+    {
+     "w": "Trên",
+     "s": 11.57,
+     "e": 11.73,
+     "g": 2
+    },
+    {
+     "w": "chiếc",
+     "s": 11.77,
+     "e": 11.97,
+     "g": 2
+    },
+    {
+     "w": "gối",
+     "s": 12.01,
+     "e": 12.13,
+     "g": 2
+    },
+    {
+     "w": "gần",
+     "s": 12.19,
+     "e": 12.37,
+     "g": 2
+    },
+    {
+     "w": "đó,",
+     "s": 12.477,
+     "e": 12.85,
+     "g": 2
+    },
+    {
+     "w": "Mướp",
+     "s": 12.89,
+     "e": 13.13,
+     "g": 2
+    },
+    {
+     "w": "cuộn",
+     "s": 13.17,
+     "e": 13.251,
+     "g": 2
+    },
+    {
+     "w": "tròn",
+     "s": 13.314,
+     "e": 13.57,
+     "g": 2
+    },
+    {
+     "w": "ngủ",
+     "s": 13.61,
+     "e": 13.73,
+     "g": 2
+    },
+    {
+     "w": "say,",
+     "s": 13.81,
+     "e": 14.29,
+     "g": 2
+    },
+    {
+     "w": "chiếc",
+     "s": 14.317,
+     "e": 14.45,
+     "g": 2
+    },
+    {
+     "w": "mũ",
+     "s": 14.49,
+     "e": 14.61,
+     "g": 2
+    },
+    {
+     "w": "soát",
+     "s": 14.658,
+     "e": 14.85,
+     "g": 2
+    },
+    {
+     "w": "vé",
+     "s": 14.93,
+     "e": 15.09,
+     "g": 2
+    },
+    {
+     "w": "lệch",
+     "s": 15.17,
+     "e": 15.41,
+     "g": 2
+    },
+    {
+     "w": "qua",
+     "s": 15.45,
+     "e": 15.57,
+     "g": 2
+    },
+    {
+     "w": "một",
+     "s": 15.63,
+     "e": 15.81,
+     "g": 2
+    },
+    {
+     "w": "bên",
+     "s": 15.85,
+     "e": 15.97,
+     "g": 2
+    },
+    {
+     "w": "mắt.",
+     "s": 16.03,
+     "e": 16.37,
+     "g": 2
+    },
+    {
+     "w": "Còn",
+     "s": 16.45,
+     "e": 16.69,
+     "g": 2
+    },
+    {
+     "w": "trên",
+     "s": 16.722,
+     "e": 16.85,
+     "g": 2
+    },
+    {
+     "w": "trời,",
+     "s": 16.914,
+     "e": 17.33,
+     "g": 2
+    },
+    {
+     "w": "đoàn",
+     "s": 17.378,
+     "e": 17.57,
+     "g": 2
+    },
+    {
+     "w": "tàu",
+     "s": 17.61,
+     "e": 17.73,
+     "g": 2
+    },
+    {
+     "w": "mây",
+     "s": 17.81,
+     "e": 17.97,
+     "g": 2
+    },
+    {
+     "w": "khẽ",
+     "s": 18.05,
+     "e": 18.33,
+     "g": 2
+    },
+    {
+     "w": "rung",
+     "s": 18.36,
+     "e": 18.57,
+     "g": 2
+    },
+    {
+     "w": "chuông",
+     "s": 18.6,
+     "e": 18.77,
+     "g": 2
+    },
+    {
+     "w": "chào",
+     "s": 18.85,
+     "e": 19.09,
+     "g": 2
+    },
+    {
+     "w": "tạm",
+     "s": 19.15,
+     "e": 19.33,
+     "g": 2
+    },
+    {
+     "w": "biệt,",
+     "s": 19.378,
+     "e": 19.73,
+     "g": 2
+    },
+    {
+     "w": "hẹn",
+     "s": 19.77,
+     "e": 19.89,
+     "g": 2
+    },
+    {
+     "w": "gặp",
+     "s": 19.95,
+     "e": 20.13,
+     "g": 2
+    },
+    {
+     "w": "lại",
+     "s": 20.19,
+     "e": 20.37,
+     "g": 2
+    },
+    {
+     "w": "vào",
+     "s": 20.43,
+     "e": 20.61,
+     "g": 2
+    },
+    {
+     "w": "đêm",
+     "s": 20.67,
+     "e": 20.85,
+     "g": 2
+    },
+    {
+     "w": "trăng",
+     "s": 20.903,
+     "e": 21.09,
+     "g": 2
+    },
+    {
+     "w": "sau.",
+     "s": 21.17,
+     "e": 21.57,
+     "g": 2
+    }
+   ]
+  }
+ ],
+ "ending": {
+  "title": "Hết",
+  "message": "Một lời hỏi han tử tế có thể biến cả một đám mây giông thành cầu vồng. Hôm nay bé đã rủ ai chơi cùng chưa?",
+  "image": "images/page5.webp",
+  "music": "music/m-ru.mp3"
+ },
+ "music_prompts": {
+  "m-cover": "Whimsical dreamy instrumental theme for a children's storybook about a kitten on a flying cloud tram, soft music box, celesta, light accordion waltz, gentle strings, 84 BPM, E-flat major, magical and warm, seamless loopable, no vocals, no drums",
+  "m-dem": "Calm curious night-sky underscore, soft piano arpeggios, airy flute, light glockenspiel twinkles, warm string pad, faint tram bell motif, 70 BPM, G major, gentle wonder for a bedtime story, no vocals, no percussion",
+  "m-phieu-luu": "Playful gentle sky adventure for kids, plucked strings, clarinet melody, marimba, soft brushed snare, ukulele, 104 BPM, D major, brave and bouncy but soft enough under narration, no vocals",
+  "m-cung-nhau": "Joyful sunrise friendship theme, acoustic guitar, bright glockenspiel, recorder melody, light hand claps, warm strings swell like a rainbow, 96 BPM, C major, happy and uplifting children's animation underscore, no vocals",
+  "m-ru": "Tender sleepy morning lullaby, music box and harp, soft cello, slow celesta twinkles, 58 BPM, F major, peaceful and cozy ending, no vocals, no drums"
+ },
+ "order": 2,
+ "badge": "TRUYỆN MÀU NƯỚC",
+ "layers": {
+  "images/cover.webp": {
+   "plate": "images/cover-plate.webp",
+   "ar": 0.75,
+   "pieces": [
+    {
+     "src": "images/L-cover-0.webp",
+     "x": 32.29,
+     "y": 41.49,
+     "w": 40.16,
+     "motion": "bob",
+     "depth": 0.64,
+     "delay": 0.12
+    }
+   ]
+  },
+  "images/page1.webp": {
+   "plate": "images/page1-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page1-0.webp",
+     "x": 13.28,
+     "y": 38.19,
+     "w": 34.2,
+     "motion": "bob",
+     "depth": 0.8,
+     "delay": 0.12
+    },
+    {
+     "src": "images/L-page1-1.webp",
+     "x": 72.57,
+     "y": 29.86,
+     "w": 24.65,
+     "motion": "bob",
+     "depth": 0.66,
+     "delay": 0.26
+    },
+    {
+     "src": "images/L-page1-2.webp",
+     "x": 51.13,
+     "y": 6.83,
+     "w": 27.34,
+     "motion": "drift",
+     "depth": 0.51,
+     "delay": 0.4
+    }
+   ]
+  },
+  "images/page2.webp": {
+   "plate": "images/page2-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page2-0.webp",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 100.0,
+     "motion": "sway",
+     "depth": 0.85,
+     "delay": 0.12
+    },
+    {
+     "src": "images/L-page2-1.webp",
+     "x": 0.52,
+     "y": 0.0,
+     "w": 37.33,
+     "motion": "sway",
+     "depth": 0.85,
+     "delay": 0.26
+    }
+   ]
+  },
+  "images/page3.webp": {
+   "plate": "images/page3-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page3-0.webp",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 100.0,
+     "motion": "bob",
+     "depth": 0.68,
+     "delay": 0.12
+    },
+    {
+     "src": "images/L-page3-1.webp",
+     "x": 5.56,
+     "y": 4.75,
+     "w": 30.64,
+     "motion": "bob",
+     "depth": 0.67,
+     "delay": 0.26
+    }
+   ]
+  },
+  "images/page4.webp": {
+   "plate": "images/page4-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page4-0.webp",
+     "x": 0.0,
+     "y": 4.63,
+     "w": 55.64,
+     "motion": "sway",
+     "depth": 0.82,
+     "delay": 0.12
+    }
+   ]
+  },
+  "images/page5.webp": {
+   "plate": "images/page5-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page5-0.webp",
+     "x": 4.51,
+     "y": 2.31,
+     "w": 63.37,
+     "motion": "sway",
+     "depth": 0.83,
+     "delay": 0.12
+    }
+   ]
+  },
+  "images/page6.webp": {
+   "plate": "images/page6-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page6-0.webp",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 100.0,
+     "motion": "sway",
+     "depth": 0.85,
+     "delay": 0.12
+    },
+    {
+     "src": "images/L-page6-1.webp",
+     "x": 2.26,
+     "y": 9.95,
+     "w": 27.95,
+     "motion": "bob",
+     "depth": 0.6,
+     "delay": 0.26
+    },
+    {
+     "src": "images/L-page6-2.webp",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 15.71,
+     "motion": "sway",
+     "depth": 0.84,
+     "delay": 0.4
+    }
+   ]
+  }
+ },
+ "layersOn": false
+}

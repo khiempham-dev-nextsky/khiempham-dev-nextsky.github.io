@@ -1,0 +1,3217 @@
+{
+ "id": "bin-va-dong-song-dom-dom",
+ "title": "Bin và Dòng Sông Đom Đóm",
+ "subtitle": "Một truyện tranh giấy pop-up có giọng kể và nhạc",
+ "tagline": "Khi những ngọn đèn bé xíu của dòng sông biến mất, chú rái cá nhỏ Bin lên đường đưa chúng trở về nhà.",
+ "author": "Truyện gốc · Minh hoạ phong cách giấy cắt lớp",
+ "theme": {
+  "paper": "#f4ecdc",
+  "ink": "#2a2333",
+  "accent": "#e0574a",
+  "night": "#16233f"
+ },
+ "cover": {
+  "image": "images/cover.webp",
+  "music": "music/m-cover.mp3"
+ },
+ "voices": {
+  "narrator": {
+   "name": "Người kể",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX"
+  },
+  "bin": {
+   "name": "Bin",
+   "voice_id": "jBpfuIE2acCO8z3wKNLl"
+  },
+  "lam": {
+   "name": "Lam",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5"
+  },
+  "rua": {
+   "name": "Ông Rùa",
+   "voice_id": "pqHfZKP75CvOlQylNhV4"
+  },
+  "co": {
+   "name": "Cô Cò",
+   "voice_id": "XB0fDUnXU5powFXDhCwa"
+  },
+  "may": {
+   "name": "Bé Mây",
+   "voice_id": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "pages": [
+  {
+   "id": "p1",
+   "chapter": "Chương 1",
+   "title": "Đêm sông tắt đèn",
+   "image": "images/page1.webp",
+   "music": "music/m-dem.mp3",
+   "mood": "night",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Ở cuối làng có một dòng sông nhỏ, mỗi tối lại lấp lánh hàng nghìn ánh đom đóm. Rái cá Bin thích nhất là ngồi trên lá sen, đếm từng đốm sáng cho đến khi buồn ngủ. Nhưng tối nay, dòng sông tối om. Chỉ còn le lói vài đốm sáng bé xíu bên bụi lau.",
+     "start": 0.35,
+     "end": 16.11
+    },
+    {
+     "v": "bin",
+     "t": "Bạn ơi, các bạn đom đóm khác đi đâu cả rồi?",
+     "start": 16.56,
+     "end": 19.28
+    },
+    {
+     "v": "lam",
+     "t": "Tớ là Lam. Nhà của bọn tớ… bị lấp mất rồi.",
+     "start": 19.73,
+     "end": 23.25
+    }
+   ],
+   "prompt": "Storybook page illustration, same layered paper-cut pop-up diorama style as the reference (cut cardstock, paper grain, soft shadows between layers). Evening on a small Vietnamese countryside river, but the river is DARK and quiet: no fireflies except ONE tiny trembling teal-blue firefly (LAM from the reference) glowing beside a clump of reeds. BIN the baby otter (brown fur, cream belly, red scarf, tiny conical straw hat) sits on a lotus leaf leaning toward the little firefly with a worried, caring face. Dusky blue-purple palette, a thin crescent of paper moon hidden behind clouds, silhouettes of bamboo and stilt houses far away. Calm, a little mysterious, child-friendly. No text.",
+   "aspect_ratio": "4:3",
+   "audio": "audio/p1.mp3",
+   "duration": 23.9,
+   "words": [
+    {
+     "w": "Ở",
+     "s": 0.35,
+     "e": 0.55,
+     "g": 0
+    },
+    {
+     "w": "cuối",
+     "s": 0.574,
+     "e": 0.67,
+     "g": 0
+    },
+    {
+     "w": "làng",
+     "s": 0.734,
+     "e": 0.99,
+     "g": 0
+    },
+    {
+     "w": "có",
+     "s": 1.043,
+     "e": 1.15,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 1.19,
+     "e": 1.31,
+     "g": 0
+    },
+    {
+     "w": "dòng",
+     "s": 1.342,
+     "e": 1.47,
+     "g": 0
+    },
+    {
+     "w": "sông",
+     "s": 1.518,
+     "e": 1.71,
+     "g": 0
+    },
+    {
+     "w": "nhỏ,",
+     "s": 1.77,
+     "e": 2.51,
+     "g": 0
+    },
+    {
+     "w": "mỗi",
+     "s": 2.55,
+     "e": 2.67,
+     "g": 0
+    },
+    {
+     "w": "tối",
+     "s": 2.77,
+     "e": 3.07,
+     "g": 0
+    },
+    {
+     "w": "lại",
+     "s": 3.13,
+     "e": 3.31,
+     "g": 0
+    },
+    {
+     "w": "lấp",
+     "s": 3.35,
+     "e": 3.47,
+     "g": 0
+    },
+    {
+     "w": "lánh",
+     "s": 3.51,
+     "e": 3.71,
+     "g": 0
+    },
+    {
+     "w": "hàng",
+     "s": 3.758,
+     "e": 3.95,
+     "g": 0
+    },
+    {
+     "w": "nghìn",
+     "s": 3.97,
+     "e": 4.11,
+     "g": 0
+    },
+    {
+     "w": "ánh",
+     "s": 4.17,
+     "e": 4.35,
+     "g": 0
+    },
+    {
+     "w": "đom",
+     "s": 4.39,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "đóm.",
+     "s": 4.59,
+     "e": 4.99,
+     "g": 0
+    },
+    {
+     "w": "Rái",
+     "s": 5.35,
+     "e": 5.79,
+     "g": 0
+    },
+    {
+     "w": "cá",
+     "s": 5.843,
+     "e": 5.95,
+     "g": 0
+    },
+    {
+     "w": "Bin",
+     "s": 6.01,
+     "e": 6.19,
+     "g": 0
+    },
+    {
+     "w": "thích",
+     "s": 6.217,
+     "e": 6.35,
+     "g": 0
+    },
+    {
+     "w": "nhất",
+     "s": 6.398,
+     "e": 6.59,
+     "g": 0
+    },
+    {
+     "w": "là",
+     "s": 6.67,
+     "e": 6.83,
+     "g": 0
+    },
+    {
+     "w": "ngồi",
+     "s": 6.878,
+     "e": 7.07,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 7.102,
+     "e": 7.23,
+     "g": 0
+    },
+    {
+     "w": "lá",
+     "s": 7.283,
+     "e": 7.39,
+     "g": 0
+    },
+    {
+     "w": "sen,",
+     "s": 7.47,
+     "e": 8.11,
+     "g": 0
+    },
+    {
+     "w": "đếm",
+     "s": 8.163,
+     "e": 8.43,
+     "g": 0
+    },
+    {
+     "w": "từng",
+     "s": 8.462,
+     "e": 8.59,
+     "g": 0
+    },
+    {
+     "w": "đốm",
+     "s": 8.63,
+     "e": 8.75,
+     "g": 0
+    },
+    {
+     "w": "sáng",
+     "s": 8.814,
+     "e": 9.07,
+     "g": 0
+    },
+    {
+     "w": "cho",
+     "s": 9.11,
+     "e": 9.23,
+     "g": 0
+    },
+    {
+     "w": "đến",
+     "s": 9.29,
+     "e": 9.47,
+     "g": 0
+    },
+    {
+     "w": "khi",
+     "s": 9.49,
+     "e": 9.55,
+     "g": 0
+    },
+    {
+     "w": "buồn",
+     "s": 9.603,
+     "e": 9.79,
+     "g": 0
+    },
+    {
+     "w": "ngủ.",
+     "s": 9.87,
+     "e": 10.19,
+     "g": 0
+    },
+    {
+     "w": "Nhưng",
+     "s": 10.35,
+     "e": 11.15,
+     "g": 0
+    },
+    {
+     "w": "tối",
+     "s": 11.21,
+     "e": 11.39,
+     "g": 0
+    },
+    {
+     "w": "nay,",
+     "s": 11.45,
+     "e": 11.95,
+     "g": 0
+    },
+    {
+     "w": "dòng",
+     "s": 11.998,
+     "e": 12.19,
+     "g": 0
+    },
+    {
+     "w": "sông",
+     "s": 12.222,
+     "e": 12.35,
+     "g": 0
+    },
+    {
+     "w": "tối",
+     "s": 12.43,
+     "e": 12.67,
+     "g": 0
+    },
+    {
+     "w": "om.",
+     "s": 12.777,
+     "e": 13.07,
+     "g": 0
+    },
+    {
+     "w": "Chỉ",
+     "s": 13.19,
+     "e": 13.55,
+     "g": 0
+    },
+    {
+     "w": "còn",
+     "s": 13.59,
+     "e": 13.71,
+     "g": 0
+    },
+    {
+     "w": "le",
+     "s": 13.763,
+     "e": 13.87,
+     "g": 0
+    },
+    {
+     "w": "lói",
+     "s": 13.95,
+     "e": 14.11,
+     "g": 0
+    },
+    {
+     "w": "vài",
+     "s": 14.17,
+     "e": 14.35,
+     "g": 0
+    },
+    {
+     "w": "đốm",
+     "s": 14.39,
+     "e": 14.59,
+     "g": 0
+    },
+    {
+     "w": "sáng",
+     "s": 14.638,
+     "e": 14.83,
+     "g": 0
+    },
+    {
+     "w": "bé",
+     "s": 14.883,
+     "e": 14.99,
+     "g": 0
+    },
+    {
+     "w": "xíu",
+     "s": 15.11,
+     "e": 15.39,
+     "g": 0
+    },
+    {
+     "w": "bên",
+     "s": 15.43,
+     "e": 15.55,
+     "g": 0
+    },
+    {
+     "w": "bụi",
+     "s": 15.59,
+     "e": 15.71,
+     "g": 0
+    },
+    {
+     "w": "lau.",
+     "s": 15.763,
+     "e": 16.11,
+     "g": 0
+    },
+    {
+     "w": "Bạn",
+     "s": 16.56,
+     "e": 16.72,
+     "g": 1
+    },
+    {
+     "w": "ơi,",
+     "s": 16.8,
+     "e": 17.44,
+     "g": 1
+    },
+    {
+     "w": "các",
+     "s": 17.46,
+     "e": 17.52,
+     "g": 1
+    },
+    {
+     "w": "bạn",
+     "s": 17.56,
+     "e": 17.68,
+     "g": 1
+    },
+    {
+     "w": "đom",
+     "s": 17.72,
+     "e": 17.84,
+     "g": 1
+    },
+    {
+     "w": "đóm",
+     "s": 17.88,
+     "e": 18.08,
+     "g": 1
+    },
+    {
+     "w": "khác",
+     "s": 18.144,
+     "e": 18.4,
+     "g": 1
+    },
+    {
+     "w": "đi",
+     "s": 18.427,
+     "e": 18.48,
+     "g": 1
+    },
+    {
+     "w": "đâu",
+     "s": 18.52,
+     "e": 18.64,
+     "g": 1
+    },
+    {
+     "w": "cả",
+     "s": 18.72,
+     "e": 18.88,
+     "g": 1
+    },
+    {
+     "w": "rồi?",
+     "s": 18.96,
+     "e": 19.28,
+     "g": 1
+    },
+    {
+     "w": "Tớ",
+     "s": 19.73,
+     "e": 19.89,
+     "g": 2
+    },
+    {
+     "w": "là",
+     "s": 19.943,
+     "e": 20.05,
+     "g": 2
+    },
+    {
+     "w": "Lam.",
+     "s": 20.13,
+     "e": 20.45,
+     "g": 2
+    },
+    {
+     "w": "Nhà",
+     "s": 20.61,
+     "e": 21.09,
+     "g": 2
+    },
+    {
+     "w": "của",
+     "s": 21.13,
+     "e": 21.25,
+     "g": 2
+    },
+    {
+     "w": "bọn",
+     "s": 21.29,
+     "e": 21.41,
+     "g": 2
+    },
+    {
+     "w": "tớ…",
+     "s": 21.49,
+     "e": 22.05,
+     "g": 2
+    },
+    {
+     "w": "bị",
+     "s": 22.077,
+     "e": 22.13,
+     "g": 2
+    },
+    {
+     "w": "lấp",
+     "s": 22.21,
+     "e": 22.37,
+     "g": 2
+    },
+    {
+     "w": "mất",
+     "s": 22.43,
+     "e": 22.61,
+     "g": 2
+    },
+    {
+     "w": "rồi.",
+     "s": 22.69,
+     "e": 23.25,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "chapter": "Chương 2",
+   "title": "Lời của ông Rùa",
+   "image": "images/page2.webp",
+   "music": "music/m-dem.mp3",
+   "mood": "dusk",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Bin đặt Lam lên chiếc nón lá, rồi bơi thật nhanh đến tảng đá rêu, nơi ông Rùa đã sống hơn trăm năm. Ông Rùa đẩy cặp kính, chậm rãi nói:",
+     "start": 0.35,
+     "end": 8.99
+    },
+    {
+     "v": "rua",
+     "t": "Đom đóm chỉ ở nơi nước sạch, cỏ lau xanh và đêm thật tối. Khi lau bị rác quấn, khi đèn quá chói, chúng chẳng còn chỗ nào để về.",
+     "start": 9.44,
+     "end": 18.96
+    },
+    {
+     "v": "narrator",
+     "t": "Bin nắm chặt chiếc khăn đỏ. Cậu quyết định: nhất định phải giúp Lam tìm lại ngôi nhà.",
+     "start": 19.41,
+     "end": 24.29
+    }
+   ],
+   "prompt": "Storybook page illustration, same layered paper-cut pop-up diorama style as the reference (cut cardstock, paper grain, soft shadows). On a big mossy river rock sits ONG RUA, a very old kind turtle with green moss and tiny ferns growing on his shell, round spectacles, a long white wispy beard, speaking gently. In front of him BIN the baby otter (brown fur, cream belly, red scarf, tiny conical straw hat) treads water listening with big eyes, and LAM the tiny teal-glowing firefly rests on top of Bin's conical hat. Twilight, soft teal and amber colors, reeds and water lilies around, gentle ripples made of layered blue paper. No text.",
+   "aspect_ratio": "4:3",
+   "audio": "audio/p2.mp3",
+   "duration": 24.92,
+   "words": [
+    {
+     "w": "Bin",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "đặt",
+     "s": 0.57,
+     "e": 0.75,
+     "g": 0
+    },
+    {
+     "w": "Lam",
+     "s": 0.81,
+     "e": 0.99,
+     "g": 0
+    },
+    {
+     "w": "lên",
+     "s": 1.05,
+     "e": 1.23,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 1.257,
+     "e": 1.39,
+     "g": 0
+    },
+    {
+     "w": "nón",
+     "s": 1.43,
+     "e": 1.55,
+     "g": 0
+    },
+    {
+     "w": "lá,",
+     "s": 1.63,
+     "e": 2.27,
+     "g": 0
+    },
+    {
+     "w": "rồi",
+     "s": 2.31,
+     "e": 2.43,
+     "g": 0
+    },
+    {
+     "w": "bơi",
+     "s": 2.47,
+     "e": 2.59,
+     "g": 0
+    },
+    {
+     "w": "thật",
+     "s": 2.638,
+     "e": 2.83,
+     "g": 0
+    },
+    {
+     "w": "nhanh",
+     "s": 2.87,
+     "e": 3.07,
+     "g": 0
+    },
+    {
+     "w": "đến",
+     "s": 3.11,
+     "e": 3.23,
+     "g": 0
+    },
+    {
+     "w": "tảng",
+     "s": 3.278,
+     "e": 3.47,
+     "g": 0
+    },
+    {
+     "w": "đá",
+     "s": 3.523,
+     "e": 3.63,
+     "g": 0
+    },
+    {
+     "w": "rêu,",
+     "s": 3.71,
+     "e": 4.35,
+     "g": 0
+    },
+    {
+     "w": "nơi",
+     "s": 4.39,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "ông",
+     "s": 4.55,
+     "e": 4.67,
+     "g": 0
+    },
+    {
+     "w": "Rùa",
+     "s": 4.71,
+     "e": 4.91,
+     "g": 0
+    },
+    {
+     "w": "đã",
+     "s": 4.963,
+     "e": 5.07,
+     "g": 0
+    },
+    {
+     "w": "sống",
+     "s": 5.118,
+     "e": 5.31,
+     "g": 0
+    },
+    {
+     "w": "hơn",
+     "s": 5.35,
+     "e": 5.47,
+     "g": 0
+    },
+    {
+     "w": "trăm",
+     "s": 5.518,
+     "e": 5.71,
+     "g": 0
+    },
+    {
+     "w": "năm.",
+     "s": 5.77,
+     "e": 6.11,
+     "g": 0
+    },
+    {
+     "w": "Ông",
+     "s": 6.31,
+     "e": 6.91,
+     "g": 0
+    },
+    {
+     "w": "Rùa",
+     "s": 6.95,
+     "e": 7.15,
+     "g": 0
+    },
+    {
+     "w": "đẩy",
+     "s": 7.17,
+     "e": 7.23,
+     "g": 0
+    },
+    {
+     "w": "cặp",
+     "s": 7.31,
+     "e": 7.47,
+     "g": 0
+    },
+    {
+     "w": "kính,",
+     "s": 7.534,
+     "e": 7.87,
+     "g": 0
+    },
+    {
+     "w": "chậm",
+     "s": 7.966,
+     "e": 8.35,
+     "g": 0
+    },
+    {
+     "w": "rãi",
+     "s": 8.39,
+     "e": 8.59,
+     "g": 0
+    },
+    {
+     "w": "nói:",
+     "s": 8.65,
+     "e": 8.99,
+     "g": 0
+    },
+    {
+     "w": "Đom",
+     "s": 9.44,
+     "e": 9.6,
+     "g": 1
+    },
+    {
+     "w": "đóm",
+     "s": 9.68,
+     "e": 9.92,
+     "g": 1
+    },
+    {
+     "w": "chỉ",
+     "s": 9.98,
+     "e": 10.16,
+     "g": 1
+    },
+    {
+     "w": "ở",
+     "s": 10.24,
+     "e": 10.32,
+     "g": 1
+    },
+    {
+     "w": "nơi",
+     "s": 10.36,
+     "e": 10.48,
+     "g": 1
+    },
+    {
+     "w": "nước",
+     "s": 10.528,
+     "e": 10.72,
+     "g": 1
+    },
+    {
+     "w": "sạch,",
+     "s": 10.784,
+     "e": 11.44,
+     "g": 1
+    },
+    {
+     "w": "cỏ",
+     "s": 11.48,
+     "e": 11.6,
+     "g": 1
+    },
+    {
+     "w": "lau",
+     "s": 11.627,
+     "e": 11.76,
+     "g": 1
+    },
+    {
+     "w": "xanh",
+     "s": 11.824,
+     "e": 12.08,
+     "g": 1
+    },
+    {
+     "w": "và",
+     "s": 12.133,
+     "e": 12.24,
+     "g": 1
+    },
+    {
+     "w": "đêm",
+     "s": 12.3,
+     "e": 12.48,
+     "g": 1
+    },
+    {
+     "w": "thật",
+     "s": 12.528,
+     "e": 12.72,
+     "g": 1
+    },
+    {
+     "w": "tối.",
+     "s": 12.82,
+     "e": 13.28,
+     "g": 1
+    },
+    {
+     "w": "Khi",
+     "s": 13.46,
+     "e": 14.0,
+     "g": 1
+    },
+    {
+     "w": "lau",
+     "s": 14.053,
+     "e": 14.24,
+     "g": 1
+    },
+    {
+     "w": "bị",
+     "s": 14.32,
+     "e": 14.48,
+     "g": 1
+    },
+    {
+     "w": "rác",
+     "s": 14.56,
+     "e": 14.72,
+     "g": 1
+    },
+    {
+     "w": "quấn,",
+     "s": 14.773,
+     "e": 15.52,
+     "g": 1
+    },
+    {
+     "w": "khi",
+     "s": 15.56,
+     "e": 15.68,
+     "g": 1
+    },
+    {
+     "w": "đèn",
+     "s": 15.74,
+     "e": 15.92,
+     "g": 1
+    },
+    {
+     "w": "quá",
+     "s": 15.98,
+     "e": 16.16,
+     "g": 1
+    },
+    {
+     "w": "chói,",
+     "s": 16.24,
+     "e": 17.12,
+     "g": 1
+    },
+    {
+     "w": "chúng",
+     "s": 17.147,
+     "e": 17.28,
+     "g": 1
+    },
+    {
+     "w": "chẳng",
+     "s": 17.333,
+     "e": 17.6,
+     "g": 1
+    },
+    {
+     "w": "còn",
+     "s": 17.64,
+     "e": 17.76,
+     "g": 1
+    },
+    {
+     "w": "chỗ",
+     "s": 17.82,
+     "e": 18.0,
+     "g": 1
+    },
+    {
+     "w": "nào",
+     "s": 18.04,
+     "e": 18.16,
+     "g": 1
+    },
+    {
+     "w": "để",
+     "s": 18.213,
+     "e": 18.32,
+     "g": 1
+    },
+    {
+     "w": "về.",
+     "s": 18.427,
+     "e": 18.96,
+     "g": 1
+    },
+    {
+     "w": "Bin",
+     "s": 19.41,
+     "e": 19.65,
+     "g": 2
+    },
+    {
+     "w": "nắm",
+     "s": 19.71,
+     "e": 19.89,
+     "g": 2
+    },
+    {
+     "w": "chặt",
+     "s": 19.938,
+     "e": 20.13,
+     "g": 2
+    },
+    {
+     "w": "chiếc",
+     "s": 20.157,
+     "e": 20.29,
+     "g": 2
+    },
+    {
+     "w": "khăn",
+     "s": 20.322,
+     "e": 20.45,
+     "g": 2
+    },
+    {
+     "w": "đỏ.",
+     "s": 20.557,
+     "e": 20.85,
+     "g": 2
+    },
+    {
+     "w": "Cậu",
+     "s": 21.05,
+     "e": 21.33,
+     "g": 2
+    },
+    {
+     "w": "quyết",
+     "s": 21.357,
+     "e": 21.49,
+     "g": 2
+    },
+    {
+     "w": "định:",
+     "s": 21.538,
+     "e": 21.81,
+     "g": 2
+    },
+    {
+     "w": "nhất",
+     "s": 21.938,
+     "e": 22.45,
+     "g": 2
+    },
+    {
+     "w": "định",
+     "s": 22.482,
+     "e": 22.61,
+     "g": 2
+    },
+    {
+     "w": "phải",
+     "s": 22.658,
+     "e": 22.85,
+     "g": 2
+    },
+    {
+     "w": "giúp",
+     "s": 22.882,
+     "e": 23.01,
+     "g": 2
+    },
+    {
+     "w": "Lam",
+     "s": 23.07,
+     "e": 23.25,
+     "g": 2
+    },
+    {
+     "w": "tìm",
+     "s": 23.31,
+     "e": 23.49,
+     "g": 2
+    },
+    {
+     "w": "lại",
+     "s": 23.53,
+     "e": 23.65,
+     "g": 2
+    },
+    {
+     "w": "ngôi",
+     "s": 23.698,
+     "e": 23.89,
+     "g": 2
+    },
+    {
+     "w": "nhà.",
+     "s": 23.97,
+     "e": 24.29,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "chapter": "Chương 3",
+   "title": "Tấm lưới mắc kẹt",
+   "image": "images/page3.webp",
+   "music": "music/m-phieu-luu.mp3",
+   "mood": "day",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Sáng hôm sau, Bin và Lam men theo bờ sông. Giữa bụi lau, một tấm lưới cũ quấn chặt lấy thân cây, kèm theo bao nhiêu là túi ni lông. Bin kéo mãi, kéo mãi mà lưới chẳng nhúc nhích. Bỗng một chiếc bóng trắng sà xuống.",
+     "start": 0.35,
+     "end": 14.19
+    },
+    {
+     "v": "co",
+     "t": "Để cô giúp một tay nào!",
+     "start": 14.64,
+     "end": 15.92
+    },
+    {
+     "v": "narrator",
+     "t": "Cô Cò dùng chiếc mỏ dài gỡ từng nút thắt, Bin dùng đôi tay nhỏ kéo ra. Từng chút một, bụi lau lại được thở.",
+     "start": 16.37,
+     "end": 23.49
+    }
+   ],
+   "prompt": "Storybook page illustration, same layered paper-cut pop-up diorama style as the reference (cut cardstock, paper grain, soft shadows). Bright morning on a Vietnamese countryside riverbank. An old tangled fishing net and a few plastic bags are wrapped around a clump of tall reeds. BIN the baby otter (brown fur, cream belly, red scarf, tiny conical straw hat) pulls hard on the net with both paws, while CO TRANG, an elegant white egret with a long yellow beak and long legs, swoops down to help untie a knot with her beak. LAM the tiny teal-glowing firefly hovers nearby cheering. Fresh green, sky blue and warm sunlight palette, hopeful and playful. No text.",
+   "aspect_ratio": "4:3",
+   "audio": "audio/p3.mp3",
+   "duration": 24.14,
+   "words": [
+    {
+     "w": "Sáng",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "hôm",
+     "s": 0.55,
+     "e": 0.67,
+     "g": 0
+    },
+    {
+     "w": "sau,",
+     "s": 0.75,
+     "e": 1.39,
+     "g": 0
+    },
+    {
+     "w": "Bin",
+     "s": 1.43,
+     "e": 1.55,
+     "g": 0
+    },
+    {
+     "w": "và",
+     "s": 1.603,
+     "e": 1.71,
+     "g": 0
+    },
+    {
+     "w": "Lam",
+     "s": 1.79,
+     "e": 2.03,
+     "g": 0
+    },
+    {
+     "w": "men",
+     "s": 2.09,
+     "e": 2.27,
+     "g": 0
+    },
+    {
+     "w": "theo",
+     "s": 2.302,
+     "e": 2.43,
+     "g": 0
+    },
+    {
+     "w": "bờ",
+     "s": 2.47,
+     "e": 2.59,
+     "g": 0
+    },
+    {
+     "w": "sông.",
+     "s": 2.67,
+     "e": 3.07,
+     "g": 0
+    },
+    {
+     "w": "Giữa",
+     "s": 3.257,
+     "e": 3.71,
+     "g": 0
+    },
+    {
+     "w": "bụi",
+     "s": 3.77,
+     "e": 3.95,
+     "g": 0
+    },
+    {
+     "w": "lau,",
+     "s": 4.003,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 4.55,
+     "e": 4.67,
+     "g": 0
+    },
+    {
+     "w": "tấm",
+     "s": 4.73,
+     "e": 4.91,
+     "g": 0
+    },
+    {
+     "w": "lưới",
+     "s": 4.942,
+     "e": 5.07,
+     "g": 0
+    },
+    {
+     "w": "cũ",
+     "s": 5.15,
+     "e": 5.31,
+     "g": 0
+    },
+    {
+     "w": "quấn",
+     "s": 5.363,
+     "e": 5.55,
+     "g": 0
+    },
+    {
+     "w": "chặt",
+     "s": 5.614,
+     "e": 5.87,
+     "g": 0
+    },
+    {
+     "w": "lấy",
+     "s": 5.89,
+     "e": 5.95,
+     "g": 0
+    },
+    {
+     "w": "thân",
+     "s": 5.998,
+     "e": 6.19,
+     "g": 0
+    },
+    {
+     "w": "cây,",
+     "s": 6.25,
+     "e": 6.91,
+     "g": 0
+    },
+    {
+     "w": "kèm",
+     "s": 6.95,
+     "e": 7.07,
+     "g": 0
+    },
+    {
+     "w": "theo",
+     "s": 7.102,
+     "e": 7.23,
+     "g": 0
+    },
+    {
+     "w": "bao",
+     "s": 7.27,
+     "e": 7.39,
+     "g": 0
+    },
+    {
+     "w": "nhiêu",
+     "s": 7.43,
+     "e": 7.63,
+     "g": 0
+    },
+    {
+     "w": "là",
+     "s": 7.683,
+     "e": 7.79,
+     "g": 0
+    },
+    {
+     "w": "túi",
+     "s": 7.83,
+     "e": 7.95,
+     "g": 0
+    },
+    {
+     "w": "ni",
+     "s": 8.003,
+     "e": 8.11,
+     "g": 0
+    },
+    {
+     "w": "lông.",
+     "s": 8.174,
+     "e": 8.51,
+     "g": 0
+    },
+    {
+     "w": "Bin",
+     "s": 8.73,
+     "e": 9.39,
+     "g": 0
+    },
+    {
+     "w": "kéo",
+     "s": 9.43,
+     "e": 9.55,
+     "g": 0
+    },
+    {
+     "w": "mãi,",
+     "s": 9.63,
+     "e": 10.27,
+     "g": 0
+    },
+    {
+     "w": "kéo",
+     "s": 10.31,
+     "e": 10.43,
+     "g": 0
+    },
+    {
+     "w": "mãi",
+     "s": 10.51,
+     "e": 10.75,
+     "g": 0
+    },
+    {
+     "w": "mà",
+     "s": 10.803,
+     "e": 10.91,
+     "g": 0
+    },
+    {
+     "w": "lưới",
+     "s": 10.958,
+     "e": 11.15,
+     "g": 0
+    },
+    {
+     "w": "chẳng",
+     "s": 11.177,
+     "e": 11.31,
+     "g": 0
+    },
+    {
+     "w": "nhúc",
+     "s": 11.363,
+     "e": 11.55,
+     "g": 0
+    },
+    {
+     "w": "nhích.",
+     "s": 11.577,
+     "e": 11.87,
+     "g": 0
+    },
+    {
+     "w": "Bỗng",
+     "s": 12.15,
+     "e": 12.59,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 12.63,
+     "e": 12.75,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 12.777,
+     "e": 12.91,
+     "g": 0
+    },
+    {
+     "w": "bóng",
+     "s": 12.942,
+     "e": 13.07,
+     "g": 0
+    },
+    {
+     "w": "trắng",
+     "s": 13.123,
+     "e": 13.39,
+     "g": 0
+    },
+    {
+     "w": "sà",
+     "s": 13.47,
+     "e": 13.63,
+     "g": 0
+    },
+    {
+     "w": "xuống.",
+     "s": 13.697,
+     "e": 14.19,
+     "g": 0
+    },
+    {
+     "w": "Để",
+     "s": 14.64,
+     "e": 14.8,
+     "g": 1
+    },
+    {
+     "w": "cô",
+     "s": 14.853,
+     "e": 14.96,
+     "g": 1
+    },
+    {
+     "w": "giúp",
+     "s": 15.008,
+     "e": 15.2,
+     "g": 1
+    },
+    {
+     "w": "một",
+     "s": 15.24,
+     "e": 15.36,
+     "g": 1
+    },
+    {
+     "w": "tay",
+     "s": 15.4,
+     "e": 15.52,
+     "g": 1
+    },
+    {
+     "w": "nào!",
+     "s": 15.6,
+     "e": 15.92,
+     "g": 1
+    },
+    {
+     "w": "Cô",
+     "s": 16.37,
+     "e": 16.45,
+     "g": 2
+    },
+    {
+     "w": "Cò",
+     "s": 16.53,
+     "e": 16.69,
+     "g": 2
+    },
+    {
+     "w": "dùng",
+     "s": 16.738,
+     "e": 16.93,
+     "g": 2
+    },
+    {
+     "w": "chiếc",
+     "s": 16.97,
+     "e": 17.17,
+     "g": 2
+    },
+    {
+     "w": "mỏ",
+     "s": 17.21,
+     "e": 17.33,
+     "g": 2
+    },
+    {
+     "w": "dài",
+     "s": 17.41,
+     "e": 17.65,
+     "g": 2
+    },
+    {
+     "w": "gỡ",
+     "s": 17.73,
+     "e": 17.89,
+     "g": 2
+    },
+    {
+     "w": "từng",
+     "s": 17.938,
+     "e": 18.13,
+     "g": 2
+    },
+    {
+     "w": "nút",
+     "s": 18.17,
+     "e": 18.29,
+     "g": 2
+    },
+    {
+     "w": "thắt,",
+     "s": 18.317,
+     "e": 19.09,
+     "g": 2
+    },
+    {
+     "w": "Bin",
+     "s": 19.15,
+     "e": 19.33,
+     "g": 2
+    },
+    {
+     "w": "dùng",
+     "s": 19.378,
+     "e": 19.57,
+     "g": 2
+    },
+    {
+     "w": "đôi",
+     "s": 19.61,
+     "e": 19.73,
+     "g": 2
+    },
+    {
+     "w": "tay",
+     "s": 19.77,
+     "e": 19.89,
+     "g": 2
+    },
+    {
+     "w": "nhỏ",
+     "s": 19.93,
+     "e": 20.05,
+     "g": 2
+    },
+    {
+     "w": "kéo",
+     "s": 20.13,
+     "e": 20.37,
+     "g": 2
+    },
+    {
+     "w": "ra.",
+     "s": 20.45,
+     "e": 20.77,
+     "g": 2
+    },
+    {
+     "w": "Từng",
+     "s": 21.05,
+     "e": 21.41,
+     "g": 2
+    },
+    {
+     "w": "chút",
+     "s": 21.458,
+     "e": 21.65,
+     "g": 2
+    },
+    {
+     "w": "một,",
+     "s": 21.71,
+     "e": 22.29,
+     "g": 2
+    },
+    {
+     "w": "bụi",
+     "s": 22.33,
+     "e": 22.45,
+     "g": 2
+    },
+    {
+     "w": "lau",
+     "s": 22.503,
+     "e": 22.69,
+     "g": 2
+    },
+    {
+     "w": "lại",
+     "s": 22.73,
+     "e": 22.85,
+     "g": 2
+    },
+    {
+     "w": "được",
+     "s": 22.882,
+     "e": 23.01,
+     "g": 2
+    },
+    {
+     "w": "thở.",
+     "s": 23.09,
+     "e": 23.49,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "chapter": "Chương 4",
+   "title": "Ngọn đèn quá sáng",
+   "image": "images/page4.webp",
+   "music": "music/m-phieu-luu.mp3",
+   "mood": "night",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Tối đến, cả bọn nhận ra còn một điều nữa: ngọn đèn trên bến thuyền sáng đến mức xua tan cả bóng đêm. Bé Mây, con gái bác lái đò, đang ngồi đọc truyện dưới đèn. Trong chiếc xuồng nhỏ, Bin ngó lên. Còn Lam bay đến, nhấp nháy dịu dàng trước mắt cô bé.",
+     "start": 0.35,
+     "end": 16.19
+    },
+    {
+     "v": "may",
+     "t": "Ồ, một bạn đom đóm! Bạn muốn mình làm đèn tối bớt đi phải không?",
+     "start": 16.64,
+     "end": 20.48
+    },
+    {
+     "v": "narrator",
+     "t": "Mây hiểu ngay. Cô bé kéo chụp đèn xuống thấp, để ánh sáng chỉ còn soi ấm trang sách.",
+     "start": 20.93,
+     "end": 25.97
+    }
+   ],
+   "prompt": "Storybook page illustration, same layered paper-cut pop-up diorama style as the reference (cut cardstock, paper grain, soft shadows). Night at a small wooden boat dock on a Vietnamese countryside river. A very bright harsh white electric lamp on a pole floods the dock with glare. Under it sits MAY, a little Vietnamese girl about 7 years old with a short black bob haircut and a yellow ao ba ba style top, reading a picture book; she looks up surprised and delighted at LAM the tiny teal-glowing firefly blinking softly in front of her face. BIN the baby otter (brown fur, cream belly, red scarf, tiny conical straw hat) peeks from the water at the edge of the dock. A wooden sampan boat moored nearby. Deep blue night with strong contrast of the glaring lamp. No text.",
+   "aspect_ratio": "4:3",
+   "audio": "audio/p4.mp3",
+   "duration": 26.62,
+   "words": [
+    {
+     "w": "Tối",
+     "s": 0.35,
+     "e": 0.59,
+     "g": 0
+    },
+    {
+     "w": "đến,",
+     "s": 0.65,
+     "e": 1.23,
+     "g": 0
+    },
+    {
+     "w": "cả",
+     "s": 1.257,
+     "e": 1.31,
+     "g": 0
+    },
+    {
+     "w": "bọn",
+     "s": 1.35,
+     "e": 1.47,
+     "g": 0
+    },
+    {
+     "w": "nhận",
+     "s": 1.518,
+     "e": 1.71,
+     "g": 0
+    },
+    {
+     "w": "ra",
+     "s": 1.79,
+     "e": 1.95,
+     "g": 0
+    },
+    {
+     "w": "còn",
+     "s": 1.99,
+     "e": 2.11,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 2.15,
+     "e": 2.27,
+     "g": 0
+    },
+    {
+     "w": "điều",
+     "s": 2.302,
+     "e": 2.43,
+     "g": 0
+    },
+    {
+     "w": "nữa:",
+     "s": 2.51,
+     "e": 2.83,
+     "g": 0
+    },
+    {
+     "w": "ngọn",
+     "s": 3.043,
+     "e": 3.55,
+     "g": 0
+    },
+    {
+     "w": "đèn",
+     "s": 3.59,
+     "e": 3.71,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 3.758,
+     "e": 3.95,
+     "g": 0
+    },
+    {
+     "w": "bến",
+     "s": 3.99,
+     "e": 4.11,
+     "g": 0
+    },
+    {
+     "w": "thuyền",
+     "s": 4.137,
+     "e": 4.35,
+     "g": 0
+    },
+    {
+     "w": "sáng",
+     "s": 4.414,
+     "e": 4.67,
+     "g": 0
+    },
+    {
+     "w": "đến",
+     "s": 4.71,
+     "e": 4.83,
+     "g": 0
+    },
+    {
+     "w": "mức",
+     "s": 4.89,
+     "e": 5.07,
+     "g": 0
+    },
+    {
+     "w": "xua",
+     "s": 5.11,
+     "e": 5.23,
+     "g": 0
+    },
+    {
+     "w": "tan",
+     "s": 5.31,
+     "e": 5.55,
+     "g": 0
+    },
+    {
+     "w": "cả",
+     "s": 5.603,
+     "e": 5.71,
+     "g": 0
+    },
+    {
+     "w": "bóng",
+     "s": 5.742,
+     "e": 5.87,
+     "g": 0
+    },
+    {
+     "w": "đêm.",
+     "s": 5.95,
+     "e": 6.27,
+     "g": 0
+    },
+    {
+     "w": "Bé",
+     "s": 6.67,
+     "e": 7.15,
+     "g": 0
+    },
+    {
+     "w": "Mây,",
+     "s": 7.19,
+     "e": 7.71,
+     "g": 0
+    },
+    {
+     "w": "con",
+     "s": 7.75,
+     "e": 7.87,
+     "g": 0
+    },
+    {
+     "w": "gái",
+     "s": 7.91,
+     "e": 8.03,
+     "g": 0
+    },
+    {
+     "w": "bác",
+     "s": 8.09,
+     "e": 8.27,
+     "g": 0
+    },
+    {
+     "w": "lái",
+     "s": 8.31,
+     "e": 8.43,
+     "g": 0
+    },
+    {
+     "w": "đò,",
+     "s": 8.51,
+     "e": 8.75,
+     "g": 0
+    },
+    {
+     "w": "đang",
+     "s": 8.814,
+     "e": 9.07,
+     "g": 0
+    },
+    {
+     "w": "ngồi",
+     "s": 9.102,
+     "e": 9.23,
+     "g": 0
+    },
+    {
+     "w": "đọc",
+     "s": 9.27,
+     "e": 9.39,
+     "g": 0
+    },
+    {
+     "w": "truyện",
+     "s": 9.417,
+     "e": 9.63,
+     "g": 0
+    },
+    {
+     "w": "dưới",
+     "s": 9.662,
+     "e": 9.79,
+     "g": 0
+    },
+    {
+     "w": "đèn.",
+     "s": 9.87,
+     "e": 10.27,
+     "g": 0
+    },
+    {
+     "w": "Trong",
+     "s": 10.377,
+     "e": 10.91,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 10.937,
+     "e": 11.07,
+     "g": 0
+    },
+    {
+     "w": "xuồng",
+     "s": 11.123,
+     "e": 11.31,
+     "g": 0
+    },
+    {
+     "w": "nhỏ,",
+     "s": 11.37,
+     "e": 11.79,
+     "g": 0
+    },
+    {
+     "w": "Bin",
+     "s": 11.85,
+     "e": 12.03,
+     "g": 0
+    },
+    {
+     "w": "ngó",
+     "s": 12.057,
+     "e": 12.19,
+     "g": 0
+    },
+    {
+     "w": "lên.",
+     "s": 12.27,
+     "e": 12.59,
+     "g": 0
+    },
+    {
+     "w": "Còn",
+     "s": 12.87,
+     "e": 13.23,
+     "g": 0
+    },
+    {
+     "w": "Lam",
+     "s": 13.27,
+     "e": 13.39,
+     "g": 0
+    },
+    {
+     "w": "bay",
+     "s": 13.45,
+     "e": 13.63,
+     "g": 0
+    },
+    {
+     "w": "đến,",
+     "s": 13.69,
+     "e": 14.27,
+     "g": 0
+    },
+    {
+     "w": "nhấp",
+     "s": 14.297,
+     "e": 14.43,
+     "g": 0
+    },
+    {
+     "w": "nháy",
+     "s": 14.483,
+     "e": 14.67,
+     "g": 0
+    },
+    {
+     "w": "dịu",
+     "s": 14.723,
+     "e": 14.91,
+     "g": 0
+    },
+    {
+     "w": "dàng",
+     "s": 14.958,
+     "e": 15.15,
+     "g": 0
+    },
+    {
+     "w": "trước",
+     "s": 15.19,
+     "e": 15.39,
+     "g": 0
+    },
+    {
+     "w": "mắt",
+     "s": 15.43,
+     "e": 15.55,
+     "g": 0
+    },
+    {
+     "w": "cô",
+     "s": 15.603,
+     "e": 15.71,
+     "g": 0
+    },
+    {
+     "w": "bé.",
+     "s": 15.817,
+     "e": 16.19,
+     "g": 0
+    },
+    {
+     "w": "Ồ,",
+     "s": 16.64,
+     "e": 16.96,
+     "g": 1
+    },
+    {
+     "w": "một",
+     "s": 17.0,
+     "e": 17.12,
+     "g": 1
+    },
+    {
+     "w": "bạn",
+     "s": 17.16,
+     "e": 17.28,
+     "g": 1
+    },
+    {
+     "w": "đom",
+     "s": 17.32,
+     "e": 17.44,
+     "g": 1
+    },
+    {
+     "w": "đóm!",
+     "s": 17.52,
+     "e": 18.0,
+     "g": 1
+    },
+    {
+     "w": "Bạn",
+     "s": 18.1,
+     "e": 18.4,
+     "g": 1
+    },
+    {
+     "w": "muốn",
+     "s": 18.432,
+     "e": 18.56,
+     "g": 1
+    },
+    {
+     "w": "mình",
+     "s": 18.608,
+     "e": 18.8,
+     "g": 1
+    },
+    {
+     "w": "làm",
+     "s": 18.84,
+     "e": 18.96,
+     "g": 1
+    },
+    {
+     "w": "đèn",
+     "s": 19.02,
+     "e": 19.2,
+     "g": 1
+    },
+    {
+     "w": "tối",
+     "s": 19.26,
+     "e": 19.44,
+     "g": 1
+    },
+    {
+     "w": "bớt",
+     "s": 19.52,
+     "e": 19.68,
+     "g": 1
+    },
+    {
+     "w": "đi",
+     "s": 19.733,
+     "e": 19.84,
+     "g": 1
+    },
+    {
+     "w": "phải",
+     "s": 19.872,
+     "e": 20.0,
+     "g": 1
+    },
+    {
+     "w": "không?",
+     "s": 20.053,
+     "e": 20.48,
+     "g": 1
+    },
+    {
+     "w": "Mây",
+     "s": 20.93,
+     "e": 21.09,
+     "g": 2
+    },
+    {
+     "w": "hiểu",
+     "s": 21.138,
+     "e": 21.33,
+     "g": 2
+    },
+    {
+     "w": "ngay.",
+     "s": 21.378,
+     "e": 21.65,
+     "g": 2
+    },
+    {
+     "w": "Cô",
+     "s": 21.93,
+     "e": 22.29,
+     "g": 2
+    },
+    {
+     "w": "bé",
+     "s": 22.317,
+     "e": 22.37,
+     "g": 2
+    },
+    {
+     "w": "kéo",
+     "s": 22.43,
+     "e": 22.61,
+     "g": 2
+    },
+    {
+     "w": "chụp",
+     "s": 22.658,
+     "e": 22.85,
+     "g": 2
+    },
+    {
+     "w": "đèn",
+     "s": 22.91,
+     "e": 23.09,
+     "g": 2
+    },
+    {
+     "w": "xuống",
+     "s": 23.13,
+     "e": 23.33,
+     "g": 2
+    },
+    {
+     "w": "thấp,",
+     "s": 23.378,
+     "e": 23.65,
+     "g": 2
+    },
+    {
+     "w": "để",
+     "s": 23.783,
+     "e": 24.05,
+     "g": 2
+    },
+    {
+     "w": "ánh",
+     "s": 24.07,
+     "e": 24.13,
+     "g": 2
+    },
+    {
+     "w": "sáng",
+     "s": 24.194,
+     "e": 24.45,
+     "g": 2
+    },
+    {
+     "w": "chỉ",
+     "s": 24.51,
+     "e": 24.69,
+     "g": 2
+    },
+    {
+     "w": "còn",
+     "s": 24.73,
+     "e": 24.85,
+     "g": 2
+    },
+    {
+     "w": "soi",
+     "s": 24.93,
+     "e": 25.21,
+     "g": 2
+    },
+    {
+     "w": "ấm",
+     "s": 25.25,
+     "e": 25.33,
+     "g": 2
+    },
+    {
+     "w": "trang",
+     "s": 25.37,
+     "e": 25.57,
+     "g": 2
+    },
+    {
+     "w": "sách.",
+     "s": 25.634,
+     "e": 25.97,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "chapter": "Chương 5",
+   "title": "Cả làng cùng dọn sông",
+   "image": "images/page5.webp",
+   "music": "music/m-cung-nhau.mp3",
+   "mood": "day",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Câu chuyện lan khắp dòng sông. Sáng chủ nhật, Mây rủ các bạn trong làng mang rổ ra nhặt rác. Chim nước ngậm từng chiếc túi ni lông, ếch con đẩy nắp chai, cả ông Rùa cũng chậm rãi đẩy một chiếc chai vào bờ. Bin bơi lượn khắp nơi, cười tít mắt.",
+     "start": 0.35,
+     "end": 15.63
+    },
+    {
+     "v": "bin",
+     "t": "Nhiều bạn cùng làm thì việc khó cũng hoá nhẹ tênh!",
+     "start": 16.08,
+     "end": 18.72
+    }
+   ],
+   "prompt": "Storybook page illustration, same layered paper-cut pop-up diorama style as the reference (cut cardstock, paper grain, soft shadows). Sunny Sunday morning, a joyful community river clean-up on a Vietnamese countryside river: a few village children with woven bamboo baskets picking up bottles and bags from the bank, a little girl with a short black bob and yellow top leading them; white egrets carrying plastic bags in their beaks; small green frogs pushing a bottle cap; an old mossy turtle with round spectacles and white beard slowly nudging a bottle to shore; BIN the baby otter (brown fur, cream belly, red scarf, tiny conical straw hat) swimming happily in the middle laughing; LAM the tiny teal firefly resting on a reed. Bright, warm, lively palette, sparkling clean water. No text.",
+   "aspect_ratio": "4:3",
+   "audio": "audio/p5.mp3",
+   "duration": 19.36,
+   "words": [
+    {
+     "w": "Câu",
+     "s": 0.35,
+     "e": 0.59,
+     "g": 0
+    },
+    {
+     "w": "chuyện",
+     "s": 0.613,
+     "e": 0.75,
+     "g": 0
+    },
+    {
+     "w": "lan",
+     "s": 0.79,
+     "e": 0.91,
+     "g": 0
+    },
+    {
+     "w": "khắp",
+     "s": 0.963,
+     "e": 1.15,
+     "g": 0
+    },
+    {
+     "w": "dòng",
+     "s": 1.198,
+     "e": 1.39,
+     "g": 0
+    },
+    {
+     "w": "sông.",
+     "s": 1.454,
+     "e": 2.23,
+     "g": 0
+    },
+    {
+     "w": "Sáng",
+     "s": 2.49,
+     "e": 2.83,
+     "g": 0
+    },
+    {
+     "w": "chủ",
+     "s": 2.87,
+     "e": 2.99,
+     "g": 0
+    },
+    {
+     "w": "nhật,",
+     "s": 3.038,
+     "e": 3.63,
+     "g": 0
+    },
+    {
+     "w": "Mây",
+     "s": 3.67,
+     "e": 3.79,
+     "g": 0
+    },
+    {
+     "w": "rủ",
+     "s": 3.87,
+     "e": 4.03,
+     "g": 0
+    },
+    {
+     "w": "các",
+     "s": 4.05,
+     "e": 4.11,
+     "g": 0
+    },
+    {
+     "w": "bạn",
+     "s": 4.17,
+     "e": 4.35,
+     "g": 0
+    },
+    {
+     "w": "trong",
+     "s": 4.377,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "làng",
+     "s": 4.574,
+     "e": 4.83,
+     "g": 0
+    },
+    {
+     "w": "mang",
+     "s": 4.878,
+     "e": 5.07,
+     "g": 0
+    },
+    {
+     "w": "rổ",
+     "s": 5.15,
+     "e": 5.31,
+     "g": 0
+    },
+    {
+     "w": "ra",
+     "s": 5.363,
+     "e": 5.47,
+     "g": 0
+    },
+    {
+     "w": "nhặt",
+     "s": 5.497,
+     "e": 5.71,
+     "g": 0
+    },
+    {
+     "w": "rác.",
+     "s": 5.75,
+     "e": 6.11,
+     "g": 0
+    },
+    {
+     "w": "Chim",
+     "s": 6.254,
+     "e": 6.83,
+     "g": 0
+    },
+    {
+     "w": "nước",
+     "s": 6.878,
+     "e": 7.07,
+     "g": 0
+    },
+    {
+     "w": "ngậm",
+     "s": 7.097,
+     "e": 7.31,
+     "g": 0
+    },
+    {
+     "w": "từng",
+     "s": 7.342,
+     "e": 7.47,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 7.51,
+     "e": 7.71,
+     "g": 0
+    },
+    {
+     "w": "túi",
+     "s": 7.75,
+     "e": 7.87,
+     "g": 0
+    },
+    {
+     "w": "ni",
+     "s": 7.923,
+     "e": 8.03,
+     "g": 0
+    },
+    {
+     "w": "lông,",
+     "s": 8.078,
+     "e": 8.75,
+     "g": 0
+    },
+    {
+     "w": "ếch",
+     "s": 8.79,
+     "e": 8.99,
+     "g": 0
+    },
+    {
+     "w": "con",
+     "s": 9.03,
+     "e": 9.15,
+     "g": 0
+    },
+    {
+     "w": "đẩy",
+     "s": 9.19,
+     "e": 9.31,
+     "g": 0
+    },
+    {
+     "w": "nắp",
+     "s": 9.35,
+     "e": 9.47,
+     "g": 0
+    },
+    {
+     "w": "chai,",
+     "s": 9.55,
+     "e": 10.27,
+     "g": 0
+    },
+    {
+     "w": "cả",
+     "s": 10.323,
+     "e": 10.43,
+     "g": 0
+    },
+    {
+     "w": "ông",
+     "s": 10.47,
+     "e": 10.59,
+     "g": 0
+    },
+    {
+     "w": "Rùa",
+     "s": 10.67,
+     "e": 10.91,
+     "g": 0
+    },
+    {
+     "w": "cũng",
+     "s": 10.942,
+     "e": 11.07,
+     "g": 0
+    },
+    {
+     "w": "chậm",
+     "s": 11.102,
+     "e": 11.23,
+     "g": 0
+    },
+    {
+     "w": "rãi",
+     "s": 11.31,
+     "e": 11.55,
+     "g": 0
+    },
+    {
+     "w": "đẩy",
+     "s": 11.61,
+     "e": 11.79,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 11.83,
+     "e": 11.95,
+     "g": 0
+    },
+    {
+     "w": "chiếc",
+     "s": 11.99,
+     "e": 12.19,
+     "g": 0
+    },
+    {
+     "w": "chai",
+     "s": 12.222,
+     "e": 12.35,
+     "g": 0
+    },
+    {
+     "w": "vào",
+     "s": 12.39,
+     "e": 12.51,
+     "g": 0
+    },
+    {
+     "w": "bờ.",
+     "s": 12.59,
+     "e": 12.91,
+     "g": 0
+    },
+    {
+     "w": "Bin",
+     "s": 13.11,
+     "e": 13.71,
+     "g": 0
+    },
+    {
+     "w": "bơi",
+     "s": 13.75,
+     "e": 13.87,
+     "g": 0
+    },
+    {
+     "w": "lượn",
+     "s": 13.91,
+     "e": 14.11,
+     "g": 0
+    },
+    {
+     "w": "khắp",
+     "s": 14.137,
+     "e": 14.27,
+     "g": 0
+    },
+    {
+     "w": "nơi,",
+     "s": 14.35,
+     "e": 14.67,
+     "g": 0
+    },
+    {
+     "w": "cười",
+     "s": 14.75,
+     "e": 15.07,
+     "g": 0
+    },
+    {
+     "w": "tít",
+     "s": 15.11,
+     "e": 15.23,
+     "g": 0
+    },
+    {
+     "w": "mắt.",
+     "s": 15.31,
+     "e": 15.63,
+     "g": 0
+    },
+    {
+     "w": "Nhiều",
+     "s": 16.08,
+     "e": 16.32,
+     "g": 1
+    },
+    {
+     "w": "bạn",
+     "s": 16.34,
+     "e": 16.4,
+     "g": 1
+    },
+    {
+     "w": "cùng",
+     "s": 16.432,
+     "e": 16.56,
+     "g": 1
+    },
+    {
+     "w": "làm",
+     "s": 16.64,
+     "e": 16.88,
+     "g": 1
+    },
+    {
+     "w": "thì",
+     "s": 16.94,
+     "e": 17.12,
+     "g": 1
+    },
+    {
+     "w": "việc",
+     "s": 17.152,
+     "e": 17.28,
+     "g": 1
+    },
+    {
+     "w": "khó",
+     "s": 17.34,
+     "e": 17.52,
+     "g": 1
+    },
+    {
+     "w": "cũng",
+     "s": 17.568,
+     "e": 17.76,
+     "g": 1
+    },
+    {
+     "w": "hoá",
+     "s": 17.82,
+     "e": 18.0,
+     "g": 1
+    },
+    {
+     "w": "nhẹ",
+     "s": 18.04,
+     "e": 18.16,
+     "g": 1
+    },
+    {
+     "w": "tênh!",
+     "s": 18.24,
+     "e": 18.72,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "chapter": "Chương 6",
+   "title": "Đom đóm trở về",
+   "image": "images/page6.webp",
+   "music": "music/m-ru.mp3",
+   "mood": "night",
+   "segments": [
+    {
+     "v": "narrator",
+     "t": "Đêm ấy, trời không trăng. Bin nằm trên lá sen, Lam đậu trên chóp nón. Rồi một đốm sáng hiện ra, hai đốm, rồi cả trăm đốm lung linh bay lên từ bụi lau, như một dải ngân hà nhỏ.",
+     "start": 0.35,
+     "end": 12.19
+    },
+    {
+     "v": "lam",
+     "t": "Cảm ơn cậu, Bin. Bọn tớ về nhà rồi.",
+     "start": 12.64,
+     "end": 14.96
+    },
+    {
+     "v": "narrator",
+     "t": "Bin mỉm cười, mắt díp lại. Dòng sông khẽ hát ru, và những ngọn đèn bé xíu ấy canh giấc cho cậu suốt đêm dài. Chúc con ngủ ngon.",
+     "start": 15.41,
+     "end": 24.13
+    }
+   ],
+   "prompt": "Storybook page illustration, same layered paper-cut pop-up diorama style as the reference (cut cardstock, paper grain, soft shadows). Moonless magical night on the clean Vietnamese countryside river. BIN the baby otter (brown fur, cream belly, red scarf, tiny conical straw hat) lies on his back on a big lotus leaf, eyes almost closed with a sleepy happy smile, LAM the tiny teal-glowing firefly perched on the tip of his conical hat. Hundreds of warm golden fireflies rise from the reeds and swirl into a gentle river of light across the dark sky, reflected on the calm water. Deep navy, teal and golden glow palette, cozy lullaby mood. No text.",
+   "aspect_ratio": "4:3",
+   "audio": "audio/p6.mp3",
+   "duration": 24.76,
+   "words": [
+    {
+     "w": "Đêm",
+     "s": 0.35,
+     "e": 0.51,
+     "g": 0
+    },
+    {
+     "w": "ấy,",
+     "s": 0.59,
+     "e": 1.07,
+     "g": 0
+    },
+    {
+     "w": "trời",
+     "s": 1.102,
+     "e": 1.23,
+     "g": 0
+    },
+    {
+     "w": "không",
+     "s": 1.283,
+     "e": 1.55,
+     "g": 0
+    },
+    {
+     "w": "trăng.",
+     "s": 1.577,
+     "e": 1.87,
+     "g": 0
+    },
+    {
+     "w": "Bin",
+     "s": 2.05,
+     "e": 2.59,
+     "g": 0
+    },
+    {
+     "w": "nằm",
+     "s": 2.63,
+     "e": 2.75,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 2.798,
+     "e": 2.99,
+     "g": 0
+    },
+    {
+     "w": "lá",
+     "s": 3.017,
+     "e": 3.07,
+     "g": 0
+    },
+    {
+     "w": "sen,",
+     "s": 3.17,
+     "e": 3.87,
+     "g": 0
+    },
+    {
+     "w": "Lam",
+     "s": 3.93,
+     "e": 4.11,
+     "g": 0
+    },
+    {
+     "w": "đậu",
+     "s": 4.15,
+     "e": 4.27,
+     "g": 0
+    },
+    {
+     "w": "trên",
+     "s": 4.318,
+     "e": 4.51,
+     "g": 0
+    },
+    {
+     "w": "chóp",
+     "s": 4.55,
+     "e": 4.75,
+     "g": 0
+    },
+    {
+     "w": "nón.",
+     "s": 4.79,
+     "e": 5.15,
+     "g": 0
+    },
+    {
+     "w": "Rồi",
+     "s": 5.35,
+     "e": 5.63,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 5.67,
+     "e": 5.79,
+     "g": 0
+    },
+    {
+     "w": "đốm",
+     "s": 5.83,
+     "e": 6.03,
+     "g": 0
+    },
+    {
+     "w": "sáng",
+     "s": 6.078,
+     "e": 6.27,
+     "g": 0
+    },
+    {
+     "w": "hiện",
+     "s": 6.318,
+     "e": 6.51,
+     "g": 0
+    },
+    {
+     "w": "ra,",
+     "s": 6.59,
+     "e": 7.15,
+     "g": 0
+    },
+    {
+     "w": "hai",
+     "s": 7.19,
+     "e": 7.31,
+     "g": 0
+    },
+    {
+     "w": "đốm,",
+     "s": 7.39,
+     "e": 7.71,
+     "g": 0
+    },
+    {
+     "w": "rồi",
+     "s": 7.85,
+     "e": 8.27,
+     "g": 0
+    },
+    {
+     "w": "cả",
+     "s": 8.323,
+     "e": 8.43,
+     "g": 0
+    },
+    {
+     "w": "trăm",
+     "s": 8.462,
+     "e": 8.59,
+     "g": 0
+    },
+    {
+     "w": "đốm",
+     "s": 8.67,
+     "e": 8.95,
+     "g": 0
+    },
+    {
+     "w": "lung",
+     "s": 8.974,
+     "e": 9.07,
+     "g": 0
+    },
+    {
+     "w": "linh",
+     "s": 9.118,
+     "e": 9.31,
+     "g": 0
+    },
+    {
+     "w": "bay",
+     "s": 9.39,
+     "e": 9.63,
+     "g": 0
+    },
+    {
+     "w": "lên",
+     "s": 9.67,
+     "e": 9.79,
+     "g": 0
+    },
+    {
+     "w": "từ",
+     "s": 9.843,
+     "e": 9.95,
+     "g": 0
+    },
+    {
+     "w": "bụi",
+     "s": 10.01,
+     "e": 10.19,
+     "g": 0
+    },
+    {
+     "w": "lau,",
+     "s": 10.243,
+     "e": 10.51,
+     "g": 0
+    },
+    {
+     "w": "như",
+     "s": 10.63,
+     "e": 10.99,
+     "g": 0
+    },
+    {
+     "w": "một",
+     "s": 11.03,
+     "e": 11.15,
+     "g": 0
+    },
+    {
+     "w": "dải",
+     "s": 11.23,
+     "e": 11.39,
+     "g": 0
+    },
+    {
+     "w": "ngân",
+     "s": 11.422,
+     "e": 11.55,
+     "g": 0
+    },
+    {
+     "w": "hà",
+     "s": 11.63,
+     "e": 11.87,
+     "g": 0
+    },
+    {
+     "w": "nhỏ.",
+     "s": 11.91,
+     "e": 12.19,
+     "g": 0
+    },
+    {
+     "w": "Cảm",
+     "s": 12.64,
+     "e": 12.72,
+     "g": 1
+    },
+    {
+     "w": "ơn",
+     "s": 12.8,
+     "e": 12.88,
+     "g": 1
+    },
+    {
+     "w": "cậu,",
+     "s": 12.94,
+     "e": 13.28,
+     "g": 1
+    },
+    {
+     "w": "Bin.",
+     "s": 13.32,
+     "e": 13.52,
+     "g": 1
+    },
+    {
+     "w": "Bọn",
+     "s": 13.72,
+     "e": 14.0,
+     "g": 1
+    },
+    {
+     "w": "tớ",
+     "s": 14.04,
+     "e": 14.16,
+     "g": 1
+    },
+    {
+     "w": "về",
+     "s": 14.187,
+     "e": 14.24,
+     "g": 1
+    },
+    {
+     "w": "nhà",
+     "s": 14.3,
+     "e": 14.48,
+     "g": 1
+    },
+    {
+     "w": "rồi.",
+     "s": 14.56,
+     "e": 14.96,
+     "g": 1
+    },
+    {
+     "w": "Bin",
+     "s": 15.41,
+     "e": 15.65,
+     "g": 2
+    },
+    {
+     "w": "mỉm",
+     "s": 15.69,
+     "e": 15.81,
+     "g": 2
+    },
+    {
+     "w": "cười,",
+     "s": 15.89,
+     "e": 16.37,
+     "g": 2
+    },
+    {
+     "w": "mắt",
+     "s": 16.43,
+     "e": 16.61,
+     "g": 2
+    },
+    {
+     "w": "díp",
+     "s": 16.663,
+     "e": 16.85,
+     "g": 2
+    },
+    {
+     "w": "lại.",
+     "s": 16.91,
+     "e": 17.25,
+     "g": 2
+    },
+    {
+     "w": "Dòng",
+     "s": 17.57,
+     "e": 17.97,
+     "g": 2
+    },
+    {
+     "w": "sông",
+     "s": 18.018,
+     "e": 18.21,
+     "g": 2
+    },
+    {
+     "w": "khẽ",
+     "s": 18.263,
+     "e": 18.49,
+     "g": 2
+    },
+    {
+     "w": "hát",
+     "s": 18.52,
+     "e": 18.61,
+     "g": 2
+    },
+    {
+     "w": "ru,",
+     "s": 18.717,
+     "e": 19.01,
+     "g": 2
+    },
+    {
+     "w": "và",
+     "s": 19.143,
+     "e": 19.41,
+     "g": 2
+    },
+    {
+     "w": "những",
+     "s": 19.45,
+     "e": 19.65,
+     "g": 2
+    },
+    {
+     "w": "ngọn",
+     "s": 19.677,
+     "e": 19.81,
+     "g": 2
+    },
+    {
+     "w": "đèn",
+     "s": 19.87,
+     "e": 20.05,
+     "g": 2
+    },
+    {
+     "w": "bé",
+     "s": 20.103,
+     "e": 20.21,
+     "g": 2
+    },
+    {
+     "w": "xíu",
+     "s": 20.29,
+     "e": 20.45,
+     "g": 2
+    },
+    {
+     "w": "ấy",
+     "s": 20.53,
+     "e": 20.69,
+     "g": 2
+    },
+    {
+     "w": "canh",
+     "s": 20.754,
+     "e": 21.01,
+     "g": 2
+    },
+    {
+     "w": "giấc",
+     "s": 21.063,
+     "e": 21.25,
+     "g": 2
+    },
+    {
+     "w": "cho",
+     "s": 21.29,
+     "e": 21.41,
+     "g": 2
+    },
+    {
+     "w": "cậu",
+     "s": 21.47,
+     "e": 21.65,
+     "g": 2
+    },
+    {
+     "w": "suốt",
+     "s": 21.698,
+     "e": 21.89,
+     "g": 2
+    },
+    {
+     "w": "đêm",
+     "s": 21.95,
+     "e": 22.13,
+     "g": 2
+    },
+    {
+     "w": "dài.",
+     "s": 22.21,
+     "e": 22.53,
+     "g": 2
+    },
+    {
+     "w": "Chúc",
+     "s": 22.743,
+     "e": 23.25,
+     "g": 2
+    },
+    {
+     "w": "con",
+     "s": 23.29,
+     "e": 23.41,
+     "g": 2
+    },
+    {
+     "w": "ngủ",
+     "s": 23.45,
+     "e": 23.57,
+     "g": 2
+    },
+    {
+     "w": "ngon.",
+     "s": 23.65,
+     "e": 24.13,
+     "g": 2
+    }
+   ]
+  }
+ ],
+ "ending": {
+  "title": "Hết",
+  "message": "Đom đóm chỉ sống được ở nơi nước sạch và đêm đủ tối. Mình cùng giữ cho dòng sông quê mình thật sạch nhé!",
+  "image": "images/page6.webp",
+  "music": "music/m-ru.mp3"
+ },
+ "fg": "images/fg-reeds.webp",
+ "tags": [
+  "Động vật biết nói",
+  "Thiên nhiên",
+  "Truyện ru ngủ"
+ ],
+ "art": {
+  "style": "handcrafted layered paper-cut pop-up book style (cut cardstock, visible paper grain, soft drop shadows between layers, warm gentle lighting)",
+  "reference": "characters",
+  "characters": {
+   "prompt": "Character reference sheet, handcrafted layered paper-cut pop-up book style (cut cardstock, visible paper grain, soft drop shadows between layers, warm gentle lighting). Main character: BIN, a small cute baby river otter, chocolate-brown fur with a cream belly and cream face, round dark eyes, tiny whiskers, wearing a small red scarf knotted at the neck and a tiny Vietnamese conical straw hat (nón lá). Shown in three poses side by side: standing waving, swimming on its back, sitting curious. Next to him: LAM, a tiny round firefly with a glowing soft teal-blue belly light, little translucent wings and big friendly eyes. Plain warm off-white paper background, no text, no labels.",
+   "aspect_ratio": "16:9"
+  },
+  "cover": {
+   "prompt": "Storybook cover illustration in the same layered paper-cut pop-up diorama style as the reference (cut cardstock layers, paper grain, soft shadows). Night scene on a small Vietnamese countryside river: lotus leaves, tall reeds, a distant bamboo grove and a little wooden boat dock silhouette. BIN the baby otter from the reference (brown fur, cream belly, red scarf, tiny conical straw hat) floats on his back on a big lotus leaf, smiling up at LAM the tiny teal-glowing firefly, while hundreds of tiny warm glowing fireflies swirl above the reeds like a small galaxy. Deep indigo and teal night palette with warm golden glows. Leave clean empty dark sky space at the top third for a title. No text, no letters.",
+   "aspect_ratio": "3:4"
+  },
+  "fg": {
+   "prompt": "Foreground decorative layer for a paper-cut pop-up book: a single horizontal border strip of layered dark green paper-cut reeds, grass blades, cattails and a few lotus leaves along the BOTTOM edge only, varying heights, cut cardstock texture with soft shadows. The entire area above the plants is pure flat solid white (#FFFFFF) with nothing in it. No characters, no text.",
+   "aspect_ratio": "16:9",
+   "no_reference": true
+  }
+ },
+ "music_prompts": {
+  "m-cover": "Gentle whimsical instrumental children's storybook theme, music box, soft celesta, warm acoustic guitar fingerpicking, light Vietnamese dan tranh zither accents, 76 BPM, D major, dreamy and inviting, seamless loopable, no vocals, no drums",
+  "m-dem": "Quiet mysterious night by a countryside river, soft felt piano, airy flute, gentle low strings pad, distant crickets feeling, sparse Vietnamese dan bau tones, 66 BPM, A minor, calm and curious, children's bedtime story underscore, no vocals, no percussion",
+  "m-phieu-luu": "Light playful adventure for a children's picture book, pizzicato strings, marimba, ukulele, soft hand percussion, cheerful woodwinds, 96 BPM, F major, curious and brave, gentle enough to sit under narration, no vocals",
+  "m-cung-nhau": "Warm joyful community morning, acoustic guitar strums, glockenspiel, claps-free soft shaker, bright recorder melody, light dan tranh flourishes, 100 BPM, G major, happy teamwork feeling, children's animation underscore, no vocals",
+  "m-ru": "Tender lullaby for a sleepy baby otter under fireflies, music box and soft harp arpeggios, warm cello hum, slow and twinkling, 60 BPM, C major, peaceful bedtime ending, no vocals, no drums"
+ },
+ "order": 1,
+ "layers": {
+  "images/cover.webp": {
+   "plate": "images/cover-plate.webp",
+   "ar": 0.75,
+   "pieces": [
+    {
+     "src": "images/L-cover-0.webp",
+     "x": 21.53,
+     "y": 57.38,
+     "w": 58.8,
+     "motion": "bob",
+     "depth": 0.77,
+     "delay": 0.12
+    }
+   ]
+  },
+  "images/page1.webp": {
+   "plate": "images/page1-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page1-0.webp",
+     "x": 11.37,
+     "y": 25.12,
+     "w": 53.04,
+     "motion": "bob",
+     "depth": 0.76,
+     "delay": 0.12
+    }
+   ]
+  },
+  "images/page2.webp": {
+   "plate": "images/page2-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page2-0.webp",
+     "x": 1.3,
+     "y": 5.09,
+     "w": 61.28,
+     "motion": "bob",
+     "depth": 0.71,
+     "delay": 0.12
+    },
+    {
+     "src": "images/L-page2-1.webp",
+     "x": 47.14,
+     "y": 37.96,
+     "w": 50.43,
+     "motion": "sway",
+     "depth": 0.83,
+     "delay": 0.26
+    }
+   ]
+  },
+  "images/page3.webp": {
+   "plate": "images/page3-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page3-0.webp",
+     "x": 1.82,
+     "y": 0.0,
+     "w": 98.09,
+     "motion": "sway",
+     "depth": 0.84,
+     "delay": 0.12
+    }
+   ]
+  },
+  "images/page4.webp": {
+   "plate": "images/page4-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page4-0.webp",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 94.79,
+     "motion": "sway",
+     "depth": 0.85,
+     "delay": 0.12
+    }
+   ]
+  },
+  "images/page5.webp": {
+   "plate": "images/page5-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page5-0.webp",
+     "x": 4.17,
+     "y": 24.77,
+     "w": 28.47,
+     "motion": "bob",
+     "depth": 0.64,
+     "delay": 0.12
+    },
+    {
+     "src": "images/L-page5-1.webp",
+     "x": 44.88,
+     "y": 21.76,
+     "w": 14.41,
+     "motion": "drift",
+     "depth": 0.55,
+     "delay": 0.26
+    },
+    {
+     "src": "images/L-page5-2.webp",
+     "x": 33.77,
+     "y": 24.88,
+     "w": 12.5,
+     "motion": "bob",
+     "depth": 0.58,
+     "delay": 0.4
+    }
+   ]
+  },
+  "images/page6.webp": {
+   "plate": "images/page6-plate.webp",
+   "ar": 1.3333,
+   "pieces": [
+    {
+     "src": "images/L-page6-0.webp",
+     "x": 18.4,
+     "y": 41.55,
+     "w": 64.76,
+     "motion": "bob",
+     "depth": 0.79,
+     "delay": 0.12
+    }
+   ]
+  }
+ },
+ "layersOn": false,
+ "series": {
+  "id": "bin",
+  "episode": 1,
+  "title": "Bin và Những Người Bạn Bên Sông"
+ },
+ "castImage": "images/characters-thumb.webp"
+}

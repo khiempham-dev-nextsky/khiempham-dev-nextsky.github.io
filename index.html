@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101a33">
+<title>Tủ Truyện Giấy · Truyện tranh pop-up có giọng kể</title>
+<meta name="description" content="Truyện tranh giấy pop-up cho bé: lật trang 3D, giọng kể thật, nhạc nền và chữ sáng theo lời đọc.">
+<meta property="og:title" content="Tủ Truyện Giấy">
+<meta property="og:image" content="/assets/og-cover.webp">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="/api/stories" as="fetch" crossorigin>
+<link rel="modulepreload" href="js/app.js?v=shelf-layout">
+<link rel="preload" href="assets/fonts/Baloo2-latin-5abca2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Baloo2-vietnamese-826e81.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css?v=shelf-layout">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="topbar">
+  <button class="brand" id="homeBtn" aria-label="Về tủ truyện">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32"><path d="M4 7c4-2 8-2 12 1 4-3 8-3 12-1v18c-4-2-8-2-12 1-4-3-8-3-12-1z" fill="#fff3dc"/><path d="M16 8v18" stroke="#2b2340" stroke-width="1.6"/><circle cx="24" cy="6" r="2.4" fill="#ffcf4d"/></svg>
+    </span>
+    <span class="brand-text"><b>Tủ Truyện Giấy</b></span>
+    <span class="brand-back"><i data-i="left"></i> Về tủ truyện</span>
+  </button>
+  <nav class="tools" aria-label="Công cụ">
+    <a id="topicBtn" class="tool tool-label tool-topic" href="/gui-de-tai"><i data-i="sparkle"></i> Gửi chủ đề</a>
+    <button id="ratingBtn" class="tool tool-label tool-rating" hidden aria-label="Đánh giá truyện" aria-haspopup="dialog" title="Đánh giá truyện"><i data-i="star"></i><span>Đánh giá</span></button>
+    <button id="tocBtn" class="tool tool-label tool-toc" hidden aria-label="Mục lục có tranh" title="Mục lục"><i data-i="list"></i><span>Mục lục</span></button>
+    <button id="musicBtn" class="tool" aria-pressed="true" aria-label="Tắt nhạc nền" title="Nhạc nền (M)"><i data-i="music"></i></button>
+    <button id="fsBtn" class="tool tool-fs" aria-label="Toàn màn hình" title="Toàn màn hình (F)"><i data-i="expand"></i></button>
+    <button id="setBtn" class="tool tool-lock" aria-label="Dành cho bố mẹ: giữ nút này để mở cài đặt" title="Bố mẹ: giữ để mở"><i data-i="lock"></i><span class="hold-ring" aria-hidden="true"></span></button>
+  </nav>
+</header>
+
+<main>
+  <section id="library" class="view" aria-labelledby="libTitle">
+    <div class="lib-head">
+      <div class="guide" id="libGuide">
+        <span class="firefly" aria-hidden="true"><i class="wing wl"></i><i class="wing wr"></i><i class="body"></i><i class="glow"></i></span>
+        <p class="bubble" id="libBubble">Chào bé! Tối nay mình nghe truyện gì nào?</p>
+      </div>
+      <h1 id="libTitle">Tủ truyện của bé</h1>
+    </div>
+    <div class="shelf-wrap">
+      <div class="shelf" id="shelf"></div>
+      <p class="shelf-empty" id="shelfEmpty" hidden>Kệ đang chờ những cuốn truyện đầu tiên.</p>
+    </div>
+  </section>
+
+  <section id="reader" class="view" hidden aria-label="Trình đọc truyện">
+    <div class="stage" id="stage">
+      <div class="table-shadow" aria-hidden="true"></div>
+      <div class="book" id="book">
+        <div class="half left" id="leftHalf"></div>
+        <div class="half right" id="rightHalf"></div>
+        <div class="single" id="single"></div>
+        <div class="castclip" id="clipL" aria-hidden="true"><i class="pshadow pshadow-l" id="castL"></i></div>
+        <div class="castclip" id="clipR" aria-hidden="true"><i class="pshadow pshadow-r" id="castR"></i></div>
+        <div class="fliphost" id="flipHost" aria-hidden="true"></div>
+        <div class="spine" aria-hidden="true"></div>
+        <div class="edge edge-l" aria-hidden="true"></div>
+        <div class="edge edge-r" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="dock" id="dock">
+      <button id="prevBtn" class="candy teal side" aria-label="Trang trước (←)"><i data-i="left"></i></button>
+      <div class="dock-mid">
+        <div class="playwrap">
+          <div class="ring" id="progress" aria-hidden="true"></div>
+          <button id="playBtn" class="candy yellow play" aria-label="Nghe kể (Space)"><i data-i="play"></i></button>
+          <span class="play-label" id="playLabel" aria-hidden="true">Nghe kể</span>
+        </div>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+      </div>
+      <button id="nextBtn" class="candy teal side" aria-label="Trang sau (→)"><i data-i="right"></i></button>
+    </div>
+  </section>
+</main>
+
+<div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle" hidden>
+  <div class="gate-card">
+    <img id="gateImg" alt="">
+    <div class="gate-body">
+      <div class="guide small">
+        <span class="firefly" aria-hidden="true"><i class="wing wl"></i><i class="wing wr"></i><i class="body"></i><i class="glow"></i></span>
+        <p class="bubble" id="gateEyebrow">Bấm nút vàng để nghe kể nhé!</p>
+      </div>
+      <h2 id="gateTitle"></h2>
+      <p id="gateTag"></p>
+      <button id="startBtn" class="candy yellow start"><i data-i="play"></i> Nghe kể</button>
+      <button id="quietBtn" class="link">Chỉ xem tranh, không có tiếng</button>
+    </div>
+    <button id="gateHomeBtn" class="gate-back" type="button"><i data-i="left"></i> Về tủ truyện</button>
+  </div>
+</div>
+
+<dialog id="tocDlg" aria-labelledby="tocTitle">
+  <div class="dlg-in">
+    <button class="x" data-close aria-label="Đóng"><i data-i="x"></i></button>
+    <p class="eyebrow">CHỌN TRANG</p>
+    <h2 id="tocTitle"></h2>
+    <ol id="tocList" class="toc"></ol>
+  </div>
+</dialog>
+
+<dialog id="ratingDlg" aria-labelledby="ratingTitle">
+  <div class="dlg-in">
+    <button class="x" type="button" data-close aria-label="Đóng" autofocus><i data-i="x"></i></button>
+    <p class="eyebrow">ĐÁNH GIÁ TRUYỆN</p>
+    <h2 id="ratingTitle">Bé chấm truyện mấy sao?</h2>
+    <p id="ratingStory"></p>
+    <div id="ratingBody"></div>
+  </div>
+</dialog>
+<template id="ratingTemplate">
+  <div class="story-rating" data-rating>
+    <div class="rating-stars" role="group" aria-label="Đánh giá truyện từ 1 đến 5 sao">
+      <button type="button" data-score="1" aria-label="1 sao" aria-pressed="false"><i data-i="star"></i></button>
+      <button type="button" data-score="2" aria-label="2 sao" aria-pressed="false"><i data-i="star"></i></button>
+      <button type="button" data-score="3" aria-label="3 sao" aria-pressed="false"><i data-i="star"></i></button>
+      <button type="button" data-score="4" aria-label="4 sao" aria-pressed="false"><i data-i="star"></i></button>
+      <button type="button" data-score="5" aria-label="5 sao" aria-pressed="false"><i data-i="star"></i></button>
+    </div>
+    <span data-rating-summary></span><span class="rating-status" role="status"></span>
+  </div>
+</template>
+
+<dialog id="setDlg" aria-labelledby="setTitle">
+  <div class="dlg-in">
+    <button class="x" data-close aria-label="Đóng"><i data-i="x"></i></button>
+    <p class="eyebrow">DÀNH CHO BỐ MẸ</p>
+    <h2 id="setTitle">Âm thanh &amp; hiển thị</h2>
+    <label class="row"><span>Giọng kể</span><input type="range" id="voiceVol" min="0" max="1" step="0.01"></label>
+    <label class="row"><span>Nhạc nền</span><input type="range" id="musicVol" min="0" max="1" step="0.01"></label>
+    <label class="row"><span>Tiếng bấm nút, lật giấy</span><input type="checkbox" id="sfxChk"></label>
+    <label class="row"><span>Tự lật trang khi đọc xong</span><input type="checkbox" id="autoChk"></label>
+    <div class="row"><span>Cỡ chữ trong truyện</span><span class="seg-btns"><button id="fontDown" aria-label="Chữ nhỏ hơn">A−</button><button id="fontUp" aria-label="Chữ to hơn">A+</button></span></div>
+    <p class="fine">Nhạc nền tự nhỏ lại khi có giọng kể. Phím tắt: ← → lật trang, Space nghe/dừng, M nhạc, F toàn màn hình. Nút khoá ở góc phải: giữ hai giây để mở bảng này.</p>
+  </div>
+</dialog>
+
+<div id="loader" class="loader" hidden><div class="ld-in"><div class="ld-fly"></div><p id="ldText">Đang mở sách…</p><div class="ld-bar"><i id="ldBar"></i></div></div></div>
+<p class="sr" id="live" role="status" aria-live="polite"></p>
+
+<script src="js/icons.js?v=series-detail-ratings" defer></script>
+<script type="module" src="js/app.js?v=shelf-layout"></script>
+</body>
+</html>
